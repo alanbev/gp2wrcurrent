@@ -11,7 +11,7 @@ import DisplaySwitch from '../components/displaySwitch';
 import ChooseSex from '../components/chooseSex';
 import IdAnaemia from '../components/IdAnaemia';
 import CheckMelanomaCriteria from '../components/checkMelanomaCriteria';
-import { Container, Alert, Box, Typography, Button, Grid } from '@mui/material';
+import { Container, Alert, Typography, Button, Grid } from '@mui/material';
 
 function SymptomForm(props) {
   const navigate = useNavigate();
@@ -61,7 +61,7 @@ function SymptomForm(props) {
     typesOfSymptoms.push([listOfSymptoms[1], eachList])
   })
 
-  const allSymptoms = typesOfSymptoms.map((eachTypeOfSymptom, key) => <SymptomBlock eachTypeOfSymptom={eachTypeOfSymptom} sex={sex} key={key} accordian={accordian} />)
+  const allSymptoms = typesOfSymptoms.map((eachTypeOfSymptom, index) => <SymptomBlock eachTypeOfSymptom={eachTypeOfSymptom} sex={sex} key={index} accordian={accordian} />)
 
   const initialValues = formUtils.initialValuesObjectBuilder(symptomsIndex, "mainForm")
 

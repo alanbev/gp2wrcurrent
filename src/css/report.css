@@ -5,18 +5,18 @@ border:solid magenta;
 
 }
 .pathDisplayBlocktwr{
-    margin: 10px;
+    padding: 15px;
     border:solid magenta;
     background-color:rgb(255, 96, 96)
 }
 .pathDisplayBlockConditional{
-    margin: 10px;
+    padding: 15px;
     border:solid magenta;
     background-color: lightgoldenrodyellow;
     }
 
 .pathDisplayBlockNotTwr{
-    margin: 10px;
+    padding: 15px;
     border:solid magenta;
     background-color: lightgreen
     }
@@ -30,6 +30,7 @@ border:solid magenta;
 }
 
 #investigationsBlock{
+    padding:15px;
     margin:10px;
     background-color: palevioletred;
 }

@@ -3,7 +3,7 @@ import '../css/App.css';
 import validatorIndex from "../utilities/validators/validatorIndex";
 import NonTwrRefOption from "./nonTwrRefOption";
 import TwrPathRequirement from "./twrPathRequirement";
-import { Box } from  '@mui/material';
+import { Box, Paper, Grid } from  '@mui/material';
 
 
 function PathDisplayBlock(props){
@@ -47,11 +47,15 @@ function PathDisplayBlock(props){
     let messageToDisplay=((message !=="" || twrPaths[props.eachPath[0]]) ? message : notTWR)
 
     return(
+    <Grid item sx={{p:1}} xs={12} sm={6} md={6} key={props.key}>
+    <Paper elevation = {5} >
     <Box className={displayStyle}>
     <h2>{header}</h2>
     <div className="pathMessage">{messageToDisplay}</div>
     <div className="pathToOffer">{pathWayToOffer} </div>
     </Box>
+    </Paper>
+    </Grid>
     )
     }
 

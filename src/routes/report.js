@@ -3,6 +3,8 @@ import React from 'react';
 import reportUtils from '../utilities/reportutils.js'
 import PathDisplayBlock from '../components/pathsdisplayblocks.js';
 import Investigations from '../components/investigations';
+import { Grid, Typography } from  '@mui/material';
+
 
 function Report(props)
 {
@@ -14,15 +16,32 @@ function Report(props)
   let investigationBlock=<Investigations formData={props.formData}/>
 
    return(
-   <main>
-   <h1>Referal Options</h1>
-   <div>
+     <main>
+   
+   <Grid container >
+   
+    <Grid item alignSelf="auto" height="fit-content" position="relative" xs={12} sm={12} md={9} key={props.key} sx={{borderRight:"black solid"}} >
+
+   <Grid container >
+    <Grid item xs={12} sm={12} md={12}>
+       <Typography variant='h4' align="center" sx={{ p:1 }}>  NICE Recommendations</Typography>
+       </Grid>
      {pathBlocks}
-   </div>
-   <div>
+   </Grid>
+   </Grid>
+   <Grid item  xs={12} sm={12} md={3}>
+   <Grid container>
+   <Grid item xs={12} sm={12} md={12}>
+       <Typography variant='h4'  sx={{ p:1 }}> Recommended Investigations</Typography>
+       </Grid>
+   <Grid item  xs={12} sm={12} md={12} key={props.key}>
      {investigationBlock}
-   </div>
-   </main>
+  </Grid>
+  </Grid>
+</Grid>
+  </Grid>
+  
+  </main>
 )
 }
 
