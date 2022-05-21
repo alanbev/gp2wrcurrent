@@ -2,9 +2,9 @@ import { Formik, Form, ErrorMessage } from "formik";
 import React, {useState, useEffect} from "react";
 import Popup from "reactjs-popup";
 import NumberInputItem from "./numberInputItem";
-import '../css/App.css'
+import '../../css/App.css'
 import * as Yup from 'yup'
-import formUtils from "../utilities/formutils";
+import formUtils from "../../utilities/formutils";
 
 
 function IdAnaemia(props)

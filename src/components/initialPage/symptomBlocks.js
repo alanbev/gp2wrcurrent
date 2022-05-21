@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-/*import '../css/App.css';*/
+/*import '../../css/App.css';*/
 import { Accordion, AccordionSummary, AccordionDetails, Typography, Grid } from '@mui/material';
 
 function SymptomBlock(props) {

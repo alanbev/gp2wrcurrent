@@ -1,6 +1,6 @@
 import React, {useState,useEffect } from "react";
-import '../css/App.css';
-import validatorIndex from "../utilities/validators/validatorIndex";
+import '../../../css/App.css';
+import validatorIndex from "../../../utilities/validators/validatorIndex";
 import NonTwrRefOption from "./nonTwrRefOption";
 import TwrPathRequirement from "./twrPathRequirement";
 import { Box, Paper, Grid } from  '@mui/material';

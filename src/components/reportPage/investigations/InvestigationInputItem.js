@@ -1,6 +1,6 @@
 import React from 'react';
 import {Field } from 'formik';
-import "../css/report.css"
+import "../../../css/report.css"
 
 function InvestigationInputItem(props) {
     let investigationId= props.investigation.replace(/\s/g,"")

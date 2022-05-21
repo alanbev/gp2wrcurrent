@@ -1,9 +1,9 @@
 import '../css/App.css';
 import React from 'react';
 import reportUtils from '../utilities/reportutils.js'
-import PathDisplayBlock from '../components/pathsdisplayblocks.js';
-import Investigations from '../components/investigations';
-import { Grid, Typography } from  '@mui/material';
+import PathDisplayBlock from '../components/reportPage/recommendations/pathsdisplayblocks.js';
+import Investigations from '../components/reportPage/investigations/investigations.js';
+import { Grid, Paper, Typography, Box } from  '@mui/material';
 
 
 function Report(props)
@@ -37,6 +37,16 @@ function Report(props)
    <Grid item  xs={12} sm={12} md={12} key={props.key}>
      {investigationBlock}
   </Grid>
+  <Grid item xs={12} sm={12} md={12}>
+    <Paper>
+      <Box>
+        <Typography variant="h4" sx={{ p:1 }}> Symptoms </Typography>
+
+      </Box>
+    </Paper>
+  </Grid>
+
+
   </Grid>
 </Grid>
   </Grid>

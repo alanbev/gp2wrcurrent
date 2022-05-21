@@ -1,9 +1,9 @@
 import { Formik, Form } from "formik";
 import React, {useState, useEffect} from "react";
 import Popup from "reactjs-popup";
-import '../css/App.css'
-import melanomaCriteria from "../symptom lists/melanomaCriteria";
-import formUtils from "../utilities/formutils";
+import '../../css/App.css'
+import melanomaCriteria from "../../symptom lists/melanomaCriteria";
+import formUtils from "../../utilities/formutils";
 import InputItem from "./inputItem.js";
 
 

@@ -3,14 +3,14 @@ import { useNavigate } from 'react-router-dom'
 import { Formik, Form, Field, ErrorMessage } from 'formik';
 import * as Yup from 'yup'
 import '../css/App.css';
-import InputItem from '../components/inputItem.js';
-import SymptomBlock from '../components/symptomBlocks.js';
+import InputItem from '../components/initialPage/inputItem.js';
+import SymptomBlock from '../components/initialPage/symptomBlocks.js';
 import formUtils from '../utilities/formutils.js';
 import symptomsIndex from '../symptom lists/symptomsIndex.js';
-import DisplaySwitch from '../components/displaySwitch';
-import ChooseSex from '../components/chooseSex';
-import IdAnaemia from '../components/IdAnaemia';
-import CheckMelanomaCriteria from '../components/checkMelanomaCriteria';
+import DisplaySwitch from '../components/initialPage/displaySwitch';
+import ChooseSex from '../components/initialPage/chooseSex';
+import IdAnaemia from '../components/initialPage/IdAnaemia';
+import CheckMelanomaCriteria from '../components/initialPage/checkMelanomaCriteria';
 import { Container, Alert, Typography, Button, Grid } from '@mui/material';
 
 function SymptomForm(props) {

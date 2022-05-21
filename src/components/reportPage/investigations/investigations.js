@@ -2,7 +2,7 @@ import React from "react";
 import {Formik, Form} from "formik";
 import InvestigationInputItem from "./InvestigationInputItem";
 import { Box, Paper } from '@mui/material';
-import "../css/report.css"
+import "../../../css/report.css"
 
 function Investigations(props){
     
