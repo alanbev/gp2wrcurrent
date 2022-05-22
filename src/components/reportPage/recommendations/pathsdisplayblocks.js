@@ -47,7 +47,7 @@ function PathDisplayBlock(props){
     let messageToDisplay=((message !=="" || twrPaths[props.eachPath[0]]) ? message : notTWR)
 
     return(
-    <Grid item sx={{p:1}} xs={12} sm={6} md={6} key={props.key}>
+    <Grid item sx={{p:1}} xs={12} sm={6} md={6}>
     <Paper elevation = {5} >
     <Box className={displayStyle}>
     <h2>{header}</h2>

@@ -6,18 +6,18 @@ border:solid magenta;
 }
 .pathDisplayBlocktwr{
     padding: 15px;
-    border:solid magenta;
+    border:solid lightgrey;
     background-color:rgb(255, 96, 96)
 }
 .pathDisplayBlockConditional{
     padding: 15px;
-    border:solid magenta;
+    border:solid lightgray;
     background-color: lightgoldenrodyellow;
     }
 
 .pathDisplayBlockNotTwr{
     padding: 15px;
-    border:solid magenta;
+    border:solid lightgray;
     background-color: lightgreen
     }
 

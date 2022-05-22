@@ -2,7 +2,6 @@ const validateNonSpecific=(formData)=>
     {
      for (let pathway in formData.twrValid)
         {
-        console.log(pathway)
         if (formData.twrValid[pathway])
             {
             return formData
