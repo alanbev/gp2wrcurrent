@@ -1,11 +1,21 @@
-import React from "react";
-import { Box, Paper, Typography, Alert } from '@mui/material';
+import React, {useState, useEffect, useContext} from "react";
+import { Box, Paper, Typography, Alert, Button } from '@mui/material';
 import "../../../css/report.css"
 import SymptomItem from "./symptomItem";
+import { SymptomDetailsContext } from '../../../utilities/context.js'
+import StoryBox from "./symptom story/storyBox";
+
 
 
 function SymptomBox(props){
-const symptomItems=props.formData.symptomList.map((symptom, index)=><SymptomItem symptom={symptom} key={index}/>)
+const[modalHasRun,setModalHasRun]=useState(false)
+const [indexReturning,setIndexReturning]=useState() //picks up index of symptom iteme with modal just closed therfore triggering change of state to force re-render of StoryBox
+const {extraSymptomDetails, setExtraSymptomDetails} = useContext(SymptomDetailsContext) 
+const [symptomContext,setSymptomContext]= useState(extraSymptomDetails)
+
+const symptomItems=props.formData.symptomList.map((symptom, index)=><SymptomItem symptom={symptom} key={index} index={index} setModalHasRun={setModalHasRun} setIndexReturning={setIndexReturning}/>)
+
+const FinishedAdding={}
 
 return(
     <Paper sx={{padding:"15px", margin:"15px"}}>
@@ -16,9 +26,13 @@ return(
     <Box>
       {symptomItems}
     </Box>
-  </Paper>
-
+    <StoryBox modalHasRun={modalHasRun}/> 
+    <Box>
+    <Button size="small" variant='contained'onClick={FinishedAdding()}> Finished Adding Symptom Info </Button>
+    </Box>
+    </Paper>
 )
+
 }
 
 export default SymptomBox

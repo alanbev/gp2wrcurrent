@@ -105,7 +105,7 @@ function SymptomForm(props) {
 
           <Grid container alignItems="stretch" spacing={{ xs: 2, md: 3 }} columns={{ xs: 4, sm: 8, md: 12 } }>
             {allSymptoms}
-            {/* <input type="submit" value="Show NICE Recommendations" /> */}
+          
           </Grid>
             <Button sx={{ m: 1 }} variant='contained' type='submit'>Show NICE Recommendations</Button>
         

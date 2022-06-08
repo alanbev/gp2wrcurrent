@@ -48,3 +48,16 @@ return ( <Grid item alignSelf="auto" xs={2} sm={4} md={4} key={props.key}>
       }t-size: 20px;
     margin-bottom: 10px;
     }
+
+
+
+
+    <FormLabel id={labelNoSpace} sx={{color:"black"}}>{props.symptom.label}</FormLabel>
+      <RadioGroup
+        aria-labelledby = {props.symptom.label}
+        defaultValue = "undefined"
+        name = {labelNoSpace}>
+        {buttons}
+
+        const buttons=props.symptom.options.map((element) => 
+            <FormControlLabel value={element}  control={<Radio />} label={element} sx={{margin:0.1}}/>)

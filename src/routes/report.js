@@ -1,25 +1,30 @@
 import '../css/App.css';
-import React,{createContext} from'react';
+import React, { useState, useEffect, useRef, useLayoutEffect}from'react';
 import reportUtils from '../utilities/reportutils.js'
 import PathDisplayBlock from '../components/reportPage/recommendations/pathsdisplayblocks.js';
 import Investigations from '../components/reportPage/investigations/investigations.js';
 import { Grid, Typography } from  '@mui/material';
 import SymptomBox from '../components/reportPage/symptoms/symptomBox';
+import { SymptomDetailsContext } from '../utilities/context.js'
 
 
 function Report(props)
 {
  
-   
-  let modifiedFormData=reportUtils.ValidateTwr(props.formData)
-  const FormDataContext=createContext(modifiedFormData)
-  
-  let pathBlocks=modifiedFormData.sortedPaths.map((eachPath,index)=><PathDisplayBlock eachPath={eachPath} modifiedFormData={modifiedFormData} key={index}/>)
+ const [extraSymptomDetails, setExtraSymptomDetails] = useState([]) 
+ const [formData, setFormData]=useState((props.formData))
+ const modifiedFormData=useRef()
 
-  let investigationBlock=<Investigations formData={props.formData}/>
+ modifiedFormData.current=reportUtils.ValidateTwr(formData)
+
+  let pathBlocks=modifiedFormData.current.sortedPaths.map((eachPath,index)=><PathDisplayBlock eachPath={eachPath} modifiedFormData={modifiedFormData.current} key={index}/>)
+
+  let investigationBlock=<Investigations formData={formData}/>
+
+  console.log(extraSymptomDetails)
 
    return(
-     <main>
+     <SymptomDetailsContext.Provider value = {{ extraSymptomDetails, setExtraSymptomDetails}}>
    
    <Grid container >
    
@@ -48,7 +53,7 @@ function Report(props)
 </Grid>
   </Grid>
   
-  </main>
+  </SymptomDetailsContext.Provider>
 )
 }
 

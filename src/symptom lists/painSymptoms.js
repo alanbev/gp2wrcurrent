@@ -1,24 +1,29 @@
 const painSymptoms=[
 
 {symptom:"chestPain",
-displayAs:"Chest pain"
+displayAs:"Chest pain",
+questionGroup:"trunkPain"
 },
 
 {symptom:"upperAbdoPain",
-displayAs:"Upper Abdominal Pain"
+displayAs:"Upper Abdominal Pain",
+questionGroup:"trunkPain"
 },
 
 {symptom:"abdoPain",
-displayAs:"Abdominal Pain"
+displayAs:"Abdominal Pain",
+questionGroup:"trunkPain"
 },
 
 {symptom:"pelvicPain",
-displayAs:"Pelvic Pain"
+displayAs:"Pelvic Pain",
+questionGroup:"trunkPain"
 },
 
 {
 symptom:"backPain",
-displayAs:"Back Pain"
+displayAs:"Back Pain",
+questionGroup:"trunkPain"
 },
 
 {symptom: "bonePain",
