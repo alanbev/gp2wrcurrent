@@ -1,9 +1,10 @@
 import '../css/App.css';
 import React, { useState, useEffect, useRef, useLayoutEffect}from'react';
+import { useNavigate } from 'react-router-dom'
 import reportUtils from '../utilities/reportutils.js'
 import PathDisplayBlock from '../components/reportPage/recommendations/pathsdisplayblocks.js';
 import Investigations from '../components/reportPage/investigations/investigations.js';
-import { Grid, Typography } from  '@mui/material';
+import { Grid, Typography, Button } from  '@mui/material';
 import SymptomBox from '../components/reportPage/symptoms/symptomBox';
 import { SymptomDetailsContext } from '../utilities/context.js'
 
@@ -14,6 +15,7 @@ function Report(props)
  const [extraSymptomDetails, setExtraSymptomDetails] = useState([]) 
  const [formData, setFormData]=useState((props.formData))
  const modifiedFormData=useRef()
+ const navigate = useNavigate();
 
  modifiedFormData.current=reportUtils.ValidateTwr(formData)
 
@@ -22,6 +24,14 @@ function Report(props)
   let investigationBlock=<Investigations formData={formData}/>
 
   console.log(extraSymptomDetails)
+  
+  const showOutcome = () => {
+   
+    navigate('../Outcome')
+  }
+
+
+
 
    return(
      <SymptomDetailsContext.Provider value = {{ extraSymptomDetails, setExtraSymptomDetails}}>
@@ -50,6 +60,9 @@ function Report(props)
      {investigationBlock}
   </Grid>
   </Grid>
+</Grid>
+<Grid>
+<Button size='large' variant='contained' onClick={showOutcome}> Finished</Button>
 </Grid>
   </Grid>
   

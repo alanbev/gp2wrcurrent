@@ -15,7 +15,7 @@ const [symptomContext,setSymptomContext]= useState(extraSymptomDetails)
 
 const symptomItems=props.formData.symptomList.map((symptom, index)=><SymptomItem symptom={symptom} key={index} index={index} setModalHasRun={setModalHasRun} setIndexReturning={setIndexReturning}/>)
 
-const FinishedAdding={}
+const FinishedAdding=()=>{}
 
 return(
     <Paper sx={{padding:"15px", margin:"15px"}}>
@@ -26,10 +26,12 @@ return(
     <Box>
       {symptomItems}
     </Box>
+   
     <StoryBox modalHasRun={modalHasRun}/> 
-    <Box>
-    <Button size="small" variant='contained'onClick={FinishedAdding()}> Finished Adding Symptom Info </Button>
-    </Box>
+    
+     <Box>
+     <Button size="small" variant='contained' onClick={FinishedAdding}> Finished Adding Symptom Info </Button>
+  </Box>
     </Paper>
 )
 
