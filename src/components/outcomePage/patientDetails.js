@@ -4,12 +4,11 @@ import { Box, Alert, Typography, Button, Grid } from '@mui/material';
 
 
 function PatientDetails(props) {
-    const [nhsNumber,setNHSNumber]= useState()
+    const [nhsNumber, setNHSNumber]= useState()
     
     //needs link to NHS api https://orange.testlab.nhs.uk/swagger-v0.html
     
-    return (
-        
+    return (   
     <Box>
     <NhsNumber setNHSNumber={setNHSNumber}/>
     </Box> );

@@ -25,7 +25,30 @@ function PathDisplayBlock(props){
 
     const message=(props.modifiedFormData.message[props.eachPath[0]])
     let twrPaths=props.modifiedFormData.twrValid
-    const pathWayToOffer=(twrPaths[props.eachPath[0]] ? <TwrPathRequirement pathway={pathway} readablePath={header} /> : <NonTwrRefOption pathway={pathway} readablePath={header} />)
+
+    let benignPaths=[]
+    let pathwayToOffer=[]
+
+    if (twrPaths[props.eachPath[0]])
+        {
+        pathwayToOffer=<TwrPathRequirement pathway={pathway} readablePath={header} />
+        }
+    else
+        
+        {
+        validatorIndex.forEach((path)=>
+            {
+            if (path["path"] === pathway) 
+                {
+                   benignPaths=path["specialty"]
+                } 
+            }
+            )
+            console.log(benignPaths)
+         pathwayToOffer=benignPaths.map((pathway, index)=><NonTwrRefOption pathway={pathway} readablePath={pathway} key={index} />)
+        }
+         
+        
 
     //set styling option for diplay block by setting CSS class
     useEffect(()=>{
@@ -52,7 +75,7 @@ function PathDisplayBlock(props){
     <Box className={displayStyle}>
     <h2>{header}</h2>
     <div className="pathMessage">{messageToDisplay}</div>
-    <div className="pathToOffer">{pathWayToOffer} </div>
+    <div className="pathToOffer">{pathwayToOffer} </div>
     </Box>
     </Paper>
     </Grid>
