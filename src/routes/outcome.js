@@ -5,14 +5,9 @@ import reportUtils from '../utilities/reportutils.js'
 import PathDisplayBlock from '../components/reportPage/recommendations/pathsdisplayblocks.js';
 import Investigations from '../components/reportPage/investigations/investigations.js';
 import { Container, Grid, Box, Paper, Typography, Button, Alert } from  '@mui/material';
+import PatientDetails from '../components/outcomePage/patientDetails';
 
 function Outcome(props) {
-
-
-
-
-
-
 
 
 
@@ -27,7 +22,7 @@ function Outcome(props) {
     Patient Details
     </Typography>
     <Box className="outcomeBox">
-    <span> Patent Identifier form goes here</span>
+    <PatientDetails/>
     </Box>
     </Paper>
     </Grid>
