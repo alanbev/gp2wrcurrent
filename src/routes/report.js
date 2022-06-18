@@ -1,5 +1,5 @@
 import '../css/App.css';
-import React, { useState, useEffect, useRef, useLayoutEffect}from'react';
+import React, { useState, useEffect, useRef }from'react';
 import { useNavigate } from 'react-router-dom'
 import reportUtils from '../utilities/reportutils.js'
 import PathDisplayBlock from '../components/reportPage/recommendations/pathsdisplayblocks.js';
@@ -11,7 +11,6 @@ import { SymptomDetailsContext } from '../utilities/context.js'
 
 function Report(props)
 {
- 
  const [extraSymptomDetails, setExtraSymptomDetails] = useState([]) 
  const [formData, setFormData]=useState((props.formData))
  const modifiedFormData=useRef()
@@ -26,12 +25,8 @@ function Report(props)
   console.log(extraSymptomDetails)
   
   const showOutcome = () => {
-   
-    navigate('../Outcome')
-  }
-
-
-
+     navigate('../Outcome')
+    }
 
    return(
      <SymptomDetailsContext.Provider value = {{ extraSymptomDetails, setExtraSymptomDetails}}>

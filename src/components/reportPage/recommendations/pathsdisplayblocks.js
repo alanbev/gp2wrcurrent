@@ -44,7 +44,7 @@ function PathDisplayBlock(props){
                 } 
             }
             )
-            console.log(benignPaths)
+          
          pathwayToOffer=benignPaths.map((pathway, index)=><NonTwrRefOption pathway={pathway} readablePath={pathway} key={index} />)
         }
          

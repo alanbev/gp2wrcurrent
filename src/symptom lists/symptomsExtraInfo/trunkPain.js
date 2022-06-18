@@ -26,7 +26,7 @@ const trunkPain=[
 {
     label:"Frequency",
     controlType:"radio button",
-    options:["Every day", "Most days", "Occassionally"]
+    options:["Every day", "Most days", "Occasionally"]
     },
     
 

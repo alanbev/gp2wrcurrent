@@ -1,4 +1,4 @@
-const validateOvarian=(formData)=>//check NG12 criteria
+const validateOvarian=(formData)=>
 {const ovarianTooYoungMessage = "NICE ovarian cancer guidance only applies to women 18 0r over"
 
 const ovarianIBSSymptomsMessage = "It is rare for IBS symptoms to present for the first time in women over 50 and NICE recommends a CA 125 blood test in women with new IBS symptoms in the last 12 months."

@@ -19,6 +19,11 @@ const symptomHandler = {
                     {
                     symptomsReturnObject.symptomQuestionGroup=eachSymptom.questionGroup
                     }
+                else
+                 {
+                symptomsReturnObject.symptomQuestionGroup=[]
+                 }
+
                 return symptomsReturnObject
                 }
             }

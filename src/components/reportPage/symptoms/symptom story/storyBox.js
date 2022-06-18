@@ -9,7 +9,6 @@ const [changed,setChanged]=useState(false)
 const [isShown,setIsShown]=useState(false)
 useEffect(()=>{setIsShown(props.modalHasRun)},[props.modalHasRun])
 
-console.log("modal has run", props.modalHasRun, isShown)
 
     return((isShown ? 
     (<Box sx={{border:"solid lightGrey", borderRadius:"5px"}}>
