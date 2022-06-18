@@ -29,7 +29,7 @@ function SymptomBlock(props) {
         <Accordion  expanded={expanded === blockName || isShown}
             onChange={handleChange(blockName)}
             sx={{ border: '1px solid gray', p: 1, m: 1 }} id={blockName}>
-            <AccordionSummary><Typography variant="h6"> {props.eachTypeOfSymptom[0]} </Typography></AccordionSummary>
+            <AccordionSummary  ><Typography variant="h6" > {props.eachTypeOfSymptom[0]} </Typography></AccordionSummary>
             <AccordionDetails >{props.eachTypeOfSymptom[1]}</AccordionDetails>
         </Accordion>
         </Grid>

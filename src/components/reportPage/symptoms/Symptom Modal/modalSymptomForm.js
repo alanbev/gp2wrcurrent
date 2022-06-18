@@ -1,5 +1,5 @@
-import React, { useState, useEffect, useRef, useContext } from 'react';
-import { Container, Alert, Typography, Button, Box, Grid } from '@mui/material';
+import React, {  useRef, useContext } from 'react';
+import {  Button, Box, Grid } from '@mui/material';
 import { Formik, Form, Field, ErrorMessage, validateYupSchema } from 'formik';
 import * as Yup from 'yup'
 import extraSymptomsIndex from '../../../../symptom lists/symptomsExtraInfo/extraSymptomsIndex';
@@ -69,7 +69,7 @@ return(
 
 
         <Form>
-            <span> Form Goes Here</span>
+           
         <Box>
         <Grid container>
         {formQuestions}
