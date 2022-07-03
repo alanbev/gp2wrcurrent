@@ -37,7 +37,7 @@ const validationSchema=Yup.object({
 
 const onSubmit=(values)=>
 {
-console.log(values)
+
 let IsIdAnaemia=formUtils.idAnaemiaChecker(values)
 setIdMessage(`Iron deficiency criteria ${(IsIdAnaemia? "" : "not")} met`)
 let displayDelay=setTimeout(()=>{
@@ -70,7 +70,7 @@ validationSchema={validationSchema}>
 <input type="submit" value="Check"/> 
 </Form>    
 </Formik>
-<p classname ="popupMessage">{idMessage}</p>
+<p className ="popupMessage">{idMessage}</p>
 </div>
 
 </Popup>

@@ -4,7 +4,7 @@ import  {Box, FormControl, FormLabel, Radio,  RadioGroup, FormControlLabel } fro
 
 
 function RadioButtonQuestion(props) {
-    const labelNoSpace=props.symptom.label.replaceAll(" ","_")
+    const name=props.symptom.name
 
   const onChange=(e)=>{props.onChange(e.target.name, e.target.id)}
 
@@ -16,11 +16,11 @@ function RadioButtonQuestion(props) {
      <FormControl> 
       <Box sx={{border:"solid", borderColor:"grey.300",borderRadius:"10px", width:"fit-content", margin:1}}>
 
-        <FormLabel id={labelNoSpace} sx={{color:"black"}}>{props.symptom.label}</FormLabel>
+        <FormLabel id={name} sx={{color:"black"}}>{props.symptom.label}</FormLabel>
       <RadioGroup
         aria-labelledby = {props.symptom.label}
         defaultValue = "undefined"
-        name = {labelNoSpace} >
+        name = {name} >
         {buttons}
       </RadioGroup>
     

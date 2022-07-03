@@ -34,8 +34,20 @@ border:solid magenta;
     margin:10px;
     background-color: palevioletred;
 }
+
 #hidden{
 display: none;
 }
 
+.modalInputBox {width: 70%;
+     margin: 5px;
+     border-radius:3px;
+     border: solid lightgrey
+}
+
+
+.checkboxItem{
+display:block;
+
+}
 

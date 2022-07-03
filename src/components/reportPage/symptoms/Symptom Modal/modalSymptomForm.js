@@ -5,8 +5,11 @@ import * as Yup from 'yup'
 import extraSymptomsIndex from '../../../../symptom lists/symptomsExtraInfo/extraSymptomsIndex';
 import symptomHandler from '../../../../utilities/symptomHandler';
 import RadioButtonQuestion from './radioButtonQuestion';
-import CheckboxGroupQuestion from './checkboxGroupQuestion';
+import CheckboxGroup from './checkboxgroup'
+import InputField from './inputfield';
 import { SymptomDetailsContext } from '../../../../utilities/context.js'
+import TextArea from './textarea';
+import DropDown from './dropdown';
 
 
 
@@ -31,6 +34,7 @@ const formValues=useRef()
    {
     extraSymptomDetails.push(values)
     setExtraSymptomDetails(extraSymptomDetails)
+    console.log(values)
     props.handleClose()
    }
 
@@ -39,14 +43,36 @@ const onChange=(symptom,element)=>{;
 initialValues[symptom]=element}
 
  let formQuestions=extraSymptoms.map((symptom, index)=>
-    {
+    { 
+      //label: 'When present', controlType: 'radio button', options: Array(2)}
+      symptom["name"]=symptom.label.replaceAll(" ","_")
+    
+
  switch(symptom["controlType"])
     {
-    case "radio button":
+      case "radio button":
        return (<Grid item xs={6} sm={4} key={index}> <RadioButtonQuestion  symptom={symptom}  onChange={onChange} key={0} /> </Grid>)
 
-    case "checkbox group":
-        return (<Grid item xs={6} sm={4} key={index}> <CheckboxGroupQuestion  symptom={symptom} onChange={onChange}  key={0} /> </Grid>)
+      case "number":
+      return (<Grid item xs={6} sm={4} key={index}> <InputField type={"number"} symptom ={symptom} min={"0"} key={0} /> </Grid>)
+
+      case "text":
+       return (<Grid item xs={5} sm={3} key={index}> <InputField type={"text"} symptom ={symptom}  key={0} /> </Grid>)
+
+       case "date":
+        return (<Grid item xs={5} sm={3} key={index}> <InputField type={"date"} symptom ={symptom}  key={0} /> </Grid>)
+
+      case "textarea":
+      return (<Grid item xs={5} sm={3} key={index}> <TextArea  symptom ={symptom}  key={0} /> </Grid>)
+      
+      case "dropdown": 
+      symptom["optionObject"]=symptomHandler.ListOptions(symptom.options, "dropdown")
+
+      return(<Grid item xs={5} sm={3} key={index}> <DropDown  symptom ={symptom}  key={0} /> </Grid>)
+
+      case "checkbox group":
+        symptom["optionObject"]=symptomHandler.ListOptions(symptom.options, "checkbox")
+        return (<Grid item xs={6} sm={4} key={index}> <CheckboxGroup symptom={symptom}  key={0} /> </Grid>)
 
 
 
@@ -68,10 +94,10 @@ return(
         >
 
 
-        <Form>
+       <Form>
            
         <Box>
-        <Grid container>
+        <Grid container >
         {formQuestions}
        </Grid> 
        </Box>

@@ -5,18 +5,18 @@ import SymptomItem from "./symptomItem";
 import { SymptomDetailsContext } from '../../../utilities/context.js'
 import StoryBox from "./symptom story/storyBox";
 
-
+//WARNING Rerender does not trigger if there is only a single symtom so story does not update - leave for now since needs re-write of context management anyway!!//
 
 function SymptomBox(props){
 const[modalHasRun,setModalHasRun]=useState(false)
-const [indexReturning,setIndexReturning]=useState() //picks up index of symptom iteme with modal just closed therfore triggering change of state to force re-render of StoryBox
+const [indexReturning,setIndexReturning]=useState() //picks up index of symptom item with modal just closed therfore triggering change of state to force re-render of StoryBox- however see note above//
 const {extraSymptomDetails, setExtraSymptomDetails} = useContext(SymptomDetailsContext) 
 const [symptomContext,setSymptomContext]= useState(extraSymptomDetails)
 
 const symptomItems=props.formData.symptomList.map((symptom, index)=><SymptomItem symptom={symptom} key={index} index={index} setModalHasRun={setModalHasRun} setIndexReturning={setIndexReturning}/>)
 
 const FinishedAdding=()=>{}
-
+console.log("index returning", indexReturning)
 return(
     <Paper sx={{padding:"15px", margin:"15px"}}>
       <Alert sx={{ mb: 1 }} severity='warning'>Section under Development</Alert>

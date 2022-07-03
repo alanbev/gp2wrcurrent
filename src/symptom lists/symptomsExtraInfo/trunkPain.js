@@ -25,18 +25,33 @@ const trunkPain=[
 
 {
     label:"Frequency",
-    controlType:"radio button",
+    controlType:"checkbox group",
     options:["Every day", "Most days", "Occasionally"]
     },
     
 
     {
     label:"Present for several:",
-    controlType:"radio button",
+    controlType:"dropdown",
     options:["Days", "Weeks","Months","Years"]
-    }
+    },
 
 
+    {label: "Enter a number",
+    controlType:"number",
+    options:"[]"},
+
+    {label: "Enter some text",
+    controlType:"text",
+    options:"[]"},
+
+    {label: "Enter more text",
+    controlType:"textarea",
+    options:"[]"},
+
+    {label: "Enter a date",
+    controlType:"date",
+    options:"[]"}
 
 
 

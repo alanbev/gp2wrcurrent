@@ -37,7 +37,7 @@ const labTests=
     },
 
     {symptom: "bence",
-    displayAs: "Bence–Jones protein urine test suggest myeloma"
+    displayAs: "Bence–Jones protein urine test suggests myeloma"
     },
 
     {symptom:"ca125",
