@@ -7,7 +7,7 @@ import  {Box, } from '@mui/material/';
 function DropDown(props) {
 
     const { label, name, optionObject } = props.symptom
-console.log(optionObject)
+    
     return (
         <Box sx={{border:"solid", borderColor:"grey.300",borderRadius:"10px", width:"auto", margin:1}}>
 

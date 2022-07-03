@@ -1,0 +1,19 @@
+const storyElements=
+{
+    middleList:[//these are features which are placed immediately befor the symptom in the sentence
+    "Site",
+     "Site(s)",
+     "symptom",
+    ],
+
+    endList:[// these are features which are placed after the symptom in the sentenec
+    "Frequency",
+    "Present_for_several:"
+    ],
+
+
+
+  
+}
+
+export default storyElements

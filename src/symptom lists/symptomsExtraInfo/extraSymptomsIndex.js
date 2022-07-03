@@ -1,4 +1,4 @@
-import trunkPain from './trunkPain.js'
+import trunkPain from './symptom groups/trunkPain.js'
 
 const extraSymptomsIndex=
 {

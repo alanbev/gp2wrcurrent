@@ -35,6 +35,7 @@ const formValues=useRef()
     extraSymptomDetails.push(values)
     setExtraSymptomDetails(extraSymptomDetails)
     console.log(values)
+    console.log(typeof(values.Enter_a_date))
     props.handleClose()
    }
 

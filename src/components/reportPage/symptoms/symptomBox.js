@@ -16,7 +16,7 @@ const [symptomContext,setSymptomContext]= useState(extraSymptomDetails)
 const symptomItems=props.formData.symptomList.map((symptom, index)=><SymptomItem symptom={symptom} key={index} index={index} setModalHasRun={setModalHasRun} setIndexReturning={setIndexReturning}/>)
 
 const FinishedAdding=()=>{}
-console.log("index returning", indexReturning)
+
 return(
     <Paper sx={{padding:"15px", margin:"15px"}}>
       <Alert sx={{ mb: 1 }} severity='warning'>Section under Development</Alert>
