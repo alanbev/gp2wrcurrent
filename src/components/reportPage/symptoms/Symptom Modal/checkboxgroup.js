@@ -8,15 +8,14 @@ function CheckboxGroup(props) {
 
     const { label, name, optionObject, ...rest } = props.symptom
     return (
-        <Box  sx={{border:"solid", borderColor:"grey.300",borderRadius:"10px", width:"auto", margin:1}}>
-
+        <Box  className="checkboxContainer">
         <label> {label} </label>
         <Field  name={name} {...rest}>
 {({field }) => {
          return optionObject.map( (option) =>{
             return (
-                <React.Fragment  key = {option.key}>
-                    <p>
+                <React.Fragment key = {option.key}>
+                    <p className="checkboxItem">
                     <input
                     type = "checkbox"
                     id =  {option.value}

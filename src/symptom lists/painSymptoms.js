@@ -27,14 +27,18 @@ questionGroup:"trunkPain"
 },
 
 {symptom: "bonePain",
-displayAs: "Persistent / unexplained bone pain"},
+displayAs: "Persistent / unexplained bone pain",
+questionGroup:"bonePain"
+},
 
 {symptom: "nonSpecPain",
-displayAs: "Persistent non-specific pain"
+displayAs: "Persistent non-specific pain",
+questionGroup: "nonSpecPain"
 },
 
 {symptom:"alcLnPain",
-displayAs:"Alcohol-induced lymph node pain"
+displayAs:"Alcohol-induced lymph node pain",
+questionGroup: "alcLnPain"
 }
 
 ]

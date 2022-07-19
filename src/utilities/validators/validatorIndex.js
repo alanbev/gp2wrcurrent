@@ -485,7 +485,8 @@ symptoms:[
     "bonelump",],
     validator:validateBoneSarcoma,
     displayAs: "Bone Sarcoma",
-    requirements:""},
+    requirements:"",
+    specialty:["orthopaedic surgery"]},
 
     {path: "softTissueSarcoma",
     symptoms: ["usSarcoma",

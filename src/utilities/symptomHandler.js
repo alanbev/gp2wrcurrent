@@ -1,8 +1,7 @@
 
 import symptomsIndex from "../symptom lists/symptomsIndex"
 import storyElements from "../symptom lists/symptomsExtraInfo/storyelements"
-import { elementTypeAcceptingRef } from "@mui/utils"
-import { ListItemText } from "@mui/material";
+
 
 const symptomHandler = {
  createSymptomObject:(symptom)=> 
@@ -134,6 +133,7 @@ extraSymptomDetails.forEach(element => {
                 
             else if (!endList.includes(item))
                 {
+
                 middle += itemText
                 }
 

@@ -4,7 +4,7 @@ import { Formik, Form, Field, ErrorMessage, validateYupSchema } from 'formik';
 import * as Yup from 'yup'
 import extraSymptomsIndex from '../../../../symptom lists/symptomsExtraInfo/extraSymptomsIndex';
 import symptomHandler from '../../../../utilities/symptomHandler';
-import RadioButtonQuestion from './radioButtonQuestion';
+import RadioButton from './radiobutton';
 import CheckboxGroup from './checkboxgroup'
 import InputField from './inputfield';
 import { SymptomDetailsContext } from '../../../../utilities/context.js'
@@ -26,16 +26,17 @@ const symptomGroup=props.symptomObject["symptomQuestionGroup"]
    initialValues["symptomGroup"]=props.symptomObject["symptomQuestionGroup"]
 
 
+
 const formValues=useRef()
 
  const validationSchema={}
  
  const onSubmit=(values)=>
    {
+    console.log(values, initialValues)
     extraSymptomDetails.push(values)
     setExtraSymptomDetails(extraSymptomDetails)
     console.log(values)
-    console.log(typeof(values.Enter_a_date))
     props.handleClose()
    }
 
@@ -52,7 +53,8 @@ initialValues[symptom]=element}
  switch(symptom["controlType"])
     {
       case "radio button":
-       return (<Grid item xs={6} sm={4} key={index}> <RadioButtonQuestion  symptom={symptom}  onChange={onChange} key={0} /> </Grid>)
+        symptom["optionObject"]=symptomHandler.ListOptions(symptom.options, "checkbox")
+       return (<Grid item xs={6} sm={4} key={index}> <RadioButton  symptom={symptom}  onChange={onChange} key={0} /> </Grid>)
 
       case "number":
       return (<Grid item xs={6} sm={4} key={index}> <InputField type={"number"} symptom ={symptom} min={"0"} key={0} /> </Grid>)
@@ -60,26 +62,26 @@ initialValues[symptom]=element}
       case "text":
        return (<Grid item xs={5} sm={3} key={index}> <InputField type={"text"} symptom ={symptom}  key={0} /> </Grid>)
 
-       case "date":
-        return (<Grid item xs={5} sm={3} key={index}> <InputField type={"date"} symptom ={symptom}  key={0} /> </Grid>)
-
+      
       case "textarea":
+
       return (<Grid item xs={5} sm={3} key={index}> <TextArea  symptom ={symptom}  key={0} /> </Grid>)
       
       case "dropdown": 
       symptom["optionObject"]=symptomHandler.ListOptions(symptom.options, "dropdown")
-
       return(<Grid item xs={5} sm={3} key={index}> <DropDown  symptom ={symptom}  key={0} /> </Grid>)
 
       case "checkbox group":
+        let gridSize = 4
+        if (symptom.options.length >6)
+          {gridSize = 11} 
         symptom["optionObject"]=symptomHandler.ListOptions(symptom.options, "checkbox")
-        return (<Grid item xs={6} sm={4} key={index}> <CheckboxGroup symptom={symptom}  key={0} /> </Grid>)
+        return (<Grid item  xs={gridSize} key={index}> <CheckboxGroup symptom={symptom}  key={0} /> </Grid>)
 
+      case "date": // still has problems with size of box on form and date format in story!
+      return (<Grid item xs={5} sm={3} key={index}> <InputField type={"date"} symptom ={symptom}  key={0} /> </Grid>)
 
-
-
-
-    default:{return(<></>)}
+      default:{return(<></>)}
  }
 
 })

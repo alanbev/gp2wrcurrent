@@ -14,7 +14,7 @@ const onChange=(e)=>{props.onChange(e.target.name, e.target.id)}
 
     return (
      <FormControl> 
-      <Box sx={{border:"solid", borderColor:"grey.300",borderRadius:"10px", width:"fit-content", margin:1}}>
+      <Box sx={{border:"solid", borderColor:"grey.300",borderRadius:"10px", maxHeight:"30%", width:"fit-content", margin:1}}>
 
         <FormLabel id={labelNoSpace} name = {labelNoSpace} sx={{color:"black"}}>{props.symptom.label}</FormLabel>
       <FormGroup

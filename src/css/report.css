@@ -47,7 +47,32 @@ display: none;
 
 
 .checkboxItem{
-display:block;
+display:inline-block;
+margin: 5px
 
+}
+
+.checkboxContainer {
+    border: solid;
+    border-color: lightgrey;
+    border-radius:10px;
+    max-height:160px; 
+    max-width:100%;
+    display: flex;
+    flex-flow: column wrap;
+    width: auto; 
+    margin: 1px
+}
+
+.radioboxContainer {
+    border: solid;
+    border-color: lightgrey;
+    border-radius:10px;
+    max-height:auto; 
+    max-width:100%;
+    display: flex;
+    flex-flow: column wrap;
+    width: auto; 
+    margin: 1px
 }
 
