@@ -4,44 +4,57 @@ const nonSpecSymptomsList=
 [
     {symptom:"weightLoss",
     displayAs: "Weight Loss",
+    questionGroup:"weightLoss"
     },
 
     {symptom:"fatigue",
-    displayAs:"Fatigue"},
+    displayAs:"Fatigue",
+    questionGroup:"duration"},
 
     {symptom:"pallor",
-    displayAs:"Pallor"},
+    displayAs:"Pallor",
+    questionGroup:"duration"},
 
     {symptom:"fever",
-    displayAs:"Unexplained fever"},
+    displayAs:"Unexplained fever",
+    questionGroup:"fever"},
 
     {symptom:"infection",
-    displayAs:"Persistent / recurrent infecton"},
+    displayAs:"Persistent / recurrent infection",
+    questionGroup:"siteAndDuration"},
 
     {symptom: "lymphadenopathy",
-    displayAs: "Generalised lymphadenopathy"},
+    displayAs: "Generalised lymphadenopathy",
+    questionGroup:"lymphNode"},
 
     {symptom: "bleeding",
-    displayAs: "Unexplained bleeding"},
+    displayAs: "Unexplained bleeding",
+    questionGroup:"siteAndDuration"},
 
     {symptom:"jaundice",
-    displayAs:"Jaundice"
+    displayAs:"Jaundice",
+    questionGroup:"jaundice"
     },
 
     {symptom:"nightSweats",
-    displayAs:"Night sweats"},
+    displayAs:"Night sweats",
+    questionGroup:"duration"},
 
     {symptom:"diabetes",
-    displayAs: "New-onset Diabetes"},
+    displayAs: "New-onset Diabetes",
+    questionGroup:"diabetes"},
 
     {symptom:"dvt",
-    displayAs:"Deep vein thrombosis"},
+    displayAs:"Deep vein thrombosis",
+    questionGroup:"dvt"},
 
     {symptom: "malaise",
-    displayAs: "Malaise"},
+    displayAs: "Malaise",
+    questionGroup:"duration"},
 
     {symptom: "childConcern",
-    displayAs: "Persistent concern (children)"}
+    displayAs: "Persistent concern (children)",
+    questionGroup:"childConcern"}
 
 ]
 

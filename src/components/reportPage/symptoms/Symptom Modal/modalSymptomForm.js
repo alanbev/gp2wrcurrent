@@ -63,7 +63,7 @@ initialValues[symptom]=element}
        return (<Grid item xs={5} sm={3} key={index}> <InputField type={"text"} symptom ={symptom}  key={0} /> </Grid>)
 
       
-      case "textarea":
+      case "text area":
 
       return (<Grid item xs={5} sm={3} key={index}> <TextArea  symptom ={symptom}  key={0} /> </Grid>)
       

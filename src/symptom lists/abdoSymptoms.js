@@ -1,34 +1,42 @@
 
 const abdoSymptomsList=[
 {symptom:"distension",
-displayAs:"Persistent abdominal distension / bloating"
+displayAs:"Persistent abdominal distension / bloating",
+questionGroup:"duration"
 },
 
 {symptom:"upperAbdoMass",
-displayAs:"Epigastric Mass"
+displayAs:"Epigastric Mass",
+questionGroup:"mass",
 },
 
 {symptom: "hepatosplenomegaly",
-displayAs: "Hepatosplenomegaly"
+displayAs: "Hepatosplenomegaly",
+questionGroup:"mass",
 },
 
 {symptom: "splenomegaly",
-displayAs: "Splenomegaly"},
+displayAs: "Splenomegaly",
+questionGroup:"mass",},
 
 {symptom:"LiverGbMass",
-displayAs:"Liver or Gallbladder Mass"
+displayAs:"Liver or Gallbladder Mass",
+questionGroup:"mass",
 },
 
 {symptom:"abdoMass",
-displayAs: "Other Abdominal Mass"
+displayAs: "Other Abdominal Mass",
+questionGroup:"massWithAbdoSite",
 },
 
 {symptom:"pelvicMass",
-displayAs:"Pelvic Mass"
+displayAs:"Pelvic Mass",
+questionGroup:"massWithSide",
 },
 
 {symptom:"ascites",
-displayAs:"Ascites"
+displayAs:"Ascites",
+questionGroup:"ascites"
 }
 
 ]
