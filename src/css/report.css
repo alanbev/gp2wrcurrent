@@ -76,3 +76,8 @@ margin: 5px
     margin: 1px
 }
 
+.textAreaInputBox{width: "50px";
+    margin: 5px;
+    border-radius:3px;
+    border: solid lightgrey
+}

@@ -24,13 +24,13 @@ const trunkPain=[
     controlType:"radio button",
     options:["Constant","Intermittent"]
     },
-
-{
+ 
+    
+    {
     label:"Frequency",
     controlType:"radio button",
-    options:["Every day", "Most days", "Occasionally"]
+    options:["Every day", "Most days", "Evey week or two", "Occasionally"]
     },
-    
 
     {
     label:"Present for several:",

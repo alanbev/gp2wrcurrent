@@ -1,32 +1,39 @@
+
 const upperGiSymptoms=[
 {symptom:"appetiteLoss",
-displayAs:"Appetite Loss"},
-
+displayAs:"Appetite Loss",
+questionGroup:"duration"
+},
 
 {symptom:"earlySatiety",
-displayAs:"Early Satiety / feeling full"
+displayAs:"Early Satiety / feeling full",
+questionGroup:"duration"
 },
 
 {symptom:"nausea",
-displayAs:"Nausea"},
+displayAs:"Nausea",
+questionGroup:"duration"},
 
 {symptom:"vomiting",
-displayAs:"Vomiting"},
+displayAs:"Vomiting",
+questionGroup:"duration"},
 
 {symptom:"reflux",
-displayAs:"Reflux"
+displayAs:"Reflux",
+questionGroup:"duration"
 },
 
 {symptom:"dysphagia",
-displayAs:"Dysphagia"
-},
+displayAs:"Dysphagia",
+questionGroup: "dysphagia"},
 
 {symptom:"dyspepsia",
-displayAs:"Dyspepsia"
-},
+displayAs:"Dyspepsia",
+questionGroup: "trunkPain"},
 
 {symptom:"haematemesis",
 displayAs:"Haematemesis",
+questionGroup: "haematemesis",
 },
 
 ]

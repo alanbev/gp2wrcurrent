@@ -299,7 +299,8 @@ symptoms:[
         ],
     validator:validateRenal,
     displayAs:"Renal Cancer",
-    requirements:""
+    requirements:"",
+    specialty:["urology"]
     },
 
     {path:"testicular",

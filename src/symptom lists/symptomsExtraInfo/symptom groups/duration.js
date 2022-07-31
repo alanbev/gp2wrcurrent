@@ -1,8 +1,7 @@
 const duration=[
 
 
-    {
-    label:"Duration:",
+    {label:"Duration:",
     controlType:"radio button",
     options:["Days", "Weeks","Months","Years"]
     }

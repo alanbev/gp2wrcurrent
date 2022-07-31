@@ -1,28 +1,44 @@
 const maleGenital =
 [
 {symptom:"prProstate",
-displayAs:"Prostate feels malignant on PR"},
+displayAs:"Prostate feels malignant on PR",
+questionGroup: "prostate"
+},
 
 {symptom: "erectileDysfunction",
-displayAs: "Erectile dysfunction"},
+displayAs: "Erectile dysfunction",
+questionGroup: "ed"
+},
 
 {symptom: "testisEnlargement",
-displayAs: "Painless testicular enlargement"},
+displayAs: "Painless testicular enlargement",
+questionGroup: "testisSize"
+},
 
 {symptom: "testisShape",
-displayAs: "Change in testicular shape / texture"},
+displayAs: "Change in testicular shape / texture",
+questionGroup: "testisAbnormal"
+},
 
 {symptom: "testisOther",
-displayAs: "Other unexplained / persistent testicular symtoms"},
+displayAs: "Other unexplained / persistent testicular symtoms",
+questionGroup: "sideDescriptionDuration",
+},
 
 {symptom: "sti",
-displayAs: "Untreated STI"},
+displayAs: "Untreated STI",
+questionGroup: "descriptionDuration",
+},
 
 {symptom: "penileMass",
-displayAs: "Penile mass / ulcer"},
+displayAs: "Penile mass / ulcer",
+questionGroup: "penileMass",
+},
 
 {symptom: "foreskin",
-displayAs: "Unexplained or persistent foreskin / glans symptoms"}
+displayAs: "Unexplained or persistent foreskin / glans symptoms",
+questionGroup: "foreskin",
+}
 
 
 

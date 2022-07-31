@@ -11,7 +11,7 @@ function TextArea(props) {
     return (
         <Box sx={{border:"solid", borderColor:"grey.300",borderRadius:"10px", width:"auto", margin:1}}>
         <label htmlFor={name}> {label} </label>
-        <Field as = 'textarea'className="modalInputBox" id={name}  name={name}  />
+        <Field as = 'textarea'className="textAreaInputBox" id={name}  name={name}  />
        
         </Box>
      

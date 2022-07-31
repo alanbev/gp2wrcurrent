@@ -15,6 +15,31 @@ import mass from './symptom groups/mass.js'
 import massWithAbdoSite from './symptom groups/massWithAbdoSite.js'
 import massWithSide from './symptom groups/massWithSide.js'
 import ascites from './symptom groups/ascites.js'
+import dysphagia from './symptom groups/dysphagia.js'
+import haematemesis from './symptom groups/haematemesis.js'
+import rectalBleeding from './symptom groups/rectalBleeding.js'
+import cobh from './symptom groups/cobh.js'
+import rectalMass from './symptom groups/rectalMass.js'
+import freqAndDuration from './symptom groups/freqAndDuration.js'
+import freqAndUrgency from './symptom groups/freqAndUrgency.js'
+import hesRetNocturia from './symptom groups/hesRetNocturia.js'
+import haematuria from './symptom groups/haematuria.js'
+import microHaematuria from './symptom groups/microHaematuria.js'
+import prostate from './symptom groups/prostate.js'
+import ed from './symptom groups/ed.js'
+import testisSize from '../testisSize.js'
+import testisAbnormal from './symptom groups/testisAbnormal.js'
+import sideDescriptionDuration from './symptom groups/SideDescriptionDuration.js'
+import descriptionDuration from './symptom groups/descriptionDuration.js'
+import penileMass from './symptom groups/penileMass.js'
+import foreskin from './symptom groups/foreskin.js'
+import vaginalDischarge from './symptom groups/vaginalDischarge.js'
+import vaginalBleeding from './symptom groups/vaginalBleeding.js'
+import description from './symptom groups/description.js'
+import vulval from './symptom groups/vulval.js'
+
+
+
 
 const extraSymptomsIndex=
 {
@@ -34,9 +59,29 @@ childConcern: childConcern,
 mass: mass,
 massWithAbdoSite: massWithAbdoSite,
 massWithSide: massWithSide,
-ascites: ascites
-
-
+ascites: ascites,
+dysphagia: dysphagia,
+haematemesis: haematemesis,
+rectalBleeding: rectalBleeding,
+cobh: cobh,
+rectalMass: rectalMass,
+freqAndDuration:freqAndDuration,
+freqAndUrgency: freqAndUrgency,
+hesRetNocturia:hesRetNocturia,
+haematuria: haematuria,
+microHaematuria: microHaematuria,
+prostate: prostate,
+ed: ed,
+testisSize: testisSize,
+testisAbnormal: testisAbnormal,
+sideDescriptionDuration: sideDescriptionDuration,
+descriptionDuration: descriptionDuration,
+penileMass: penileMass,
+foreskin: foreskin,
+vaginalDischarge: vaginalDischarge,
+vaginalBleeding: vaginalBleeding,
+description: description,
+vulval: vulval
 }
 
 export default extraSymptomsIndex

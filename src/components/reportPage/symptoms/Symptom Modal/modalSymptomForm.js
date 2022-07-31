@@ -65,7 +65,7 @@ initialValues[symptom]=element}
       
       case "text area":
 
-      return (<Grid item xs={5} sm={3} key={index}> <TextArea  symptom ={symptom}  key={0} /> </Grid>)
+      return (<Grid item xs={12} sm={6} key={index}> <TextArea  symptom ={symptom}  key={0} /> </Grid>)
       
       case "dropdown": 
       symptom["optionObject"]=symptomHandler.ListOptions(symptom.options, "dropdown")
