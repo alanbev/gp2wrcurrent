@@ -1,19 +1,16 @@
 const sideDescriptionDuration =[
         
-    { 
-    label:"Side",
-    controlType:"checkbox group",
+    {label:"Side",
+    controlType:"radio button",
     options:["Right", "Left", "Bilateral"]
     },
 
-    { 
-    label:"Description",
+    {label:"Description",
     controlType:"text area",
     options:[]
     },
 
-    { 
-    label:"Present for several:",
+    {label:"Present for several:",
     controlType:"radio button",
     options:["Days", "Weeks","Months","Years"]
     }

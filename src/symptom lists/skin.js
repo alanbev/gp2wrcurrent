@@ -4,7 +4,8 @@ displayAs:"Pigmented skin lesion"
 },
 
 {symptom:"dermoscopyMelanoma",
-displayAs:"Dermoscopy suggests melanoma"
+displayAs:"Dermoscopy suggests melanoma",
+questionGroup:"dermoscopy"
 },
 
 {symptom:"nodularMelanoma",

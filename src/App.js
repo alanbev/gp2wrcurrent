@@ -11,12 +11,13 @@ function App(props) {
 
   const [formData, setFormData] = useState();
   const [outcomeData,setOutcomeData] = useState()
+  const [melanomaSevenPoint, setMelanomaSevenPoint]= useState()
  
   return (
     <HashRouter>
       <Routes> {/* The Switch decides which component to show based on the current URL.*/}
-        <Route exact path='/' element={< SymptomForm setFormData={setFormData} />}></Route>
-        <Route exact path='/Report' element={<Report formData={formData}  setOutComeData={setOutcomeData}/>}></Route>
+        <Route exact path='/' element={< SymptomForm setFormData={setFormData} setMelanomaSevenPoint={setMelanomaSevenPoint}/>}></Route>
+        <Route exact path='/Report' element={<Report formData={formData}  setOutComeData={setOutcomeData}melanomaSevenPoint={melanomaSevenPoint}/> }></Route>
         <Route exact path='/Outcome' element={<Outcome formData={outcomeData} />}></Route>
         <Route exact path='/colorectal' element={<ColorectalForm formData={formData} />}></Route>
         <Route exact path='//nonTWR' element={<NonTwrForm formData={formData} />}></Route>

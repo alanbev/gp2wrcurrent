@@ -37,6 +37,21 @@ import vaginalDischarge from './symptom groups/vaginalDischarge.js'
 import vaginalBleeding from './symptom groups/vaginalBleeding.js'
 import description from './symptom groups/description.js'
 import vulval from './symptom groups/vulval.js'
+import smoker from './symptom groups/smoker.js'
+import asbestos from './symptom groups/asbestsos.js'
+import haemoptysis from './symptom groups/haemoptysis.js'
+import cough from './symptom groups/cough.js'
+import clubbing from './symptom groups/clubbing.js'
+import neckNodes from './symptom groups/neckNodes.js'
+import sob from './symptom groups/sob.js'
+import lungSigns from './symptom groups/lungSigns.js'
+import pleural from './symptom groups/pleural.js'
+import breastLump from './symptom groups/breastLump.js'
+import nippleDischarge from './symptom groups/nippleDischarge.js'
+import nippleRetraction from './symptom groups/nippleRetraction.js'
+import breastSkin from './symptom groups/breastSkin.js'
+import axillaLump from './symptom groups/axillalump.js'
+import dermoscopy from './symptom groups/dermoscopy.js'
 
 
 
@@ -81,7 +96,23 @@ foreskin: foreskin,
 vaginalDischarge: vaginalDischarge,
 vaginalBleeding: vaginalBleeding,
 description: description,
-vulval: vulval
+vulval: vulval,
+smoker: smoker,
+asbestos: asbestos,
+haemoptysis: haemoptysis,
+cough: cough,
+clubbing: clubbing,
+neckNodes: neckNodes,
+sob: sob,
+lungSigns: lungSigns,
+pleural: pleural, 
+breastLump: breastLump,
+nippleDischarge: nippleDischarge,
+nippleRetraction: nippleRetraction,
+breastSkin: breastSkin,
+axillaLump: axillaLump,
+dermoscopy:dermoscopy
 }
+
 
 export default extraSymptomsIndex
