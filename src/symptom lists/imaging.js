@@ -1,29 +1,34 @@
 const imaging =
 [
     {symptom:"cxrLung",
-    displayAs:"Chest XR suggesting lung cancer"
+    displayAs:"Chest XR suggesting lung cancer",
+    questionGroup: "imagingQuestions"
     },
     
     {symptom:"cxrPleural",
-    displayAs:"Chest XR suggesting pleural disease"
+    displayAs:"Chest XR suggesting pleural disease",
+    questionGroup: "imagingQuestions"
     },
 
     {symptom:"imagingOvarian",
-    displayAs: "Ultrasound / CT suspicious of ovarian cancer"},
+    displayAs: "Ultrasound / CT suspicious of ovarian cancer",
+    questionGroup: "imagingQuestions"
+    },   
 
     {symptom:"imagingEndometrial",
-    displayAs: "Ultrasound / CT suspicious of endometrial cancer"},
+    displayAs: "Ultrasound / CT suspicious of endometrial cancer",
+    questionGroup: "imagingQuestions"
+    },
 
     {symptom:"xrBoneSarcoma",
-    displayAs:"X Ray suggesting bone sarcoma"},
+    displayAs:"X Ray suggesting bone sarcoma",
+    questionGroup: "imagingQuestions"
+    },
 
     {symptom: "usSarcoma",
-    displayAs: "Ultrasound suggesting / inconclusive for sarcoma"}
-
-
-
-
-
+    displayAs: "Ultrasound suggesting / inconclusive for sarcoma",
+    questionGroup: "imagingQuestions"
+    }
 
 ]
 

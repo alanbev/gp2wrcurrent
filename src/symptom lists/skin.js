@@ -1,6 +1,8 @@
 const skin=[
+    
 {symptom:"pigmentedLesion",
-displayAs:"Pigmented skin lesion"
+displayAs:"Pigmented skin lesion",
+questionGroup:"pigmented"
 },
 
 {symptom:"dermoscopyMelanoma",
@@ -9,37 +11,44 @@ questionGroup:"dermoscopy"
 },
 
 {symptom:"nodularMelanoma",
-displayAs:"Appearance suggestive of nodular melanoma"
+displayAs:"Appearance suggestive of nodular melanoma",
+questionGroup:"skinLesion"
 },
 
 
 {symptom:"squamous",
-displayAs:"Appearance suspicious of squamous cell carcinoma"
+displayAs:"Appearance suspicious of squamous cell carcinoma",
+questionGroup:"skinLesion"
 },
 
 
 {symptom:"basal",
-displayAs:"Appearances suspicous of basal cell carcinoma"
+displayAs:"Appearances suspicous of basal cell carcinoma",
+questionGroup:"skinLesion"
 },
 
+
 {symptom: "basalConcerning",
-displayAs:"BCC with concerning site or size"
+displayAs:"BCC with concerning site or size",
+questionGroup:"skinLesion"
 },
 
 {
 symptom:"bruising",
-displayAs:"Unexplained bruising"
+displayAs:"Unexplained bruising",
+questionGroup:"skinLesion"
 },
 
+
 {symptom:"petechiae",
-displayAs: "Unexplained petechiae"
+displayAs: "Unexplained petechiae",
+questionGroup:"skinNoSize"
 },
 
 {symptom:"pruritis",
-displayAs:"Pruritis"
+displayAs:"Pruritis",
+questionGroup:"skinNoSize"
 },
-
-
 ]
 
 

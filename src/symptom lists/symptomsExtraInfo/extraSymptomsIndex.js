@@ -52,11 +52,28 @@ import nippleRetraction from './symptom groups/nippleRetraction.js'
 import breastSkin from './symptom groups/breastSkin.js'
 import axillaLump from './symptom groups/axillalump.js'
 import dermoscopy from './symptom groups/dermoscopy.js'
+import pigmented from './symptom groups/pigmented.js'
+import skinLesion from './symptom groups/skinLesion.js'
+import skinNoSize from './symptom groups/skinNoSize.js'
+import siteDescriptionDuration from './symptom groups/siteDescriptionDuration.js'
+import hoarse from './symptom groups/hoarse.js'
+import mouthMass from './symptom groups/mouthMass.js'
+import leukoplakia from './symptom groups/leukoplakia.js'
+import thyroid from './symptom groups/thyroid.js'
+import cns from './symptom groups/cns.js'
+import squint from './symptom groups/squint.js'
+import redReflex from './symptom groups/redReflex.js'
+import headache from './headache.js'
+import labTestQuestions from './symptom groups/labTestQuestions.js'
+import ida from './symptom groups/ida.js'
+import fit from './symptom groups/fit.js'
+import imagingQuestions from './symptom groups/imagingQuestions.js'
 
 
 
 
-const extraSymptomsIndex=
+
+const extraSymptomsIndex =
 {
 bonePain: bonePain,   
 trunkPain: trunkPain,
@@ -111,7 +128,25 @@ nippleDischarge: nippleDischarge,
 nippleRetraction: nippleRetraction,
 breastSkin: breastSkin,
 axillaLump: axillaLump,
-dermoscopy:dermoscopy
+pigmented: pigmented,
+dermoscopy: dermoscopy,
+skinLesion: skinLesion,
+skinNoSize: skinNoSize,
+siteDescriptionDuration: siteDescriptionDuration,
+hoarse: hoarse,
+mouthMass: mouthMass,
+leukoplakia: leukoplakia,
+thyroid: thyroid,
+cns: cns,
+squint: squint,
+redReflex: redReflex,
+headache: headache,
+labTestQuestions: labTestQuestions,
+ida: ida,
+fit: fit,
+imagingQuestions: imagingQuestions
+
+
 }
 
 

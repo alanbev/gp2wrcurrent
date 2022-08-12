@@ -15,7 +15,7 @@ useEffect(()=>{setIsShown(props.modalHasRun)},[props.modalHasRun])
     <Typography varient="h4">
     The Story So Far....
     </Typography>
-    <Story />
+    <Story melanomaSevenPoint={props.melanomaSevenPoint} idaValues={props.idaValues}/>
     </Box>) : (<></>)))
     
 

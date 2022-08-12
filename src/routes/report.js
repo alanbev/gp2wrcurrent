@@ -1,5 +1,5 @@
 import '../css/App.css';
-import React, { useState, useEffect, useRef }from'react';
+import React, { useState, useRef}from'react';
 import { useNavigate } from 'react-router-dom'
 import reportUtils from '../utilities/reportutils.js'
 import PathDisplayBlock from '../components/reportPage/recommendations/pathsdisplayblocks.js';
@@ -47,7 +47,7 @@ function Report(props)
    <Grid item xs={12} sm={12} md={12}sx={{borderBottom:"black solid"}} >
 
    <Typography variant="h4" sx={{ p:1 }}> Symptoms </Typography>
-  <SymptomBox formData={props.formData}/>
+  <SymptomBox formData={props.formData} melanomaSevenPoint={props.melanomaSevenPoint} idaValues={props.idaValues}/>
   </Grid>
    <Grid item xs={12} sm={12} md={12}>
     <Typography variant='h4'  sx={{ p:1 }}> Recommended Investigations</Typography>

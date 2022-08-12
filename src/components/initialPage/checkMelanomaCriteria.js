@@ -26,6 +26,7 @@ const onSubmit=(values)=>
     let displayDelay=setTimeout(()=>
         {
         props.setMelanoma(criteriaMet)
+        props.setMelanomaSevenPoint(values)
         setMelanomaMessage("")
         setShow(false)
         },1000)

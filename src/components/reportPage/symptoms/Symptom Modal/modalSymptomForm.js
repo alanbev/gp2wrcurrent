@@ -78,6 +78,11 @@ initialValues[symptom]=element}
         symptom["optionObject"]=symptomHandler.ListOptions(symptom.options, "checkbox")
         return (<Grid item  xs={gridSize} key={index}> <CheckboxGroup symptom={symptom}  key={0} /> </Grid>)
 
+        case "checkbox group extra wide":
+        symptom["optionObject"]=symptomHandler.ListOptions(symptom.options, "checkbox")
+        return (<Grid item  xs={12} key={index}> <CheckboxGroup symptom={symptom}  key={0} /> </Grid>)
+
+
       case "date": // still has problems with size of box on form and date format in story!
       return (<Grid item xs={5} sm={3} key={index}> <InputField type={"date"} symptom ={symptom}  key={0} /> </Grid>)
 
@@ -102,9 +107,10 @@ return(
         <Box>
         <Grid container >
         {formQuestions}
+         <Button sx={{ m: 1 }} variant='contained' size="small" type='submit'>Submit</Button>
        </Grid> 
        </Box>
-        <Button sx={{ m: 1 }} variant='contained' size="small" type='submit'>Submit</Button>
+       
         
         </Form>
       </Formik>

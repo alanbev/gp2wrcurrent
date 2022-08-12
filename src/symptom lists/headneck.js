@@ -2,43 +2,53 @@ const headNeck=
 [
 {symptom:"hoarse",
 displayAs:"Unexplained hoarseness",
+questionGroup: "hoarse"
 },
 
 {symptom:"neckLump",
 displayAs:"Unexplained neck lump",
+questionGroup: "neckNodes"
 },
 
 {symptom:"oralUlcer",
 displayAs:"Oral ulcer for >3 weeks",
+questionGroup: "neckNodes"
 },
 
 {symptom:"oralLump",
 displayAs:"Lip or oral lump",
+questionGroup: "neckNodes"
 },
 
 {symptom:"OralRedPatch",
 displayAs:"Red or red/white oral patch (poss erythroleukoplakia)",
+questionGroup: "leukoplakia"
 },
 
 {symptom:"thyroid",
 displayAs:"Thyroid lump",
+questionGroup: "thyroid",
 },
 
 {symptom:"cns",
 displayAs:"CNS dysfunction",
+questionGroup: "cns",
 },
 
 {
 symptom: "squint",
-displayAs: "Squint (children)"
+displayAs: "Squint (children)",
+questionGroup: "squint",
 },
 
 {symptom: "lossRedReflex",
-displayAs: "Loss of red reflex (children)"
+displayAs: "Loss of red reflex (children)",
+questionGroup: "redReflex",
 },
 
 {symptom: "headache",
-displayAs: "Headache"
+displayAs: "Headache",
+questionGroup: "headache",
 }
 
 ]

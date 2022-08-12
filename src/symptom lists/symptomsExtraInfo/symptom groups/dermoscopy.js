@@ -6,8 +6,8 @@ const dermoscopy =[
     },
 
     {label: "Features:",
-    controlType: "checkbox group",
-    options: ["Atypical network", "Peripheral lines", "Pseudopods", "Soft white lines","Irregular brown /black dots or clods", "Grey-blue structures", "Structureless areas", "Atypical vascular pattern", "Multicomponent"]
+    controlType: "checkbox group extra wide",
+    options: ["Atypical network", "Peripheral lines", "Pseudopods", "Soft white lines","Irreg. brown /black dots or clods", "Grey-blue structures", "Structureless areas", "Atypical vascular pattern", "Multicomponent"]
     },
 
     {label: "Description",

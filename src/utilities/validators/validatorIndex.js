@@ -410,7 +410,7 @@ symptoms:[
     validator:validateCns,
     displayAs:"Brain / CNS Cancer",
     requirements:"",
-    specialty:["neurosurgery, neurology"]
+    specialty:["neurosurgery", "neurology"]
     },
 
 // haematological cancers

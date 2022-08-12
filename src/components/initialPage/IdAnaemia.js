@@ -41,6 +41,7 @@ const onSubmit=(values)=>
 let IsIdAnaemia=formUtils.idAnaemiaChecker(values)
 setIdMessage(`Iron deficiency criteria ${(IsIdAnaemia? "" : "not")} met`)
 let displayDelay=setTimeout(()=>{
+  props.setIdaValues(values)
   setIdMessage("")
   props.setAnaemia(IsIdAnaemia)
   },1000)

@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useState,  useRef } from 'react';
 import { useNavigate } from 'react-router-dom'
 import { Formik, Form, Field, ErrorMessage } from 'formik';
 import * as Yup from 'yup'
@@ -111,8 +111,8 @@ function SymptomForm(props) {
         
         </Form>
       </Formik>
-      <CheckMelanomaCriteria showMelanomaCriteria={showMelanomaCriteria} setMelanoma={setMelanoma}></CheckMelanomaCriteria>
-      <IdAnaemia showIdAnaemia={showIdAnaemia} setAnaemia={setAnaemia} />
+      <CheckMelanomaCriteria showMelanomaCriteria={showMelanomaCriteria} setMelanomaSevenPoint={props.setMelanomaSevenPoint} setMelanoma={setMelanoma}></CheckMelanomaCriteria>
+      <IdAnaemia showIdAnaemia={showIdAnaemia} setIdaValues={props.setIdaValues} setAnaemia={setAnaemia} />
 
 
     </Container>

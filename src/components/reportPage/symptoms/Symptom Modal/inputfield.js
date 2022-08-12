@@ -12,7 +12,7 @@ function InputField(props) {
    
 
     return (
-        <Box sx={{border:"solid", borderColor:"grey.300",borderRadius:"10px", width:"auto", margin:2}}>
+        <Box sx={{border:"solid", borderColor:"grey.300",borderRadius:"10px", width:"auto", margin:1}}>
         <label htmlFor={name}> {label} </label>
         <Field className="modalInputBox" type={type} id={name}  name={name} {...rest} />
        

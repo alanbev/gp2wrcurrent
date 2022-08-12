@@ -27,7 +27,7 @@ return(
       {symptomItems}
     </Box>
    
-    <StoryBox modalHasRun={modalHasRun}/> 
+    <StoryBox modalHasRun={modalHasRun} melanomaSevenPoint={props.melanomaSevenPoint}/> 
     
      <Box>
      <Button size="small" variant='contained' onClick={FinishedAdding}> Finished Adding Symptom Info </Button>
