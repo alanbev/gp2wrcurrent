@@ -8,7 +8,8 @@ const storyElements=
 
     endList:[// these are features which are placed after the symptom in the sentenec
     "Frequency",
-    "Present_for_several:"
+    "Present_for_several:",
+    "Duration:"
     ],
 
 
