@@ -7,7 +7,7 @@ options:["Painful", "Painless"]
 
 {label:"Blood clots:",
 controlType:"radio button",
-options:["Blood clots", "No blod clots"]
+options:["Blood clots", "No blood clots"]
 }, 
     
 {label:"Frequency",

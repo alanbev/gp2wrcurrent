@@ -14,7 +14,7 @@ const mass = [
     },
 
     { 
-    label:"Consistency:",
+    label:"Shape:",
     controlType:"radio button",
     options:["Smooth", "Irregular"]
     },

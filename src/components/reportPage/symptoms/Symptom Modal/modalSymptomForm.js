@@ -16,7 +16,7 @@ import DropDown from './dropdown';
 
 function ModalSymptomForm(props){
 
-const {extraSymptomDetails, setExtraSymptomDetails} = useContext(SymptomDetailsContext) 
+const {extraSymptomDetails} = useContext(SymptomDetailsContext) 
 
 const symptomGroup=props.symptomObject["symptomQuestionGroup"]
  const extraSymptoms = extraSymptomsIndex[symptomGroup]
@@ -33,10 +33,7 @@ const formValues=useRef()
  
  const onSubmit=(values)=>
    {
-    console.log(values, initialValues)
     extraSymptomDetails.push(values)
-    setExtraSymptomDetails(extraSymptomDetails)
-    console.log(values)
     props.handleClose()
    }
 

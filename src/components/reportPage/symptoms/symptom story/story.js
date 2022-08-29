@@ -10,10 +10,10 @@ const {extraSymptomDetails, setExtraSymptomDetails} = useContext(SymptomDetailsC
  
 
 
-let [text, setText] = useState("")
+const [text, setText] = useState()
 
 useEffect(()=>{setText(storyCore.writeSymptomText(extraSymptomDetails, props.melanomaSevenPoint, props.idaValues))})
-console.log(props.melanomaSevenPoint)
+
     return ( <Box>
 <Typography varient="subtext3">{text}</Typography>
 
