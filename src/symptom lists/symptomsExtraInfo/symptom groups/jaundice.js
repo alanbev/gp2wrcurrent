@@ -14,7 +14,7 @@ const jaundice=[
     {
     label:"Stools:",
     controlType:"radio button",
-    options:["Normal coloured", "Dark"]
+    options:["Normal coloured", "Pale"]
     },
 
     {

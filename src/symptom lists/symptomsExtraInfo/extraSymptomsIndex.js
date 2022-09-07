@@ -68,6 +68,7 @@ import labTestQuestions from './symptom groups/labTestQuestions.js'
 import ida from './symptom groups/ida.js'
 import fit from './symptom groups/fit.js'
 import imagingQuestions from './symptom groups/imagingQuestions.js'
+import dyspepsia from './symptom groups/dyspepsia.js'
 
 
 
@@ -93,6 +94,7 @@ massWithAbdoSite: massWithAbdoSite,
 massWithSide: massWithSide,
 ascites: ascites,
 dysphagia: dysphagia,
+dyspepsia:dyspepsia,
 haematemesis: haematemesis,
 rectalBleeding: rectalBleeding,
 cobh: cobh,

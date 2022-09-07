@@ -3,10 +3,8 @@ const arrayParser=(item)=>{
     let remainingItems= lengthArray
     let parsedArrayString=""
 
-    for (let text of item)
-        {
+    item.forEach(text => {
         parsedArrayString += text
-        console.log("entry",text )
         remainingItems --  
         if (remainingItems > 1)
             {
@@ -16,9 +14,12 @@ const arrayParser=(item)=>{
             {
             parsedArrayString += " & "
             }
-        else {parsedArrayString += " "}
-        return parsedArrayString
-        }
-}
+        else {parsedArrayString += " " 
+    }
+});
+
+return parsedArrayString
+    }
+
 
 export default arrayParser

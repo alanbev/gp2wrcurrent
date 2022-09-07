@@ -8,7 +8,7 @@ const rectalBleeding=[
         { 
         label:"Relationship to stool:",
         controlType:"checkbox group",
-        options:["Mixed with stool", "Separate from stool"],
+        options:["Mixed with the stool", "Separate from the stool"],
         },
 
 

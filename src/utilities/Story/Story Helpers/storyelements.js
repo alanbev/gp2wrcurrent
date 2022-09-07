@@ -10,7 +10,14 @@ const storyElements=
     "Frequency",
     "Occurs:",
     "Present_for_several:",
-    "Duration:"
+    "Duration:",
+    "Maximum_Temperature_(C)",
+    "Extent:",
+    "Containing:",
+    "Character:",
+    "Relationship_to_stool:",
+    "Type_of_lesion"
+
     ],
 
 

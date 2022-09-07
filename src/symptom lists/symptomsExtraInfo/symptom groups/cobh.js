@@ -7,14 +7,14 @@ const cobh = [
     },   
     
     { 
-    label:"Current Frequency:",
+    label:"Current frequency:",
     controlType:"radio button",
     options:["<2 stools/week,", "<1 stool/day", "1-3 stools/day", "4-5 stools day", "5-10 stools/day",">10 stools/day" ]
     },
 
     {label:"Change in consistency:",
     controlType:"radio button",
-    options:["No change", "Harder,", "Softer", "Liquid", "Alternating hard and soft"]
+    options:["No change", "Harder", "Softer", "Liquid", "Alternating hard and soft"]
     },
 
     {label:"Urgency:",

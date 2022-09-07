@@ -7,7 +7,7 @@ const dysphagia =[
     },
 
     { 
-    label:"Severity:",
+    label:"Extent:",
     controlType:"radio button",
     options:["For solids", "For Liquids","For saliva"],
     },

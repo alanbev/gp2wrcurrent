@@ -8,8 +8,14 @@ const rectalMass = [
 
     {label:"Involving",
     controlType:"checkbox group",
-    options:["Perianal skin", "Anal Canal", "Low rectum", "Near Fingertip"]
+    options:["Perianal skin", "Anal Canal", "Low rectal", "High rectal"]
     },
+
+    { label:"Type of lesion",
+    controlType:"radio button",
+    options:["Mass", "Ulcer", "Ulcerated mass"]
+    },
+
 
     { label:"Consistency:",
     controlType:"radio button",

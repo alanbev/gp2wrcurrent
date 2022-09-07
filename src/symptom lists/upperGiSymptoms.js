@@ -29,7 +29,7 @@ questionGroup: "dysphagia"},
 
 {symptom:"dyspepsia",
 displayAs:"Dyspepsia",
-questionGroup: "trunkPain"},
+questionGroup: "dyspepsia"},
 
 {symptom:"haematemesis",
 displayAs:"Haematemesis",
