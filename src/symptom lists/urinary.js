@@ -30,7 +30,7 @@ questionGroup: "haematuria",
 {
 symptom: "microHaematuria",
 displayAs:"Microscopic haematuria",
-questionGroup: "haematuria",
+questionGroup: "duration",
 }
 
 

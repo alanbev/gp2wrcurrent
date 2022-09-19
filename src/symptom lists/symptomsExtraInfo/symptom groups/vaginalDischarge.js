@@ -1,5 +1,11 @@
 const vaginalDischarge = [
 
+    {  
+    label:"Amount",
+    controlType:"radio button",
+    options:["Trace", "Smear", "Soaking", "Flooding"]
+    },
+
     {
     label:"Colour(s)",
     controlType:"checkbox group",
@@ -10,12 +16,6 @@ const vaginalDischarge = [
     label:"Blood stained",
     controlType:"radio button",
     options:["Yes", "No"]
-    },
-
-    {
-    label:"Amount",
-    controlType:"radio button",
-    options:["Trace", "Smear", "Soaking", "Flooding"]
     },
 
     {

@@ -21,13 +21,13 @@ questionGroup: "testisAbnormal"
 },
 
 {symptom: "testisOther",
-displayAs: "Other unexplained / persistent testicular symtoms",
+displayAs: "Other unexplained or persistent testicular symptoms",
 questionGroup: "sideDescriptionDuration",
 },
 
 {symptom: "sti",
 displayAs: "Untreated STI",
-questionGroup: "descriptionDuration",
+questionGroup: "sti",
 },
 
 {symptom: "penileMass",
@@ -39,10 +39,6 @@ questionGroup: "penileMass",
 displayAs: "Unexplained or persistent foreskin / glans symptoms",
 questionGroup: "foreskin",
 }
-
-
-
-
 
 ]
  export default maleGenital

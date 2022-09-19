@@ -27,10 +27,10 @@ import haematuria from './symptom groups/haematuria.js'
 import microHaematuria from './symptom groups/microHaematuria.js'
 import prostate from './symptom groups/prostate.js'
 import ed from './symptom groups/ed.js'
-import testisSize from '../testisSize.js'
+import testisSize from './symptom groups/testisSize.js'
 import testisAbnormal from './symptom groups/testisAbnormal.js'
 import sideDescriptionDuration from './symptom groups/SideDescriptionDuration.js'
-import descriptionDuration from './symptom groups/descriptionDuration.js'
+import sti from './symptom groups/sti.js'
 import penileMass from './symptom groups/penileMass.js'
 import foreskin from './symptom groups/foreskin.js'
 import vaginalDischarge from './symptom groups/vaginalDischarge.js'
@@ -109,7 +109,7 @@ ed: ed,
 testisSize: testisSize,
 testisAbnormal: testisAbnormal,
 sideDescriptionDuration: sideDescriptionDuration,
-descriptionDuration: descriptionDuration,
+sti: sti,
 penileMass: penileMass,
 foreskin: foreskin,
 vaginalDischarge: vaginalDischarge,

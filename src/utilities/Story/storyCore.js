@@ -1,20 +1,18 @@
-
-import { internal_resolveProps } from "@mui/utils";
-import symptomsIndex from "../../symptom lists/symptomsIndex"
 import arrayParser from "./Story Helpers/arrayParser";
 import weightLossProcessor from "./Story Helpers/non standard element processors/weightLossProcessor";
 import jaundiceProcessor from "./Story Helpers/non standard element processors/jaundiceProcessor";
 import cobhProcessor from "./Story Helpers/non standard element processors/cobhProcessor";
+import testisProcessor from "./Story Helpers/non standard element processors/testisProcessor";
 import storyElements from "./Story Helpers/storyelements"
+import itemTextTweaker from "./Story Helpers/itemTextTweaker";
 
-
-const storyCore={
-
+const storyCore=
+{
 writeSymptomText: (extraSymptomDetails, melanomaSevenPoint, idaValues)=>
 {
 let newSymptomGroup = ""
 let  newSymptomGroupForWrite =""
-let paragraph = "The patient complains of "
+let paragraph = "The patient has "
 let start=""
 const endList=storyElements.endList
 const middleList=storyElements.middleList
@@ -38,7 +36,6 @@ extraSymptomDetails.forEach(element => {
     elementsInEachSentence[sentenceIndex]=elementsInGroup
     })
 
- 
 extraSymptomDetails.forEach(element => {     
 // iterates thogugh the input from all the questions related to a particular symptom
     elementsInEachSentence[sentenceBeingWritten]= elementsInEachSentence[sentenceBeingWritten]-1
@@ -76,6 +73,11 @@ extraSymptomDetails.forEach(element => {
         }
         console.log("element",element)
 
+    if (Object.keys(element).includes("Size_(cm)") && element["Size_(cm)"] ==="")
+        {
+        start += " a"
+        }
+
     if (element.symptom === "Weight Loss")
         {
         sentence=weightLossProcessor(element)
@@ -87,6 +89,10 @@ extraSymptomDetails.forEach(element => {
     else if (element.symptom === "Change in Bowel Habit")
         {
         sentence=cobhProcessor(element)
+        }
+    else if (element.symptom === "Change in testicular shape / texture")
+        {
+         sentence=testisProcessor(element)   
         }
 
 
@@ -109,39 +115,9 @@ extraSymptomDetails.forEach(element => {
                         else {itemText=` ${element[item]}`}
 
 
-                        ///enty processors for individual entried
-                    
-                        if (element["symptom"] ==="Unexplained fever" && !isNaN(itemText))
-                            {
-                            itemText = ` with a temperature up to ${itemText} degrees celcius`
-                            }
-                         
-                        else if (Object.keys(element).includes("Size_(cm)") && !isNaN(itemText))
-                            {
-                            itemText = ` a ${itemText}cm`
-                            }
-                        else if (itemText === " other abdominal mass")
-                            {
-                            itemText = " abdominal mass"
-                            }
-
-                        else if (element["symptom"] ==="Haematemesis" && (itemText.includes("blood") || itemText.includes("coffee")))
-                            {
-                              itemText = ` containing ${itemText}`  
-                            }
-
-                        else if (element["symptom"] === "Rectal Bleeding" && (itemText.includes("blood")))
-                        {
-                            itemText = ` with ${itemText}`  
-                        }
-
-                        if (itemText ===" rectal or anal mass / ulcer") 
-                       
-                        { itemText=""
-                        itemText += (element["Involving"] === "" ? " rectal or anal" : "")
-
-                        itemText += (element["Type_of_lesion"] ==="" ? " mass or ulcer" : "")
-                        }
+                ///itemTextTweaker implements enty processors for individual entries
+            
+                itemText=itemTextTweaker(element, itemText)
 
                 if (!endList.includes(item) && !middleList.includes(item)) // puts items at correct place in sentence
                         {
@@ -169,7 +145,7 @@ extraSymptomDetails.forEach(element => {
                     end += itemText
                     }
                 }
-        
+
                 let ender=""
                 if (elementsInEachSentence[sentenceBeingWritten]===1 )
                     {

@@ -2,7 +2,7 @@ const testisAbnormal =[
         
         { 
         label:"Side",
-        controlType:"checkbox group",
+        controlType:"radio button",
         options:["Right", "Left", "Bilateral"]
         },
         {

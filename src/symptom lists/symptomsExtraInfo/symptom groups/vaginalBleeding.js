@@ -1,15 +1,14 @@
 const vaginalBleeding = [
+        {
+        label:"Amount",
+        controlType:"radio button",
+        options:["Trace", "Smear", "Soaking", "Flooding"]
+        },
 
         { 
         label:"Character:",
         controlType:"checkbox group",
         options:["Fresh blood", "Dark blood"],
-        },
-
-        {
-        label:"Amount",
-        controlType:"radio button",
-        options:["Trace", "Smear", "Soaking", "Flooding"]
         },
         
         {

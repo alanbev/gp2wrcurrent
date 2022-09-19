@@ -5,7 +5,7 @@ const sideDescriptionDuration =[
     options:["Right", "Left", "Bilateral"]
     },
 
-    {label:"Description",
+    {label: "Description",
     controlType:"text area",
     options:[]
     },

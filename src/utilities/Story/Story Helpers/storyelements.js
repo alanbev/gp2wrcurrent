@@ -1,9 +1,12 @@
 const storyElements=
 {
-    middleList:[//these are features which are placed immediately befor the symptom in the sentence
+//controls the order that items appear in sentences
+
+    middleList:[//these are features which are placed immediately before the symptom in the sentence
     "Site",
      "Site(s)",
      "symptom",
+     "Side"
     ],
 
     endList:[// these are features which are placed after the symptom in the sentenec
@@ -16,7 +19,17 @@ const storyElements=
     "Containing:",
     "Character:",
     "Relationship_to_stool:",
-    "Type_of_lesion"
+    "Type_of_lesion",
+    "Problem:",
+    "Blood_clots:",
+    "Nocturnal_erections:",
+    "Any other information:",
+    "Description",
+    "Infective_agent",
+    "Area_involved",
+    "Mass_or_Ulcer",
+    "Blood_stained",
+    "Problem"
 
     ],
 

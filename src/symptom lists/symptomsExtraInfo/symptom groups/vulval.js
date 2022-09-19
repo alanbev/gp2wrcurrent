@@ -1,19 +1,19 @@
 const vulval = [
 
         
-        {label:"Symptom",
+        {label:"Problem",
         controlType:"checkbox group",
         options:["Mass", "Ulcer ", "Bleeding"]
         },
         
-        {label:"Size of mass/ ulcer(cm)",
+        {label:"Size (cm)",
         controlType:"number",
         options:[]
         },
     
-        {label:"Involving",
+        {label:"Area involved",
         controlType:"checkbox group",
-        options:["Perineum", "Labia majora", "Labia minor", "Vaginal introitus", "Vagina"]
+        options:["Perineum", "Labia majora", "Labia minora", "Vaginal introitus", "Vagina"]
         },
     
         { label:"Consistency:",

@@ -1,19 +1,20 @@
 const penileMass= [
 
-    { 
-    label:"Mass or Ulcer",
-    controlType:"radio button",
-    options:["Mass", "Ulcer", "Ulcerating mass"]
-    },
-
+     
     {
     label:"Size (cm)",
     controlType:"text",
     options:[]
     },
 
+    {
+    label:"Mass or Ulcer",
+    controlType:"radio button",
+    options:["Mass", "Ulcer", "Ulcerating mass"]
+    },
+
     { 
-    label:"Involving",
+    label:"Area involved",
     controlType:"checkbox group",
     options:["Base", "Shaft", "Glans", "Foreskin"]
     },
@@ -25,7 +26,7 @@ const penileMass= [
     },
 
     { 
-    label:"Consistency:",
+    label:"Texture:",
     controlType:"radio button",
     options:["Smooth", "Irregular"]
     },
