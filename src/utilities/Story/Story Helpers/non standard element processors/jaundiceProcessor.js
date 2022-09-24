@@ -40,7 +40,7 @@ if (element["Alcohol Excess:"] !== "" || element["IV drug abuse:"] !== "" || ele
     {
     assembledElement += " They report"
     let featureList = []
-    const possibleFeatures=["Alcohol_Excess:", "IV drug_abuse:", "Foreign_Travel:"]
+    const possibleFeatures=["Alcohol_Excess:", "IV_drug_abuse:", "Foreign_Travel:"]
     possibleFeatures.forEach ((feature)=>
         {
         if (element[feature] !== "")
@@ -61,7 +61,7 @@ if (element["Alcohol Excess:"] !== "" || element["IV drug abuse:"] !== "" || ele
                 {
                 assembledElement +=  " a history of "   
                 }
-            assembledElement += describedFeature.toLowerCase().replace("_", " ").replace(":", "")
+            assembledElement += describedFeature.toLowerCase().replaceAll("_", " ").replace(":", "")
             
             switch (featureCount)
                 {
