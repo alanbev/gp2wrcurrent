@@ -7,7 +7,7 @@ const lungSigns = [
 
     {label:"Inspection",
     controlType:"checkbox group",
-    options:["Audible wheeze", "Poor expansion", "Paradoxycal breathing", "Pectus excavatum", "Barrelling" ]
+    options:["Audible wheeze", "Poor expansion", "Paradoxical breathing", "Pectus excavatum", "Barrelling" ]
     },
 
     {label:"Palpation",
@@ -17,7 +17,7 @@ const lungSigns = [
 
     {label:"Percussion",
     controlType:"checkbox group",
-    options:["Hyperresonant","Basal dullness", "upper lobe dullness", "Stoney dull" ]
+    options:["Hyperresonance","Basal dullness", "Upper lobe dullness", "Stoney dullness" ]
     },
 
     {label:"Ausculation",

@@ -7,7 +7,7 @@ const neckNodes = [
 
         {label:"Site(s)",
         controlType:"checkbox group",
-        options:["Anterior triangle", "Posterior triangle", "Supraclavicular", "Submandibular" ]
+        options:["Supraclavicular", "Submandibular", "Anterior triangle", "Posterior triangle"]
         },
 
         {

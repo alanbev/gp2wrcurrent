@@ -29,7 +29,9 @@ const storyElements=
     "Area_involved",
     "Mass_or_Ulcer",
     "Blood_stained",
-    "Problem"
+    "Problem",
+    "Relationship_to_sputum:",
+    "Findings"
 
     ],
 

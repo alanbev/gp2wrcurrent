@@ -3,6 +3,10 @@ import weightLossProcessor from "./Story Helpers/non standard element processors
 import jaundiceProcessor from "./Story Helpers/non standard element processors/jaundiceProcessor";
 import cobhProcessor from "./Story Helpers/non standard element processors/cobhProcessor";
 import testisProcessor from "./Story Helpers/non standard element processors/testisProcessor";
+import smokingProcessor from "./Story Helpers/non standard element processors/smokingProcessor";
+import asbestosProcessor from "./Story Helpers/non standard element processors/asbestosProcessor";
+import sobProcessor from "./Story Helpers/non standard element processors/sobProcessor";
+import chestExaminationProcessor from "./Story Helpers/non standard element processors/chestExaminationProcessor";
 import storyElements from "./Story Helpers/storyelements"
 import itemTextTweaker from "./Story Helpers/itemTextTweaker";
 
@@ -94,6 +98,26 @@ extraSymptomDetails.forEach(element => {
         {
          sentence=testisProcessor(element)   
         }
+    else if (element.symptom === 
+        "Patient is /has been smoker")
+    {
+     sentence=smokingProcessor(element)   
+    }
+
+    else if (element.symptom === "Asbestos exposure")
+    {
+     sentence=asbestosProcessor(element)   
+    }
+
+    else if (element.symptom === "Shortness of breath")
+    {
+     sentence=sobProcessor(element)   
+    }
+
+    else if (element.symptom === "Chest finding suggesting lung cancer")
+    {
+     sentence=chestExaminationProcessor(element)   
+    }
 
 
     else{

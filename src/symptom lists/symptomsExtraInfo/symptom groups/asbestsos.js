@@ -8,7 +8,7 @@ options:[]
 
 {label:"Frequency of exposure:",
 controlType:"radio button",
-options:["Most days", "Regular", "Intermittent"]
+options:["Most days", "Regularly", "Intermittently"]
 },
 
 {label:"Without protective equipment:",
@@ -17,8 +17,8 @@ options:["Yes", "No"]
 },
 
 {label:"Asbestos type(s):",
-controlType:"checkbox groups",
-options:["Serpentine (White)", "Amphibolites (blue/ brown"]
+controlType:"checkbox group",
+options:["Serpentine (white)", "Amphibolite (blue/ brown)"]
 },
 
 {label:"Last exposed (years)",

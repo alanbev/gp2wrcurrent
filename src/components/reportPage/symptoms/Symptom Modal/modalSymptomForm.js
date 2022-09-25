@@ -70,7 +70,7 @@ initialValues[symptom]=element}
 
       case "checkbox group":
         let gridSize = 4
-        if (symptom.options.length >6)
+        if (symptom.options.length >5)
           {gridSize = 8} 
         symptom["optionObject"]=symptomHandler.ListOptions(symptom.options, "checkbox")
         return (<Grid item  xs={gridSize} key={index}> <CheckboxGroup symptom={symptom}  key={0} /> </Grid>)

@@ -13,12 +13,17 @@ if ((Object.keys(element).includes("Size_(cm)") || Object.keys(element).includes
     itemText = ` a ${itemText}cm`
     }
 
+if (Object.keys(element).includes("Max_Size_(cm)") 
+ && !isNaN(itemText))
+    {
+    itemText = ` up to ${itemText}cm diameter`
+    }
+
 if (element["symptom"] ==="Unexplained fever" && !isNaN(itemText))
     {
     itemText = ` with a temperature up to ${itemText} degrees celcius`
     }
     
-
 else if (itemText === " other abdominal mass")
     {
     itemText = " abdominal mass"
@@ -228,7 +233,76 @@ else if (element["symptom"] === "Vaginal Mass")
             }     
     }
 }
-    
+else if (element["symptom"] === "Haemoptysis")
+    {
+    if (["mixed with sputum ", "frank blood"].some((item)=>{return itemText.includes(item)}))
+        {
+        itemText = ` (${itemText})`
+        }
+
+    else if (itemText.includes("blood"))
+        {
+        itemText = ` with  ${itemText}`
+        }
+
+    else if (["yes", "no"].some((item)=>{return itemText.includes(item)}))
+        {
+        itemText = ` ${(element["Character:"] === "" ? "" : " and")
+        } ${(itemText === "yes" ? " with" : "without")} blood clots`
+        }
+    }
+
+    else if (element["symptom"] ===  "Cough")
+    // puts an "a" in the sentence
+    {
+    if (element["Type_of_cough"] === "" && itemText.includes("cough"))
+        {
+        itemText = ` a cough`
+        }
+    else if (["dry", "productive"].some((item)=>{return itemText.includes(item)}))
+        { 
+        itemText = ` a ${itemText}`
+        }
+    }
+
+else if (element["symptom"] ===  "Persistent/ recurrent chest infection")
+    // puts an "a" in the sentence
+    {
+    if (itemText === " persistent/ recurrent chest infection")
+        {
+        if (element["Frequency"] === "" && element["Present_for_several:"] === "")
+            {
+            itemText = " a persistent or recurrent chest infection"
+            }
+        else  
+            { 
+            itemText = ` had a chest infection`
+            }
+        }
+    }
+
+else if (itemText ===   " supraclavicular / cervical lymphadenopathy")
+    {
+    if (element["Site(s)"] === " ")
+        {
+        itemText = "supraclavicular or cervical lymphadenopthy"
+        }
+    else 
+        {
+        itemText = " cervical lymphadenopthy"   
+        }
+    }
+
+else if (element["symptom"] === "Chest signs suggesting pleural disease")
+    if (itemText === " right" || itemText === " left")
+        {
+        itemText = `${itemText} sided`
+        }
+    if (element["Findings"] !== " ")
+        if (["poor expansion", "dullness to percussion", "decreased breath sounds", "pleural rub"].some((item)=>{return itemText.includes(item)}))
+         {
+        itemText = ` including ${itemText}`
+         }
     
 
 

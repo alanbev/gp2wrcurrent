@@ -1,7 +1,7 @@
 const arrayParser=(item)=>{
     let lengthArray=item.length
     let remainingItems= lengthArray
-    let parsedArrayString=""
+    let parsedArrayString=" "
     if (lengthArray>0)
         {
         item.forEach(text => {
@@ -15,7 +15,7 @@ const arrayParser=(item)=>{
                 {
                 parsedArrayString += " & "
                 }
-            else {parsedArrayString += " " 
+            else {parsedArrayString += "" 
                  }
             })
         }

@@ -9,8 +9,6 @@ const sob = [
     controlType:"radio button",
     options:["Yes","No"]
     },
-
-
    
     {
     label:"Frequency",
@@ -24,7 +22,7 @@ const sob = [
     options:["Days","Weeks","Months","Years"]
     },
 
- {label:"Any precipitating factors",
+ {label:"Any precipitating factors:",
     controlType:"text area",
     options:["Yes","No",]
     },
