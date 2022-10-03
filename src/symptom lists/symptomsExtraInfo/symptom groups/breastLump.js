@@ -5,7 +5,7 @@ const breastLump = [
     options:["Right", "Left", ]
     },
 
-    {label:"Location",
+    {label:"Site",
     controlType:"radio button",
     options:["Upper outer", "Upper inner", "Lower outer", "Lower inner", "Sub-areolar"]
     },

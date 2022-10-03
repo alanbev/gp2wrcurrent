@@ -7,15 +7,15 @@ const axillaLump= [
     },
 
     {
-    label:"Size (cm)",
+    label:"Max Size (cm)",
     controlType:"text",
     options:[]
     },
 
     { 
-    label:"Side(s)",
-    controlType:"checkbox group",
-    options:["Right", "Left", "Central"]
+    label:"Side",
+    controlType:"radio button",
+    options:["Right", "Left", "Bilateral"]
     },
 
     { 

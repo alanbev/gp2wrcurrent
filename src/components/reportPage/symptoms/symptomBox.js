@@ -23,6 +23,8 @@ return(
     <Typography variant="subtext">
     You have indicated that the patient has the following symptoms.  You may want to provide additional information on some of these using the "Add Info" Buttons next to each symptom.
     </Typography>
+   <p><Typography variant="subtext">  </Typography></p> 
+    
     <Box>
       {symptomItems}
     </Box>

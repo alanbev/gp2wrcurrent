@@ -14,14 +14,19 @@ if ((Object.keys(element).includes("Size_(cm)") || Object.keys(element).includes
     }
 
 if (Object.keys(element).includes("Max_Size_(cm)") 
- && !isNaN(itemText))
+ && !isNaN(itemText) && itemText !== "  ")
     {
-    itemText = ` up to ${itemText}cm diameter`
+    itemText = ` up to ${itemText}cm diameter` 
     }
 
 if (element["symptom"] ==="Unexplained fever" && !isNaN(itemText))
     {
     itemText = ` with a temperature up to ${itemText} degrees celcius`
+    }
+
+if (itemText === "single")
+    {
+    itemText = "a single"
     }
     
 else if (itemText === " other abdominal mass")
@@ -303,18 +308,67 @@ else if (element["symptom"] === "Chest signs suggesting pleural disease")
          {
         itemText = ` including ${itemText}`
          }
-    
 
+ else if (element["symptom"] === "Unexplained breast lump")
+    {
+    if ([" upper outer", " upper inner", " lower outer", " lower inner"].some((item)=>{return itemText.includes(item)}))
+        {
+        itemText = ` ${itemText} quadrant`
+        }
+    if (itemText === " unexplained breast lump")
+        {
+        itemText = " breast lump"
+        }
+    }
 
+else if (itemText ===  " unilateral nipple discharge")
+    {
+    itemText = " nipple discharge"
+    }
 
-    
+else if (element["symptom"] ===  
+"Other concerning breast changes")
+    { 
+    if (element["Description"] !== "")
+    {
+    if (![" left", " right", " bilateral", " concerning breast changes", " days", " weeks"," months"," years"].some((item)=>{return itemText.includes(item)}))
+        {   
+        itemText = ` described as ${element["Description"]}`
+        }
+    }
 
-    
+    if ([" left", " right", " bilateral"].includes(itemText))
+        {
+        itemText=""
+        }
 
-    
+    if (itemText ===" other concerning breast changes")
+       {
+        if (element["Side"] ==="")
+        {
+        itemText = " concerning breast changes"
+        }
+        else
+        {
+        itemText =` concerning ${element["Side"].toLowerCase()} breast changes`
+        }
+       }
+    }
 
+    else if (element["symptom"]=== "Unexplained lump in axilla" )
+        {
+        if ([" left", " right", " bilateral"].some((item)=>{return itemText.includes(item)}))
+            {   
+            itemText = ""
+            }
+            
+        if (itemText === " unexplained lump in axilla")
+            {
+            itemText = ` ${(element["Side"] === "Bilateral" ? "bilateral" : "")} ${((element["Number:"] === "Multiple" ||  element["Side"] === "Bilateral") ? " lumps" : " lump")} in the ${(element["Side"] !== "Bilateral" ? element["Side"].toLowerCase() : "")} ${(element["side"] === "Bilateral" ? " axillae": " axilla")}`
+            }
+        }
 
-
+   
     
 
 

@@ -7,6 +7,8 @@ import smokingProcessor from "./Story Helpers/non standard element processors/sm
 import asbestosProcessor from "./Story Helpers/non standard element processors/asbestosProcessor";
 import sobProcessor from "./Story Helpers/non standard element processors/sobProcessor";
 import chestExaminationProcessor from "./Story Helpers/non standard element processors/chestExaminationProcessor";
+import nippleRetractionProcessor from "./Story Helpers/non standard element processors/nippleRetractionProcessor";
+import breastSkinChangesProcessor from "./Story Helpers/non standard element processors/breastSkinChangesProcessor";
 import storyElements from "./Story Helpers/storyelements"
 import itemTextTweaker from "./Story Helpers/itemTextTweaker";
 
@@ -81,44 +83,59 @@ extraSymptomDetails.forEach(element => {
         {
         start += " a"
         }
-
+// calls dedicated code modules for processing complex sentences.
     if (element.symptom === "Weight Loss")
         {
         sentence=weightLossProcessor(element)
         }
+
     else if (element.symptom === "Jaundice")
         {
         sentence=jaundiceProcessor(element)
         }
+
     else if (element.symptom === "Change in Bowel Habit")
         {
         sentence=cobhProcessor(element)
         }
+
     else if (element.symptom === "Change in testicular shape / texture")
         {
          sentence=testisProcessor(element)   
         }
+
     else if (element.symptom === 
         "Patient is /has been smoker")
-    {
-     sentence=smokingProcessor(element)   
-    }
+        {
+        sentence=smokingProcessor(element)   
+        }   
 
     else if (element.symptom === "Asbestos exposure")
-    {
-     sentence=asbestosProcessor(element)   
-    }
+        {
+        sentence=asbestosProcessor(element)   
+        }
 
     else if (element.symptom === "Shortness of breath")
-    {
-     sentence=sobProcessor(element)   
-    }
+        {
+        sentence=sobProcessor(element)   
+        }
 
     else if (element.symptom === "Chest finding suggesting lung cancer")
-    {
-     sentence=chestExaminationProcessor(element)   
-    }
+        {
+        sentence=chestExaminationProcessor(element)   
+        }
 
+    else if (element.symptom === "Unilateral nipple retraction")
+        {
+        sentence = nippleRetractionProcessor(element)
+        }
+
+    else if (element.symptom === "Skin changes suggesting breast cancer")
+        {
+        sentence = breastSkinChangesProcessor(element)
+        }
+
+// generic sentence constructor - uses itemTextTweaker to make small modifications to sentence elenents//
 
     else{
         for (let item in element)
@@ -139,8 +156,6 @@ extraSymptomDetails.forEach(element => {
                         else {itemText=` ${element[item]}`}
 
 
-                ///itemTextTweaker implements enty processors for individual entries
-            
                 itemText=itemTextTweaker(element, itemText)
 
                 if (!endList.includes(item) && !middleList.includes(item)) // puts items at correct place in sentence

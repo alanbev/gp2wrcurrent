@@ -1,5 +1,9 @@
 const breastSkin = [
-
+    {
+    label:"Side",
+    controlType:"radio button",
+    options:["Right", "Left", "Bilateral"]
+    },
 
     {label:"Abnormality",
     controlType:"checkbox group",
@@ -14,7 +18,7 @@ const breastSkin = [
 
     
     {label:"Underlying lump",
-    controlType:"checkbox group",
+    controlType:"radio button",
     options:[ "Yes","No"]
     },
 

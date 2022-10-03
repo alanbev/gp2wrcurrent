@@ -4,9 +4,10 @@ const storyElements=
 
     middleList:[//these are features which are placed immediately before the symptom in the sentence
     "Site",
-     "Site(s)",
-     "symptom",
-     "Side"
+    "Site(s)",
+    "symptom",
+    "Side",
+    "Area(s)_of_axilla"
     ],
 
     endList:[// these are features which are placed after the symptom in the sentenec
@@ -31,7 +32,8 @@ const storyElements=
     "Blood_stained",
     "Problem",
     "Relationship_to_sputum:",
-    "Findings"
+    "Findings",
+    "Max_Size_(cm)"
 
     ],
 

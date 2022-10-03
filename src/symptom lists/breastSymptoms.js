@@ -26,7 +26,7 @@ const breastSymptoms=[
     },
 
     {symptom:"axillaLump",
-    displayAs:"Unnexplained lump in axilla",
+    displayAs:"Unexplained lump in axilla",
     questionGroup: "axillaLump"  
     }
 
