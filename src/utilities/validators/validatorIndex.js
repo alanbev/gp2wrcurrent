@@ -366,7 +366,7 @@ symptoms:[
     {path:"squamous",
     symptoms:["squamous"],
     validator:validateSquamous,
-    displayAs:"Melanoma",
+    displayAs:"Squamous Cell Carcinoma",
     requirements:"",
     specialty:["dermatology"]
     },

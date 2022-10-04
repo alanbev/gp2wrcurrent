@@ -23,7 +23,7 @@ questionGroup:"skinLesion"
 
 
 {symptom:"basal",
-displayAs:"Appearances suspicous of basal cell carcinoma",
+displayAs:"Appearances suspicious of basal cell carcinoma",
 questionGroup:"skinLesion"
 },
 

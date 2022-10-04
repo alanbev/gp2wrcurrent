@@ -9,6 +9,9 @@ import sobProcessor from "./Story Helpers/non standard element processors/sobPro
 import chestExaminationProcessor from "./Story Helpers/non standard element processors/chestExaminationProcessor";
 import nippleRetractionProcessor from "./Story Helpers/non standard element processors/nippleRetractionProcessor";
 import breastSkinChangesProcessor from "./Story Helpers/non standard element processors/breastSkinChangesProcessor";
+import pigmentedSkinProcessor from "./Story Helpers/non standard element processors/pigmentedSkinProcessor";
+import dermoscopyProcessor from "./Story Helpers/non standard element processors/dermoscopyProcesor";
+import skinLesionProcessor from "./Story Helpers/non standard element processors/skinLesionProcessor";
 import storyElements from "./Story Helpers/storyelements"
 import itemTextTweaker from "./Story Helpers/itemTextTweaker";
 
@@ -79,10 +82,7 @@ extraSymptomDetails.forEach(element => {
         }
         console.log("element",element)
 
-    if (Object.keys(element).includes("Size_(cm)") && element["Size_(cm)"] ==="")
-        {
-        start += " a"
-        }
+ 
 // calls dedicated code modules for processing complex sentences.
     if (element.symptom === "Weight Loss")
         {
@@ -135,9 +135,31 @@ extraSymptomDetails.forEach(element => {
         sentence = breastSkinChangesProcessor(element)
         }
 
+    else if (element.symptom === "Pigmented skin lesion")
+        {
+        sentence = pigmentedSkinProcessor(element, melanomaSevenPoint)
+        }
+
+    else if (element.symptom === "Dermoscopy suggests melanoma")
+        {
+        sentence = dermoscopyProcessor(element)
+        }
+
+    else if (element.symptomGroup === "skinLesion" || element.symptomGroup === "skinNoSize" )
+        {
+        sentence = skinLesionProcessor(element)
+        }
+
+
 // generic sentence constructor - uses itemTextTweaker to make small modifications to sentence elenents//
 
     else{
+
+        if (Object.keys(element).includes("Size_(cm)") && element["Size_(cm)"] ==="")
+        {
+        start += " a"
+        }
+
         for (let item in element)
             {
             if(typeof(element[item])!=="undefined" && (element[item])!=="" && element[item] !== null && item !== "symptomGroup")// skips empty items
@@ -184,7 +206,7 @@ extraSymptomDetails.forEach(element => {
                     end += itemText
                     }
                 }
-
+            
                 let ender=""
                 if (elementsInEachSentence[sentenceBeingWritten]===1 )
                     {

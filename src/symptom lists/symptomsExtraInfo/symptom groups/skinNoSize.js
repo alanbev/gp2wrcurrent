@@ -5,7 +5,7 @@ const skinNoSize = [
     options:[]
     },
  
-    {label:"Description",
+    {label:"Description:",
     controlType:"text area",
     options:[]
     },

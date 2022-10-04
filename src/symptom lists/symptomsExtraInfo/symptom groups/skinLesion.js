@@ -5,12 +5,12 @@ const skinLesion = [
     options:[]
     },
 
-    {label:"Size",
+    {label:"Size (cm)",
     controlType:"number",
     options:[]
     },
     
-    {label:"Description",
+    {label:"Description:",
     controlType:"text area",
     options:[]
     },
