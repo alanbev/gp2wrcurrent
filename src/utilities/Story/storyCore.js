@@ -12,6 +12,7 @@ import breastSkinChangesProcessor from "./Story Helpers/non standard element pro
 import pigmentedSkinProcessor from "./Story Helpers/non standard element processors/pigmentedSkinProcessor";
 import dermoscopyProcessor from "./Story Helpers/non standard element processors/dermoscopyProcesor";
 import skinLesionProcessor from "./Story Helpers/non standard element processors/skinLesionProcessor";
+import mskProcessor from "./Story Helpers/non standard element processors/mskProcessor";
 import storyElements from "./Story Helpers/storyelements"
 import itemTextTweaker from "./Story Helpers/itemTextTweaker";
 
@@ -149,6 +150,11 @@ extraSymptomDetails.forEach(element => {
         {
         sentence = skinLesionProcessor(element)
         }
+
+    else if (element.symptomGroup === "siteDescriptionDuration")
+    {
+    sentence = mskProcessor(element)
+    }
 
 
 // generic sentence constructor - uses itemTextTweaker to make small modifications to sentence elenents//

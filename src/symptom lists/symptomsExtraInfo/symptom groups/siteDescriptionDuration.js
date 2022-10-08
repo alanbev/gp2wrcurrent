@@ -6,7 +6,7 @@ const siteDescriptionDuration=[
     options:[]
     },
     
-    {label:"Description",
+    {label:"Description:",
     controlType:"text area",
     options:[]
     },
