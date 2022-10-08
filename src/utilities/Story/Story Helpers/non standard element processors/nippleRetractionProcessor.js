@@ -23,7 +23,6 @@ if (element["Present_for_several:"] !== "")
     }
 }
 
-assembledElement += "."
 
 return (assembledElement)
 }

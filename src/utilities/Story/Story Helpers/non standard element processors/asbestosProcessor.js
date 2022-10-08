@@ -33,8 +33,6 @@ if (element["Last_exposed_(years)"] !== "")
 assembledElement += ` up until ${element["Last_exposed_(years)"]} years ago`
 }
 
-assembledElement += "."
-
 return (assembledElement)
 }
 

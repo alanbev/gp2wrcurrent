@@ -184,7 +184,7 @@ extraSymptomDetails.forEach(element => {
                         else {itemText=` ${element[item]}`}
 
 
-                itemText=itemTextTweaker(element, itemText)
+                itemText=itemTextTweaker(element, item, itemText)
 
                 if (!endList.includes(item) && !middleList.includes(item)) // puts items at correct place in sentence
                         {
@@ -199,20 +199,13 @@ extraSymptomDetails.forEach(element => {
 
                 else 
                     {
-                    if (item === "Present_for_several:" || item === "Duration:")
-                        if (element["symptom"]==="Weight Loss")
-                        
-                            {
-                             end += " over several "   
-                            } 
-                        else
-                            {
-                            end += " for several "   
-                            } 
+                  
                     end += itemText
                     }
                 }
-            
+                sentence = beginning + middle + end
+            }
+        }
                 let ender=""
                 if (elementsInEachSentence[sentenceBeingWritten]===1 )
                     {
@@ -223,9 +216,9 @@ extraSymptomDetails.forEach(element => {
                     ender=(elementsInEachSentence[sentenceBeingWritten]>2 ? ": " : " and")
                     }
 
-                sentence = beginning + middle + end + ender
-                }
-            }
+                 sentence += ender
+                
+            
  paragraph += start
        paragraph += sentence 
        sentence=""

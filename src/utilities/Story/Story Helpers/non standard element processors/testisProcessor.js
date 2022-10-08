@@ -70,7 +70,6 @@ if (element["Present_for_several:"] !== "")
     assembledElement += ` for several ${element["Present_for_several:"].toLowerCase()}`
     }
 
-assembledElement += "."
 
 return (assembledElement)
 }

@@ -28,7 +28,6 @@ if (element["Stopped_smoking:"] === "Yes")
         }
     }
 
-assembledElement += "."
 
 return (assembledElement)
 }

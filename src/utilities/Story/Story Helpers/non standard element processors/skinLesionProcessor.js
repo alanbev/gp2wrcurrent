@@ -52,7 +52,6 @@ if (element["Present_for_several:"] !== "")
 assembledElement += ` which has been present for several ${(element["Present_for_several:"]).toLowerCase()}`
 }
 
-assembledElement += "."
 
 return (assembledElement)
 }

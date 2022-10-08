@@ -25,7 +25,7 @@ if (element["Inspection"].length !== 0)
 if (element["Palpation"].length !== 0)
 {
 let inspectionFindings = (arrayParser(element["Palpation"]).toLowerCase())
-assembledElement += `.   On palpation there was ${inspectionFindings}`
+assembledElement += `.  On palpation there was ${inspectionFindings}`
 }
 
 
@@ -54,7 +54,7 @@ if (element["Any_other_findings"] !== "")
     assembledElement += `.  Additional examination findings were ${element["Any_other_findings"]}`
     }
 
-assembledElement += "."
+
 
 return (assembledElement)
 }

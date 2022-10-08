@@ -34,11 +34,11 @@ if (element["Stools:"] !== "")
     assembledElement += ` ${element["Stools:"].toLowerCase()} stools`
     }
 
-assembledElement += "."
+
 
 if (element["Alcohol Excess:"] !== "" || element["IV drug abuse:"] !== "" || element["Foreign Travel:"] !== "")
     {
-    assembledElement += " They report"
+    assembledElement += ". They report"
     let featureList = []
     const possibleFeatures=["Alcohol_Excess:", "IV_drug_abuse:", "Foreign_Travel:"]
     possibleFeatures.forEach ((feature)=>

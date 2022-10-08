@@ -27,7 +27,6 @@ if (element["Any_precipitating_factors:"] !== "")
     assembledElement += ` precipitated by ${element["Any_precipitating_factors:"] }`
     }
 
-assembledElement += "."
 
 return (assembledElement)
 }

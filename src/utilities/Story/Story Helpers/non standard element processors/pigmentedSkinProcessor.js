@@ -50,7 +50,7 @@ if (element["Use_info_from_checklist:"] === "Yes")
         }
     let pointsText = arrayParser(pointList)
 
-    assembledElement += `  The lesion has concering features from the melanoma seven point checklist including ${pointsText}.`
+    assembledElement += `.  The lesion has concering features from the melanoma seven point checklist including ${pointsText}`
     }
 
 return (assembledElement)

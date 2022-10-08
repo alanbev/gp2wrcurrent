@@ -1,4 +1,4 @@
-const itemTextTweaker=(element,itemText)=>
+const itemTextTweaker=(element, item, itemText)=>
 //handles minor changes to individual items of structured data in the forms to suit text i.e not needing dedicated module to process the form return. More extensive changes are handled by modules in folder "non standard element processors"
 {
     console.log(element["symptom"])
@@ -28,8 +28,19 @@ if (itemText === "single")
     {
     itemText = "a single"
     }
-    
-else if (itemText === " other abdominal mass")
+
+if (item === "Present_for_several:" || item === "Duration:")
+    if (element["symptom"]==="Weight Loss")
+
+        {
+        itemText+= ` over several ${itemText.toLowerCase()}`   
+        } 
+    else
+        {
+        itemText += ` for several ${itemText.toLowerCase()}`  
+        } 
+
+if (itemText === " other abdominal mass")
     {
     itemText = " abdominal mass"
     }

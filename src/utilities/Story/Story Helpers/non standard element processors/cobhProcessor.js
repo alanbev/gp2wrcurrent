@@ -82,11 +82,10 @@ if (element["Present_for_several:"] !== "")
     assembledElement += ` for several ${element["Present_for_several:"].toLowerCase()}`
     }
 
-assembledElement += "."
 
 if (element["Urgency"] !== "" || element["Tenesmus"] !== "" || element["Incontinence / Soiling"] !== "")
     {
-    assembledElement += " They report"
+    assembledElement += ". They report"
     let featureList = []
     const possibleFeatures=["Urgency:", "Tenesmus:", "Incontinence / Soiling:"]
     possibleFeatures.forEach ((feature)=>
@@ -113,7 +112,7 @@ if (element["Urgency"] !== "" || element["Tenesmus"] !== "" || element["Incontin
             
             switch (featureCount)
                 {
-                case 1:  assembledElement += ". "
+                case 1:  assembledElement += ""
                 break
 
                 case 2:  assembledElement += " and "

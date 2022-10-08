@@ -24,7 +24,7 @@ if ((element["Approx_Previous_Weight_(kg)"] !== "") && (element["Approx_Weight_N
     assembledElement += ` over several ${element["Duration:"].toLowerCase()}`
     }
 
-    assembledElement += "."
+ 
 
 
 return (assembledElement)
