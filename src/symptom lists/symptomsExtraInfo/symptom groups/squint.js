@@ -5,9 +5,9 @@ const squint =[
     options:["Right", "Left"]
     },
 
-    {label:"Type",
+    {label:"Type of squint",
     controlType:"radio button",
-    options:["Esotropia", "Exotropia", "Hypertropia","Hypotropia"]
+    options:["Esotropic", "Exotropic", "Hypertropic","Hypotropic"]
     },
 
     {label:"Description",

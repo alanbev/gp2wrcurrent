@@ -1,5 +1,9 @@
+import arrayParser from "./arrayParser"
+
 const itemTextTweaker=(element, item, itemText)=>
 //handles minor changes to individual items of structured data in the forms to suit text i.e not needing dedicated module to process the form return. More extensive changes are handled by modules in folder "non standard element processors"
+
+//some code written to determine item from itemText - item now sent to this function so this code could be improved to use item instead- futrue work
 {
     console.log(element["symptom"])
 if (itemText === " smear" || itemText === " trace")
@@ -8,7 +12,7 @@ if (itemText === " smear" || itemText === " trace")
     }
 
 if ((Object.keys(element).includes("Size_(cm)") || Object.keys(element).includes("Size (cm)"
-)) && !isNaN(itemText))
+)) && !isNaN(itemText) && itemText !=="  ")
     {
     itemText = ` a ${itemText}cm`
     }
@@ -37,7 +41,7 @@ if (item === "Present_for_several:" || item === "Duration:")
         } 
     else
         {
-        itemText += ` for several ${itemText.toLowerCase()}`  
+        itemText = ` for several ${itemText.toLowerCase()}`  
         } 
 
 if (itemText === " other abdominal mass")
@@ -379,11 +383,112 @@ else if (element["symptom"] ===
             }
         }
 
-   
+   else if (itemText === " unexplained neck lump" )
+    {
+    itemText =` neck ${(element["Side"] === "Bilateral" ? "lumps" : "lump")}`
+    }
+
+    else if (itemText === " oral ulcer for >3 weeks")
+        {
+        itemText = ` ${(element["Site"] ===  
+        " " ? "oral " : "")} ${(element["Mass_or_Ulcer"] === "" ? "ulcer" : "")}`
+        }
+    else if (itemText === " lip or oral lump")
+    {
+    itemText = ` ${(element["Site"] ===  
+    " " ? "lip or oral " : "")} ${(element["Mass_or_Ulcer"] === "" ? "lump" : "")}`
+    }
+
+else if (element["symptom"] ===  
+"Red or red/white oral patch (poss erythroleukoplakia)")
+    {
+    if (item === "Side_of_mouth")
+        {
+        itemText = ""
+        }
+
+    if (item === "Area_involved" && element["Area_involved"] !== " ")
+        {
+        itemText = ` involving their ${(element["Side_of mouth"] !== "" ? (element["Side_of_mouth"].toLowerCase()) : "")}
+            ${itemText}`
+        }
+    else if (item === "Area_involved" && element["Side_of_mouth"] !== " ")
+        {
+        itemText = ` involving the ${(element["Side_of_mouth"] === "Central" ? "centre of the mouth" : `the ${element["Side_of_mouth"].toLowerCase()} side of their mouth`)}`
+        }
+
+    if (item === "Features" && element["Features"] !==" ")
+        {
+        itemText = ` with ${itemText}`
+        }
+
+    if (item ===  "Features_suggesting" && element["Features_suggesting"] !== " ")
+        {
+        itemText = ` suggestive of  ${itemText}`
+        }
+
+    if (item === "symptom")
+        {
+        itemText = ` oral patch ${element["Features_suggesting"] ===" " ? " suggestive of leukoplakia" : ""}`
+        }
+    }
+
+
+if (element["symptom"] === "thyroid")
+    {
     
+    if (item === "Thyroid_Auscultation:" && element["Thyroid_Auscultation:"] !== "")
+        {
+        itemText = `${(element["Thyroid_Auscultation:"]  === "Bruit" ? " with an" : " with no")} audible bruit on auscultation`
+        }
+    
+    if (item === "symptom")
+        {
+        if (element["Nodularity"] !== "Diffusely enlarged")
+            {
+            itemText = " thyroid lump"
+            }
+        }   
+    }
 
+if (element["symptom"] === "Squint (children)")
+    {
+    if (item === "symptom")
+       {
+        itemText = " squint"
+       }
+    else if (item === "Description"  && element["Description"] !== "") 
+        {
+        itemText = ` described as ${element["Description"]}`
+        }    
+    }
 
+if (element["symptom"] === "Headache")
+    {
+    if (item === "Side(s)")
+        {
+        itemText = itemText.replace("right", "right sided")
+        itemText = itemText.replace("left", "left sided")
+        }
 
+    if (item === "Headache_features" && (element["Headache_features"].length > 0 || element["Other_features"] !== ""))
+        { 
+        let featureList = []  
+        featureList.push(...element["Headache_features"])
+        if (element["Other_features"] !== "")
+            {
+            featureList.push(element["Other_features"])
+            }
+        itemText = arrayParser(featureList)
+        itemText= ` with ${itemText}`
+        }
+    if (item === "Other_features")
+        {
+        itemText = ""
+        }
+
+    
+    }
 return itemText
 }
 

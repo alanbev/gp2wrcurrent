@@ -12,13 +12,13 @@ const mouthMass =
 
     {label:"Site",
     controlType:"checkbox group",
-    options:["Upper lip", "Lower lip", "Lower gum", "Upper Gum", "Inner cheek", "Palatte", "Anterior tongue", "Posterior tongue", "Floor", "Tonsil", "Oropharynx"]
+    options:["Upper lip", "Lower lip", "Lower gum", "Upper Gum", "Inner cheek", "Palatte", "Anterior tongue", "Posterior tongue", "Mouth floor", "Tonsil", "Oropharynx"]
     },
 
     { 
-    label:"Nature:",
+    label:"Mass or Ulcer",
     controlType:"radio button",
-    options:["Mass", "Ulcer", "Ulcerated Mmss"]
+    options:["Mass", "Ulcer", "Ulcerated Mass"]
     },
     
     { 

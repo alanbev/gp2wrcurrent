@@ -17,7 +17,7 @@ const hoarse =[
 
     {label:"Frequency:",
     controlType:"radio button",
-    options:["Occasonal", "Frequent","Continuous"]
+    options:["Occasonally ", "Frequently ","Continuously "]
     },
 
 

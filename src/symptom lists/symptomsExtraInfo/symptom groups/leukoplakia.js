@@ -19,7 +19,7 @@ const leukoplakia =
 
     {label:"Features",
     controlType:"checkbox group",
-    options:["Nodules","Pebbled", "Ulceration","Increased firmness", "Bleeding"]
+    options:["Nodules","Pebbling", "Ulceration","Increased firmness", "Bleeding"]
     },
 
 
@@ -28,14 +28,14 @@ const leukoplakia =
     options:["Proliferative verrucous leukoplakia ", " Oral hairy leukoplakia"]
     },
 
-   {label:"Side",
-    controlType:"checkbox group",
+   {label: "Side of mouth",
+    controlType:"radio button",
     options:["Right", "Left", "Central"]
     },
 
-    {label:"Site",
+    {label:"Area involved",
     controlType:"checkbox group",
-    options:["Upper lip", "Lower lip", "Lower gum", "Upper Gum", "Inner cheek", "Palatte", "Anterior tongue", "Posterior tongue", "Floor", "Tonsil", "Oropharynx"]
+    options:["Upper lip", "Lower lip", "Lower gum", "Upper Gum", "Inner cheek", "Palatte", "Anterior tongue", "Posterior tongue", "mouth floor", "Tonsil", "Oropharynx"]
     },
 
 

@@ -50,8 +50,7 @@ const storyCore = {
                     element[item] !== null &&
                     item !== "symptomGroup"
                 ) {
-                    // skips empty items
-                    console.log(typeof element[item]);
+                    // skips empty items;
                     if (
                         typeof element[item] !== "string" &&
                         typeof element[item] !== "number"

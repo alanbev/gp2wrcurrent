@@ -95,7 +95,6 @@ if (element["Urgency"] !== "" || element["Tenesmus"] !== "" || element["Incontin
             featureList.push(feature)
             }
         })
-        console.log("featureList",featureList)
         let featureCount=featureList.length
 
         featureList.forEach((describedFeature)=>

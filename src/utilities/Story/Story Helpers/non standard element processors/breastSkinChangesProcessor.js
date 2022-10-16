@@ -16,7 +16,6 @@ assembledElement += " breast skin changes which are concerning for breast cancer
 
  if (element["Other_abnormality"] !== "")
     {
-    console.log(abnormalities, element["Other_abnormality"])
     other_abnormality = element["Other_abnormality"]
     abnormalities.push(other_abnormality)
 

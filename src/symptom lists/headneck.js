@@ -12,12 +12,12 @@ questionGroup: "neckNodes"
 
 {symptom:"oralUlcer",
 displayAs:"Oral ulcer for >3 weeks",
-questionGroup: "neckNodes"
+questionGroup: "mouthMass"
 },
 
 {symptom:"oralLump",
 displayAs:"Lip or oral lump",
-questionGroup: "neckNodes"
+questionGroup: "mouthMass"
 },
 
 {symptom:"OralRedPatch",
@@ -28,6 +28,11 @@ questionGroup: "leukoplakia"
 {symptom:"thyroid",
 displayAs:"Thyroid lump",
 questionGroup: "thyroid",
+},
+
+{symptom: "headache",
+displayAs: "Headache",
+questionGroup: "headache",
 },
 
 {symptom:"cns",
@@ -46,10 +51,7 @@ displayAs: "Loss of red reflex (children)",
 questionGroup: "redReflex",
 },
 
-{symptom: "headache",
-displayAs: "Headache",
-questionGroup: "headache",
-}
+
 
 ]
 export default headNeck

@@ -1,8 +1,8 @@
 const thyroid =[
 
-    {label:"Number of nodule:",
+    {label:"Nodularity",
     controlType:"radio button",
-    options:["Single", "Multiple", "Diffuse enlargement"]
+    options:["Single nodule", "Multinodular", "Diffusely enlarged"]
     },
 
     {label:"Side",
@@ -10,7 +10,7 @@ const thyroid =[
     options:["Right", "Left", "Central"]
     },
 
-    {label:"Max Size (cm)",
+    {label:"Size (cm)",
     controlType:"text",
     options:[]
     },
@@ -31,7 +31,7 @@ const thyroid =[
     options:["Tender", "Non-tender"]
     },
 
-    {label:"Auscultation:",
+    {label:"Thyroid Auscultation:",
     controlType:"radio button",
     options:["Bruit", "No bruit"]
     },

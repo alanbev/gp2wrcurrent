@@ -14,12 +14,12 @@ const headache = [
 
     {label:"Severity",
     controlType:"radio button",
-    options:["Mild", "Moderate", "Severe"]   
+    options:["Mild", "Moderately severe", "Severe"]   
     },
 
 
-    {label:"When present",
-    controlType:"checkbox gropp",
+    {label:"Headache features",
+    controlType:"checkbox group",
     options:["aura", "nausea", "motion sensitivity", "photophobia", "phonophobia"]
     },
 
@@ -29,7 +29,7 @@ const headache = [
     },
 
     {label:"When present",
-    controlType:"checkbox group",
+    controlType:"radio button",
     options:["Constant","Intermittent"]
     },
 

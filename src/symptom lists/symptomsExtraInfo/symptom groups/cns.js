@@ -10,27 +10,27 @@ controlType:"radio button",
 options:["Right", "Left", "Bilateral"],
 },
 
-{label:"Site:",
+{label:"Site(s):",
 controlType:"checkbox group",
 options:["arm(s)", "leg(s)", "head"],
 },
 
-{label:"Power (affected site):",
+{label:"Power (affected side):",
 controlType:"radio button",
 options:["Normal", "Decreased", "Abscent"],
 },
 
-{label:"Tone(affected site):",
+{label:"Tone (affected side):",
 controlType:"radio button",
 options:["Normal", "Decreased", "Increased"]
 },
 
-{label:"Reflexes (affected site):",
+{label:"Reflexes (affected side):",
 controlType:"radio button",
 options:["Normal", "Increased", "Decreased", "Abscent"],
 },
 
-{label:"Plantar Reflex (affected site):",
+{label:"Plantar reflex (affected side):",
 controlType:"radio button",
 options:["Flexor", "Extensor", "Abscent"],
 },

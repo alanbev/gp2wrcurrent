@@ -4,7 +4,6 @@ const pigmentedSkinProcessor=(element, melanomaSevenPoint)=>
 {
 let assembledElement = ""
 
-console.log("melanomaSevenPoint", melanomaSevenPoint)
 assembledElement += ` ${(element["duration"] !== "" ? " had" : "")} a pigmented skin lesion`
 
 if (element["Size"] !== "")
