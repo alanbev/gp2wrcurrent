@@ -9,7 +9,7 @@ const freqAndUrgency= [
     {
     label:"Occurs:",
     controlType:"radio button",
-    options:["Every Day", "Most days", "Weekly", "Evey couple of weeks", "Monthly", "Occasionally"]
+    options:["Every Day", "Most days", "Weekly", "Every couple of weeks", "Monthly", "Occasionally"]
     },
     
     {

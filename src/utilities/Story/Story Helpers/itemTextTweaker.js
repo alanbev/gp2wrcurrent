@@ -83,7 +83,7 @@ else if (itemText === " urinary frequency / urgency")
 else if (itemText === " urinary hesitancy / retention / nocturia")
     {
     itemText = " urinary"
-    if (element["Problem:"] === "")
+    if (element["Problem:"] === " ")
         {
         itemText += " hesitancy, retention & nocturia"
         } 

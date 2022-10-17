@@ -14,7 +14,7 @@ const vaginalBleeding = [
         {
         label:"Frequency",
         controlType:"radio button",
-        options:["Every day", "Most days", "Evey week or two", "Occasionally"]
+        options:["Every day", "Most days", "Every week or two", "Occasionally"]
         },
 
         { 

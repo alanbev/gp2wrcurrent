@@ -21,7 +21,7 @@ const vaginalDischarge = [
     {
     label:"Frequency",
     controlType:"radio button",
-    options:["Every day","Most days", "Weekly", "Evey couple of weeks", "Monthly", "Occasionally"]
+    options:["Every day","Most days", "Weekly", "Every couple of weeks", "Monthly", "Occasionally"]
     },
 
     {

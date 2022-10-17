@@ -22,7 +22,7 @@ const validateNonSpecific=(formData)=>
 
     if (formData.appetiteLoss)
         {
-        let message = "For people with unexplained weight loss, which is a symptom of several cancers including colorectal, gastro‑oesophageal, lung, prostate, pancreatic and urological cancer, carry out an assessment for additional symptoms, signs or findings that may help to clarify which cancer is most likely and offer urgent investigation or a suspected cancer pathway referral (for an appointment within 2 weeks). Consider referal on the non-specific symptoms pathway if the appetite ost has persisted for four weeks or more or strong clinical concern. "
+        let message = "For people with unexplained weight loss, which is a symptom of several cancers including colorectal, gastro‑oesophageal, lung, prostate, pancreatic and urological cancer, carry out an assessment for additional symptoms, signs or findings that may help to clarify which cancer is most likely and offer urgent investigation or a suspected cancer pathway referral (for an appointment within 2 weeks). Consider referal on the non-specific symptoms pathway if the appetite lost has persisted for four weeks or more or strong clinical concern. "
 
         if (formData.message.nonSpecific==="")
             {
@@ -63,7 +63,7 @@ const validateNonSpecific=(formData)=>
 
     if (formData.fatigue || formData.malaise || formData.distension)
         {
-            let message = "Consider referring people with new constitutional symptoms including fatige, malaise or bloating on the non-specific symptoms pathway if the symptoms have persisted for over four weeks or there is strong concern"
+            let message = "Consider referring people with new constitutional symptoms including fatigue, malaise or bloating on the non-specific symptoms pathway if the symptoms have persisted for over four weeks or there is strong concern"
 
             if (formData.message.nonSpecific==="")
                 {formData.message.nonSpecific=message}

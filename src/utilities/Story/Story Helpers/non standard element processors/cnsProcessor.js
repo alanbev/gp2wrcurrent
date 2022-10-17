@@ -42,10 +42,11 @@ if (element["Site(s):"].length > 0)
         
             assembledElement += sites
             }
+    }
     
-else if ("Symptomatic_side_(if_relevant):" !== "")
+else if (element["Symptomatic_side_(if_relevant):"] !== "")
     {
-    assembledElement += ` ${(element["Symptomatic_side_(if relevant):"] === "Bilateral" ? "sides" : "side")} of their body`
+    assembledElement += ` ${(element["Symptomatic_side_(if_relevant):"] === "Bilateral" ? "sides" : "side")} of their body`
     }
 
 if (element["Power_(affected_side):"] !== "")
@@ -83,7 +84,7 @@ if (element["Other_description_of_condition:"] !== "")
     {
     assembledElement += `. The symptoms and findings are described as ${element["Other_description_of_condition:"]}`
     }
-}
+
  
 return (assembledElement)
 }
