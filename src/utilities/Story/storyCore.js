@@ -18,6 +18,7 @@ import cnsProcessor from "./Story Helpers/non standard element processors/cnsPro
 import redReflexProcessor from "./Story Helpers/non standard element processors/redReflexProcessor";
 import labTestProcessor from "./Story Helpers/non standard element processors/labTestProcessor";
 import fitProcessor from "./Story Helpers/non standard element processors/fitProcessor";
+import imagingProcessor from "./Story Helpers/non standard element processors/imagingProcessor";
 import storyElements from "./Story Helpers/storyelements"
 import itemTextTweaker from "./Story Helpers/itemTextTweaker";
 
@@ -189,6 +190,11 @@ extraSymptomDetails.forEach(element => {
     sentence = fitProcessor(element)
     }
 
+    else if (element["symptomGroup"] ===  "imagingQuestions")
+    {
+    sentence = imagingProcessor(element)
+    }
+
 
 
 
@@ -259,7 +265,6 @@ extraSymptomDetails.forEach(element => {
         }
     }
       
-
     let ender=""
     if (elementsInEachSentence[sentenceBeingWritten]===1 )
         {
