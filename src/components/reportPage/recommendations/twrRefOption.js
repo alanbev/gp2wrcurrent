@@ -1,6 +1,4 @@
 import React from 'react';
-import { useNavigate } from 'react-router-dom';
-
 
 function TwrRefOptions(props) {
 
@@ -10,7 +8,7 @@ function TwrRefOptions(props) {
 
 return (  
 <>
-    <div id="twrOption">Refer under {props.pathway} Two Week Rule Pathway <button id={props.pathway} onClick={clickFunction}>Add to Order </button> </div>
+    <div id="twrOption">Refer under {props.readablePath} Two Week Rule Pathway <button id={props.pathway} onClick={clickFunction}>Add to Order </button> </div>
 </>
     );
 }

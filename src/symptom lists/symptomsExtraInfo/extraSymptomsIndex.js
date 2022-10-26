@@ -69,6 +69,7 @@ import ida from './symptom groups/ida.js'
 import fit from './symptom groups/fit.js'
 import imagingQuestions from './symptom groups/imagingQuestions.js'
 import dyspepsia from './symptom groups/dyspepsia.js'
+import bleeding from './symptom groups/bleeding.js'
 
 
 
@@ -84,6 +85,7 @@ weightLoss: weightLoss,
 duration: duration,
 fever: fever,
 siteAndDuration: siteAndDuration,
+bleeding: bleeding,
 lymphNode: lymphNode,
 jaundice: jaundice,
 diabetes: diabetes,

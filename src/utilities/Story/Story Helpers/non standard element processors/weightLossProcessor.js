@@ -1,6 +1,6 @@
 const weightLossProcessor=(element)=>
 {
-let assembledElement="weight loss "
+let assembledElement=" weight loss"
 
 if (element["Approx_Previous_Weight_(kg)"] !== "")
     {

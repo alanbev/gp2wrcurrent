@@ -28,8 +28,8 @@ const nonSpecSymptomsList=
     questionGroup:"lymphNode"},
 
     {symptom: "bleeding",
-    displayAs: "Unexplained bleeding",
-    questionGroup:"siteAndDuration"},
+    displayAs: "Unexplained bleeding (poss haematological)",
+    questionGroup:"bleeding"},
 
     {symptom:"jaundice",
     displayAs:"Jaundice",
@@ -53,7 +53,7 @@ const nonSpecSymptomsList=
     questionGroup:"duration"},
 
     {symptom: "childConcern",
-    displayAs: "Persistent concern (children)",
+    displayAs: "Persistent concern (children under 15)",
     questionGroup:"childConcern"}
 
 ]

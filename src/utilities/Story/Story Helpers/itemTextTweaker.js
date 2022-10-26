@@ -44,7 +44,34 @@ if (item === "Present_for_several:" || item === "Duration:")
         itemText = ` for several ${itemText.toLowerCase()}`  
         } 
 
-if (itemText === " other abdominal mass")
+if  (element["symptom"] === "Unexplained bleeding (poss haematological)")
+        {
+        if (item === "symptom")
+            {
+             if (element["Type_of_blood:"] !== " ")
+                {
+                let bloodType = element["Type_of_blood:"].replaceAll("blood", "")
+                bloodType = bloodType.toLowerCase()
+                itemText = ` unexplained ${bloodType} bleeding`
+                }
+            else
+                {
+                itemText = " unexplained bleeding"
+                }
+            }
+            if (item === "Type_of_blood:")
+                {
+                itemText = ""
+                }
+
+        else if (item === "Site(s)_of_bleeding")
+            {
+            itemText = ` from their ${itemText}`
+            }
+        }
+
+
+else if (itemText === " other abdominal mass")
     {
     itemText = " abdominal mass"
     }

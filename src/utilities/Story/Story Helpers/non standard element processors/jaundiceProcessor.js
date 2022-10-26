@@ -36,7 +36,7 @@ if (element["Stools:"] !== "")
 
 
 
-if (element["Alcohol Excess:"] !== "" || element["IV drug abuse:"] !== "" || element["Foreign Travel:"] !== "")
+if (element["Alcohol_Excess:"] !== "" || element["IV_drug_abuse:"] !== "" || element["Foreign_Travel:"] !== "")
     {
     assembledElement += ". They report"
     let featureList = []

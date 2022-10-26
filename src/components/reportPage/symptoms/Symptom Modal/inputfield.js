@@ -3,14 +3,11 @@ import {Field, ErrorMessage } from 'formik';
 import  {Box, } from '@mui/material/';
 import '../../../../css/report.css'
 
-
-
 function InputField(props) {
 
     const { type, symptom, ...rest} = props
     const { label, name } = props.symptom
    
-
     return (
         <Box sx={{border:"solid", borderColor:"grey.300",borderRadius:"10px", width:"auto", margin:1}}>
         <label htmlFor={name}> {label} </label>

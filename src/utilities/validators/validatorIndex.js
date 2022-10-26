@@ -33,6 +33,7 @@ import validateNeuroblastoma from "./validateNeuroblastoma";
 import validateRetinoblastoma from "./validateRetinoblastoma";
 import validateWilms from "./validateWilms";
 import validateNonSpecific from "./validateNonSpecific";
+import validateChildConcern from "./validateChildConcern";
 
 const validatorIndex=[
 {
@@ -545,7 +546,6 @@ symptoms:[
     "malaise",
     "distension", 
     "dvt", 
-    "childConcern",
     "appetiteLoss",
     "abdoPain",
     "bonePain",
@@ -554,6 +554,18 @@ symptoms:[
     displayAs: "Non-specific symptoms",
     requirements:"Chest X Ray, FIT test,Urine Dipstick and culture, FBC, U&E, ESR, CRP, Thyroid funtion, LFT, globulins, HBA1c, Bone Profile, Ferritin, Iron Studies, B12, Folate",
     specialty:["gastroenterlogy", "general medicine", "orthopaedics", "paediatrics"]
+    },
+
+
+
+    {path: "childConcern",
+    symptoms: [
+    "childConcern",
+   ],
+    validator:validateChildConcern,
+    displayAs: "Concern about a child",
+    requirements:"",
+    specialty:[ "paediatrics"]
     }
 
 ]

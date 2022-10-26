@@ -17,6 +17,7 @@ endList:[// these are features which are placed after the symptom in the sentene
 "Occurs:",
 "Present_for_several:",
 "Duration:",
+"Site(s)_of_bleeding",
 "Maximum_Temperature_(C)",
 "Extent:",
 "Containing:",

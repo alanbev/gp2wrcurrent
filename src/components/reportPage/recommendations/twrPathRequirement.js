@@ -36,7 +36,7 @@ function TwrPathRequirement(props)
                 setRequirementsText(`The requirements for referal under the ${props.readablePath} pathway are ${requirements}`)
                 }  
                 
-        let componentToSet = (requirementsMet ? <TwrRefOptions pathway={props.pathway}/>: <RequirementsComponent requirementsText={requirementsText}  clickFunction={clickFunction}/>)
+        let componentToSet = (requirementsMet ? <TwrRefOptions pathway={props.pathway} readablePath = {props.readablePath}/>: <RequirementsComponent requirementsText={requirementsText}  clickFunction={clickFunction}/>)
         setComponent(componentToSet)
 
         },[requirementsText,requirements,requirementsMet])

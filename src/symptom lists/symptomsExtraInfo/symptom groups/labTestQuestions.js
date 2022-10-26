@@ -10,7 +10,14 @@ const labTestQuestions = [
     options:[ ],
     },
 
-    {label:"Result(s) (if not available electonically):",
+    
+    {label:"Results available electronically in GP record?",
+    controlType:"radio button",
+    options:["Yes", "No"],
+    },
+
+
+    {label:"Result(s) (if not available electronically):",
     controlType:"text",
     options:[ ],
     },

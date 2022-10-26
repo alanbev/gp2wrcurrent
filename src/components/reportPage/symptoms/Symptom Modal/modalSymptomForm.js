@@ -43,7 +43,6 @@ initialValues[symptom]=element}
 
  let formQuestions=extraSymptoms.map((symptom, index)=>
     { 
-      //label: 'When present', controlType: 'radio button', options: Array(2)}
       symptom["name"]=symptom.label.replaceAll(" ","_")
     
 
@@ -61,7 +60,6 @@ initialValues[symptom]=element}
 
       
       case "text area":
-
       return (<Grid item xs={12} sm={6} key={index}> <TextArea  symptom ={symptom}  key={0} /> </Grid>)
       
       case "dropdown": 
@@ -80,8 +78,8 @@ initialValues[symptom]=element}
         return (<Grid item  xs={12} key={index}> <CheckboxGroup symptom={symptom}  key={0} /> </Grid>)
 
 
-      case "date": // still has problems with size of box on form and date format in story!
-      return (<Grid item xs={5} sm={3} key={index}> <InputField type={"date"} symptom ={symptom}  key={0} /> </Grid>)
+      case "date": // still has problems date format in story!
+      return (<Grid item xs={5} sm={4} key={index}> <InputField type={"date"} symptom ={symptom}  key={0} /> </Grid>)
 
       default:{return(<></>)}
  }

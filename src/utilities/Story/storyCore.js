@@ -15,7 +15,9 @@ import skinLesionProcessor from "./Story Helpers/non standard element processors
 import mskProcessor from "./Story Helpers/non standard element processors/mskProcessor";
 import hoarsenessProcessor from "./Story Helpers/non standard element processors/hoarsenessProcessor";
 import cnsProcessor from "./Story Helpers/non standard element processors/cnsProcessor";
-import redReflexProcessor from "./Story Helpers/redReflexProcessor";
+import redReflexProcessor from "./Story Helpers/non standard element processors/redReflexProcessor";
+import labTestProcessor from "./Story Helpers/non standard element processors/labTestProcessor";
+import fitProcessor from "./Story Helpers/non standard element processors/fitProcessor";
 import storyElements from "./Story Helpers/storyelements"
 import itemTextTweaker from "./Story Helpers/itemTextTweaker";
 
@@ -176,6 +178,18 @@ extraSymptomDetails.forEach(element => {
     {
     sentence = redReflexProcessor(element)
     }
+
+    else if (element["symptomGroup"] === "labTestQuestions")
+    {
+    sentence = labTestProcessor(element)
+    }
+
+    else if (element["symptomGroup"] ===  "fit")
+    {
+    sentence = fitProcessor(element)
+    }
+
+
 
 
 // generic sentence constructor - uses itemTextTweaker to make small modifications to sentence elenents//
