@@ -1,7 +1,7 @@
 const childConcern = [
 
     {
-    label:"Nature of concern.",
+    label:"Nature of concern:",
     controlType:"text area",
     options:[]
     },

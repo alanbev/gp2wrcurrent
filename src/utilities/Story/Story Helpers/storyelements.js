@@ -41,7 +41,8 @@ endList:[// these are features which are placed after the symptom in the sentene
 "Features_suggesting",
 "Side_of_mouth",
 "Thyroid_Auscultation:",
-"Headache_features"
+"Headache_features",
+"Nature_of_concern:"
 ],
 a_list:// sypmptoms where an "a" needs to be added to the start of the sentence in other circumstances than when a size is involved- which is already covered int he storycore code
 [

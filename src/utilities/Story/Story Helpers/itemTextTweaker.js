@@ -513,9 +513,20 @@ if (element["symptom"] === "Headache")
         {
         itemText = ""
         }
-
-    
     }
+
+    if (element["symptomGroup"] === "childConcern")
+        {
+        if (item === "symptom")
+            itemText = "cause for persistent concern (child under 15)"
+
+        else if (item === "Nature_of_concern:" && element["Nature_of_concern:"] !== "")
+            {
+            itemText = ` regarding ${element["Nature_of_concern:"]}`
+            }
+        }
+    
+    
 return itemText
 }
 
