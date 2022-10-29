@@ -1,8 +1,7 @@
-import  react, { createContext } from 'react';
+import   { createContext } from 'react';
 
  export const SymptomDetailsContext = createContext({})
- export const MelanomaContext = createContext({})
- export const idaContext = createContext({})
+
 
 
 

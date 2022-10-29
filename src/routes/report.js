@@ -12,6 +12,10 @@ import { SymptomDetailsContext } from '../utilities/context.js'
 function Report(props)
 {
  const [extraSymptomDetails, setExtraSymptomDetails] = useState([]) 
+ const [story,setStory] = useState()
+ const [ixList, setIxList] = useState([])
+ const [rdc, setRdc] =useState([])
+ const [nonRdc,setNonRdc] =useState([])
  const [formData, setFormData]=useState((props.formData))
  const modifiedFormData=useRef()
  const navigate = useNavigate();
@@ -23,13 +27,14 @@ function Report(props)
   let investigationBlock=<Investigations formData={formData}/>
 
   console.log(extraSymptomDetails)
+  console.log("story",story)
   
   const showOutcome = () => {
      navigate('../Outcome')
     }
 
    return(
-     <SymptomDetailsContext.Provider value = {{ extraSymptomDetails, setExtraSymptomDetails}}>
+     <SymptomDetailsContext.Provider value = {{ extraSymptomDetails, setExtraSymptomDetails, story, setStory, ixList,setIxList, rdc, setRdc, nonRdc, setNonRdc }}>
    
    <Grid container >
    
@@ -60,7 +65,6 @@ function Report(props)
 <Button size='large' variant='contained' onClick={showOutcome}> Finished</Button>
 </Grid>
   </Grid>
-  
   </SymptomDetailsContext.Provider>
 )
 }

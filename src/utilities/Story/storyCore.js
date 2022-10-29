@@ -73,19 +73,19 @@ extraSymptomDetails.forEach(element => {
             break 
     
             case 1:
-            start= "  They have " 
+            start= "  They have" 
             break  
               
             case 2:
-            start= "  Additionally they have " 
+            start= "  Additionally they have" 
             break
             
             case 3:
-            start= "  Furthermore they have " 
+            start= "  Furthermore they have" 
             break
 
             default:  
-            start= "  They also have " 
+            start= "  They also have" 
         }
         }
         console.log("element",element)
@@ -268,7 +268,7 @@ extraSymptomDetails.forEach(element => {
     let ender=""
     if (elementsInEachSentence[sentenceBeingWritten]===1 )
         {
-        ender = ".   "
+        ender = "."
         }
     else
         {

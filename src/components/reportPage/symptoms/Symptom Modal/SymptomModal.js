@@ -21,7 +21,7 @@ const style={
 
 const handleClose=()=>{props.setModalOpen(false)}
 
-   const output=((props.symptomObject["symptomQuestionGroup"].length > 0) ? <ModalSymptomForm symptomObject={props.symptomObject} handleClose={handleClose}/> : <Typography variant='subtext3'> {"Sorry! Symptom form for this symptom not available yet.  Try a Pain Symptom!"} </Typography>)
+   const output=((props.symptomObject["symptomQuestionGroup"].length > 0) ? <ModalSymptomForm symptomObject={props.symptomObject} handleClose={handleClose}/> : <Typography variant='subtext3'> {"Sorry! Symptom form for this symptom not available."} </Typography>)
 
 return(
 <Modal

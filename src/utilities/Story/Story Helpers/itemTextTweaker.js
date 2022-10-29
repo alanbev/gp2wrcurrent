@@ -3,7 +3,7 @@ import arrayParser from "./arrayParser"
 const itemTextTweaker=(element, item, itemText)=>
 //handles minor changes to individual items of structured data in the forms to suit text i.e not needing dedicated module to process the form return. More extensive changes are handled by modules in folder "non standard element processors"
 
-//some code written to determine item from itemText - item now sent to this function so this code could be improved to use item instead- futrue work
+//some code written to determine item from itemText - item now sent to this function so this code could be improved to use item instead- future work
 {
     console.log(element["symptom"])
 if (itemText === " smear" || itemText === " trace")

@@ -16,9 +16,12 @@ const clickFunction=(e)=>
     setOpened(true)
     props.setModalHasRun(true)
     }
+
+
 useEffect(()=>{
-    if (modalOpen===false)
+    if (modalOpen===false && opened === true)
         {
+        console.log("index", props.index)
         props.setIndexReturning(props.index)
         }
         },[modalOpen]) 

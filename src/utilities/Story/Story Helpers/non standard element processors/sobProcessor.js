@@ -3,7 +3,7 @@ const sobProcessor=(element)=>
 let assembledElement =""
 if (element["Severity_(mMRC_Scale)"] !== "")
     {
-    assembledElement += `mMRC scale ${element["Severity_(mMRC_Scale)"].slice(0,1)} (${element["Severity_(mMRC_Scale)"].slice(3)})`
+    assembledElement += ` mMRC scale ${element["Severity_(mMRC_Scale)"].slice(0,1)} (${element["Severity_(mMRC_Scale)"].slice(3)})`
     }
 assembledElement += " shortness of breath"
 
