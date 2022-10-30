@@ -3,6 +3,7 @@ import SymptomForm from './routes/SymptomForm.js';
 import { HashRouter, Route, Routes } from 'react-router-dom'
 import Report from './routes/report.js';
 import Outcome from './routes/outcome.js';
+import './css/App.css'
 
 
 function App(props) {

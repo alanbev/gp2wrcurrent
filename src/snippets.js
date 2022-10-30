@@ -1,3 +1,5 @@
+/*
+
 return ( <Grid item alignSelf="auto" xs={2} sm={4} md={4} key={props.key}>
         {isShownSex && (<Accordion  defaultExpanded={isShown} expanded={expanded === blockName || isShown}
             onChange={handleChange(blockName)}
@@ -62,7 +64,7 @@ return ( <Grid item alignSelf="auto" xs={2} sm={4} md={4} key={props.key}>
         const buttons=props.symptom.options.map((element) => 
             <FormControlLabel value={element}  control={<Radio />} label={element} sx={{margin:0.1}}/>)
 
-
+}
 
 
 initialValuesBuilder:(questions)=>
@@ -77,3 +79,17 @@ initialValuesBuilder:(questions)=>
         }
     return newObject
     },
+
+    <FormControl> 
+    <Box sx={{border:"solid", borderColor:"grey.300",borderRadius:"10px", maxHeight:"30%", width:"fit-content", margin:1}}>
+
+      <FormLabel id={labelNoSpace} name = {labelNoSpace} sx={{color:"black"}}>{props.symptom.label}</FormLabel>
+    <FormGroup
+      aria-labelledby = {props.symptom.label}
+      defaultValue = "undefined"
+    >
+      {buttons}
+    </FormGroup>
+    
+    
+    */

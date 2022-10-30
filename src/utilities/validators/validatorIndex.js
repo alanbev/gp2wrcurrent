@@ -552,7 +552,7 @@ symptoms:[
     "nonSpecPain"],
     validator:validateNonSpecific,
     displayAs: "Non-specific symptoms",
-    requirements:"Chest X Ray, FIT test,Urine Dipstick and culture, FBC, U&E, ESR, CRP, Thyroid funtion, LFT, globulins, HBA1c, Bone Profile, Ferritin, Iron Studies, B12, Folate",
+    requirements:"Chest X Ray, FIT test, Urine Dipstick and culture, FBC, U&E, ESR, CRP, Thyroid function, LFT, globulins, HBA1c, Bone Profile, Ferritin, Iron Studies, B12, Folate",
     specialty:["gastroenterlogy", "general medicine", "orthopaedics", "paediatrics"]
     },
 
