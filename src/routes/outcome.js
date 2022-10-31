@@ -1,14 +1,19 @@
 import '../css/App.css';
 import '../css/outcome.css';
-import React, { useState, useEffect, useRef, useLayoutEffect}from'react';
+import React, { useState }from'react';
 import { Grid, Box, Paper, Typography, Button, Alert } from  '@mui/material';
 import PatientDetails from '../components/outcomePage/patientDetails';
 import ListItem from '../components/outcomePage/listItem';
 
 function Outcome(props) {
-console.log(props.outcomeData)
 const [outcome , setOutcome] = useState(props.outcomeData)
-console.log(outcome)
+
+let clinicsToRefer={}
+for (let clinicType in outcome.clinics)
+    {
+    clinicsToRefer[clinicType]= outcome.clinics[clinicType].map((eachClinic, key)=><ListItem item={eachClinic} key={key} />)
+    }
+
 
 let investigationsForDisplay = {}
 for (let investigationType in outcome.investigations)
@@ -16,7 +21,9 @@ for (let investigationType in outcome.investigations)
     investigationsForDisplay[investigationType] = outcome.investigations[investigationType].map((eachInvestigation, key)=><ListItem item={eachInvestigation} key={key} />)
     }
 
-    return (<Box margin={2} >
+const printFunction=()=>{window.print()}
+
+return (<Box margin={2} >
 
 <Alert sx={{ mb: 1 }} severity='warning'>Section under Development</Alert>
 <Grid container>
@@ -37,8 +44,6 @@ for (let investigationType in outcome.investigations)
     <Grid container marginBottom={2} spacing={2}>
     </Grid></Grid>
 
-
-
     <Grid item xs={12}>
 
         <Grid container marginBottom={2} spacing={2}>
@@ -46,10 +51,10 @@ for (let investigationType in outcome.investigations)
             <Grid item xs ={12} sm={6}>
             <Paper elevation={5}>
             <Typography variant='h4'>
-                Rapid Diagnostic Clinic Pathways
+             RDC ( 2week rule) Clinics
             </Typography>
             <Box className="outcomeBox">
-                <span> RDS pathways go here</span>
+            {clinicsToRefer["rdc"]}
             </Box>
             </Paper>
             </Grid>
@@ -57,21 +62,20 @@ for (let investigationType in outcome.investigations)
             <Grid item xs={12} sm={6}>
             <Paper elevation={5}>
             <Typography variant='h4'>
-                Non Cancer Clinic Pathways
+                Non RDC Clinics
             </Typography>
             <Box className="outcomeBox">
-                <span> Non Cancer clinic referals go here</span>
+            {clinicsToRefer["nonRdc"]}
             </Box>
             </Paper>
             </Grid>
-
         </Grid>
     </Grid>
 
     <Grid item xs={12}>
     <Grid container marginBottom={2} spacing={2}>
 
-        <Grid item xs ={12} sm={4}>
+        <Grid item xs ={12} sm={4} className={(investigationsForDisplay["blood"].length > 0 ? "outcomeBlock" : "hidden")}>
         <Paper elevation={5}>
         <Typography variant='h4'>
         Bloods Tests
@@ -82,7 +86,7 @@ for (let investigationType in outcome.investigations)
         </Paper>
         </Grid>
 
-        <Grid item xs ={12} sm={4}>
+        <Grid item xs ={12} sm={4}className={(investigationsForDisplay["urine"].length > 0 ? "outcomeBlock" : "hidden")}>
         <Paper elevation={5}>
         <Typography variant='h4'>
       Urine Tests
@@ -93,7 +97,7 @@ for (let investigationType in outcome.investigations)
         </Paper>
         </Grid>
 
-        <Grid item xs ={12} sm={4}>
+        <Grid item xs ={12} sm={4} className={(investigationsForDisplay["stool"].length > 0 ? "outcomeBlock" : "hidden")}>
         <Paper elevation={5}>
         <Typography variant='h4'>
         Stool Tests
@@ -103,7 +107,8 @@ for (let investigationType in outcome.investigations)
         </Box>
         </Paper>
         </Grid>
-        <Grid item xs={12} sm={4}>
+
+        <Grid item xs={12} sm={4} className={(investigationsForDisplay["imaging"].length > 0 ? "outcomeBlock" : "hidden")}>
         <Paper elevation={5}>
         <Typography variant='h4'>
         Radiology
@@ -114,7 +119,7 @@ for (let investigationType in outcome.investigations)
         </Paper>
         </Grid>
 
-        <Grid item xs={12} sm={4}>
+        <Grid item xs={12} sm={4} className={(investigationsForDisplay["endoscopy"].length > 0 ? "outcomeBlock" : "hidden")}>
         <Paper elevation={5}>
         <Typography variant='h4'>
         Endoscopy
@@ -139,11 +144,9 @@ for (let investigationType in outcome.investigations)
     </Grid>
 
 </Grid>
-
-
 </Grid>
     <Button variant='contained' sx={{marginRight:4}}>Submit to e-referals</Button>
-    <Button variant='contained'>Print Outcome </Button>
+    <Button variant='contained' onClick={printFunction}>Print Outcome </Button>
     </Box>)
 }
 

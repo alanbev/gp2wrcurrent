@@ -29,9 +29,8 @@ function Report(props)
   console.log(extraSymptomDetails)
   console.log("story",story)
   
-  const showOutcome = () => {
-
-    
+const showOutcome = () => 
+{  
 let outcome ={
 story:"",
 SymptomDetails:extraSymptomDetails,
@@ -48,19 +47,21 @@ clinics:{
   }
 }
 
+
 outcome.story = story
 
 for (let ixType in ixList)
   {
     for (let ix in ixList[ixType])
       {
-        console.log(ixList,ixType, ix)
       if (ixList[ixType][ix] === true)
         {outcome.investigations[ixType].push(ix)}
       }
   }
+
+outcome.clinics.rdc.push(...rdc)
+outcome.clinics.nonRdc.push(...new Set(nonRdc))
 props.setOutcomeData(outcome)
-console.log(outcome)
 navigate('../Outcome')
 }
 

@@ -12,7 +12,7 @@ function App(props) {
   const [outcomeData,setOutcomeData] = useState()
   const [melanomaSevenPoint, setMelanomaSevenPoint]= useState() //picks up inputs from mealnoma modal and which are sent down to story component
   const [idaValues, setIdaValues]= useState() //as above but for IDA modal 
- console.log(outcomeData)
+ 
   return (
     <HashRouter>
       <Routes> {/* The Switch decides which component to show based on the current URL.*/}
