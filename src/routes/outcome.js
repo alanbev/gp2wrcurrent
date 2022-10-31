@@ -1,15 +1,20 @@
 import '../css/App.css';
 import '../css/outcome.css';
 import React, { useState, useEffect, useRef, useLayoutEffect}from'react';
-import reportUtils from '../utilities/reportutils.js'
-import PathDisplayBlock from '../components/reportPage/recommendations/pathsdisplayblocks.js';
-import Investigations from '../components/reportPage/investigations/investigations.js';
-import { Container, Grid, Box, Paper, Typography, Button, Alert } from  '@mui/material';
+import { Grid, Box, Paper, Typography, Button, Alert } from  '@mui/material';
 import PatientDetails from '../components/outcomePage/patientDetails';
+import ListItem from '../components/outcomePage/listItem';
 
 function Outcome(props) {
+console.log(props.outcomeData)
+const [outcome , setOutcome] = useState(props.outcomeData)
+console.log(outcome)
 
-
+let investigationsForDisplay = {}
+for (let investigationType in outcome.investigations)
+    {
+    investigationsForDisplay[investigationType] = outcome.investigations[investigationType].map((eachInvestigation, key)=><ListItem item={eachInvestigation} key={key} />)
+    }
 
     return (<Box margin={2} >
 
@@ -72,18 +77,39 @@ function Outcome(props) {
         Bloods Tests
         </Typography>
         <Box className="outcomeBox">
-        <span> Blood tests go here</span>
+        {investigationsForDisplay["blood"]}
         </Box>
         </Paper>
         </Grid>
 
+        <Grid item xs ={12} sm={4}>
+        <Paper elevation={5}>
+        <Typography variant='h4'>
+      Urine Tests
+        </Typography>
+        <Box className="outcomeBox">
+        {investigationsForDisplay["urine"]}
+        </Box>
+        </Paper>
+        </Grid>
+
+        <Grid item xs ={12} sm={4}>
+        <Paper elevation={5}>
+        <Typography variant='h4'>
+        Stool Tests
+        </Typography>
+        <Box className="outcomeBox">
+        {investigationsForDisplay["stool"]}
+        </Box>
+        </Paper>
+        </Grid>
         <Grid item xs={12} sm={4}>
         <Paper elevation={5}>
         <Typography variant='h4'>
         Radiology
         </Typography>
         <Box className="outcomeBox">
-        <span> Radiology referals go here</span>
+        {investigationsForDisplay["imaging"]}
         </Box>
         </Paper>
         </Grid>
@@ -94,7 +120,7 @@ function Outcome(props) {
         Endoscopy
         </Typography>
         <Box className="outcomeBox">
-        <span> Endoscopy referals go here</span>
+        {investigationsForDisplay["endoscopy"]}
         </Box>
         </Paper>
         </Grid>
@@ -107,7 +133,7 @@ function Outcome(props) {
     Clinical History
     </Typography>
     <Box className="outcomeBox">
-    <span> History goes here</span>
+    <span> {outcome.story}</span>
     </Box>
     </Paper>
     </Grid>

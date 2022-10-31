@@ -30,8 +30,39 @@ function Report(props)
   console.log("story",story)
   
   const showOutcome = () => {
-     navigate('../Outcome')
-    }
+
+    
+let outcome ={
+story:"",
+SymptomDetails:extraSymptomDetails,
+investigations:{
+  blood:[],
+  urine:[],
+  stool:[],
+  imaging:[],
+  endoscopy:[],
+  },
+clinics:{
+  rdc:[],
+  nonRdc:[]
+  }
+}
+
+outcome.story = story
+
+for (let ixType in ixList)
+  {
+    for (let ix in ixList[ixType])
+      {
+        console.log(ixList,ixType, ix)
+      if (ixList[ixType][ix] === true)
+        {outcome.investigations[ixType].push(ix)}
+      }
+  }
+props.setOutcomeData(outcome)
+console.log(outcome)
+navigate('../Outcome')
+}
 
    return(
      <SymptomDetailsContext.Provider value = {{ extraSymptomDetails, setExtraSymptomDetails, story, setStory, ixList,setIxList, rdc, setRdc, nonRdc, setNonRdc }}>

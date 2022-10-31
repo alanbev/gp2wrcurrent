@@ -17,7 +17,6 @@ const clickFunction=(e)=>
     props.setModalHasRun(true)
     }
 
-
 useEffect(()=>{
     if (modalOpen===false && opened === true)
         {
@@ -37,13 +36,6 @@ return(<>
     <SymptomModal  symptomObject = {symptomObject} modalOpen={modalOpen} setModalOpen={setModalOpen}/>
     </>
 )
-
-
-
-
-
-
-
 
 }
 
