@@ -7,13 +7,14 @@ let symptomScore={}
 let pathwayCount={}
 const nonScoringSymptoms=["uti","sti"]//symptoms from form that do not add positie weight to a pathway.
     
-    validatorIndex.forEach(element => {
-        element.symptoms.forEach(symptom=>{
+    for (let element in validatorIndex)
+        {
+        validatorIndex[element]["symptoms"].forEach(symptom=>{
         if (!pathwayCount[symptom])
             {pathwayCount[symptom]=1} 
         else
             {pathwayCount[symptom]+=1}
-})});
+})};
 for (const[key,value] of Object.entries(pathwayCount))
 {
 symptomScore[key]=1/value

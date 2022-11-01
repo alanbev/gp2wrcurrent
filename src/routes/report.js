@@ -24,11 +24,8 @@ function Report(props)
 
   let pathBlocks=modifiedFormData.current.sortedPaths.map((eachPath,index)=><PathDisplayBlock eachPath={eachPath} modifiedFormData={modifiedFormData.current} key={index}/>)
 
-  let investigationBlock=<Investigations formData={formData}/>
-
-  console.log(extraSymptomDetails)
-  console.log("story",story)
-  
+let investigationBlock=<Investigations formData={formData}/>
+ 
 const showOutcome = () => 
 {  
 let outcome ={
@@ -46,7 +43,6 @@ clinics:{
   nonRdc:[]
   }
 }
-
 
 outcome.story = story
 

@@ -17,30 +17,15 @@ getAge(dob)//calculates age from date of birth- not used in current version sinc
     const age=(dateToday-dateOfBirth.getTime())/31557600000
     return age
 },
-getSymptomsForPath(path)//finds symptoms for each path -called from orderPathways function. 
-    {
-    let symptomsForThisPath=[]
-    validatorIndex.some(item=>
-        {
-        if (item.path===path)
-            {
-            symptomsForThisPath=item.symptoms
-            return true
-            }
-            return false
-        })
-    return symptomsForThisPath
-    },
 
 orderPathways(formData)
 {
     let symptomScores=buildSymptomScores(validatorIndex);
     formData.scoredPathsToUse={};
-    formData.pathsToUse.forEach(path=>
+    formData.pathsToUse.forEach((path)=>
         {
         let score=0
-    let pathSymptoms=this.getSymptomsForPath(path)
-
+    let pathSymptoms=validatorIndex[path]["symptoms"]
        formData.symptomList.forEach(symptom =>
         {
             if (pathSymptoms.includes(symptom))
@@ -79,6 +64,14 @@ ValidateTwr(formData)// root method for validation-
     this.validators.forEach((funct)=>{funct(formData)})
     let paths=this.orderPathways(formData)
     formData.sortedPaths=paths
+    formData.pathsToUse.forEach((validPath)=>
+    {
+    if (formData["twrValid"][validPath])
+        {
+        formData.investigations.push(...validatorIndex[validPath]["requirements"])
+        }
+    })
+
     return formData
 },
 
@@ -86,22 +79,24 @@ findValidators(formData)
     {
     this.validators=[]
     formData.pathsToUse=[]
-     validatorIndex.forEach(pathway=>{
-         if (!sexExclude[formData.sex].includes(pathway.path) && (formData.age <= 15 || !sexExclude.notChild.includes(pathway.path)))
+     for (let pathway in validatorIndex)
+        {
+         if (!sexExclude[formData.sex].includes(pathway) && (formData.age <= 15 || !sexExclude.notChild.includes(pathway)))
          // excludes pathways not relevant for sex or age.
             {
             formData.symptomList.some(symptom=>{
-            if( pathway["symptoms"].includes(symptom))
+            if( validatorIndex[pathway]["symptoms"].includes(symptom))
                 {
-                this.validators.push(pathway.validator)
-                formData.pathsToUse.push(pathway.path)
-                formData.twrValid[pathway.path]=false
-                formData.message[pathway.path]=""
+                this.validators.push(validatorIndex[pathway]["validator"])
+                formData.pathsToUse.push(pathway)
+                formData.twrValid[pathway]=false
+                formData.message[pathway]=""
                 return true
                 }
+            
             return false
     }
-    )}})
+    )}}
         }
 }
 

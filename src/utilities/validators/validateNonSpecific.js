@@ -1,3 +1,5 @@
+import validatorIndex from "./validatorIndex"
+
 const validateNonSpecific=(formData)=>
     {
      for (let pathway in formData.twrValid)
@@ -68,8 +70,7 @@ const validateNonSpecific=(formData)=>
         formData.twrValid.nonSpecific=true
         }
 
-    formData.investigations.push("Chest X Ray","FIT test",
-    "Urine Dipstick and culture","FBC", "U&E", "ESR", "CRP", "Thyroid funtion", "LFT", "Globulins", "HBA1c", "Bone Profile","Ferritin","Iron Studies","B12", "Folate")
+   
 
     if (formData.sex==="male")
         {
@@ -82,3 +83,7 @@ const validateNonSpecific=(formData)=>
     }
 
     export default validateNonSpecific
+
+
+    /*("Chest X Ray","FIT test",
+    "Urine Dipstick and culture","FBC", "U&E", "ESR", "CRP", "Thyroid funtion", "LFT", "Globulins", "HBA1c", "Bone Profile","Ferritin","Iron Studies","B12", "Folate")*/

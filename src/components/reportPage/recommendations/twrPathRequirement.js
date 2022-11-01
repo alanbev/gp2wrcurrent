@@ -18,16 +18,16 @@ function TwrPathRequirement(props)
    
         useEffect(()=>
             {
-            
             const findRequirements=()=>
-            {validatorIndex.forEach(validator=>{
-      
-                if (validator.path===props.pathway)
+            {
+                let requirements =""
+                validatorIndex[props.pathway]["requirements"].forEach((item)=>
                 {
-                setRequirements(validator.requirements)
-                }
-            })}
-
+                requirements += `${item}, `
+                })
+                setRequirements(requirements)
+            }
+            
             findRequirements()
             if (requirements==="")
                 {setRequirementsMet(true)}
@@ -42,10 +42,9 @@ function TwrPathRequirement(props)
         },[requirementsText,requirements,requirementsMet])
 
       
-   
-
     return( <div>
-    <span>The Patient's symptoms meet the NICE criteria for {props.readablePath} Two Week Rule Referal </span>
+    <span>The Patient's symptoms meet the NICE criteria for {props.readablePath} Two Week Rule Referal</span>
+    <br/><br/>
     <div>{component}</div>
     </div>
     )

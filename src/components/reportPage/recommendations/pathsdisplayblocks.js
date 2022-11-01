@@ -8,20 +8,9 @@ import { Box, Paper, Grid } from  '@mui/material';
 
 function PathDisplayBlock(props){
 
-    const [header,setHeader]=useState();
-    const [pathway, setPathway]=useState()
+    const [header,setHeader]=useState((validatorIndex[props.eachPath[0]]["displayAs"]));
+    const [pathway, setPathway]=useState((props.eachPath[0]))
     const [displayStyle, setDisplayStyle]=useState()
-
-    useEffect(()=>
-        {
-        validatorIndex.forEach(pathway=>
-            {
-            if (pathway.path===props.eachPath[0])
-                {
-                setHeader(pathway.displayAs);
-                setPathway(pathway.path)
-                }})
-            })
 
     const message=(props.modifiedFormData.message[props.eachPath[0]])
     let twrPaths=props.modifiedFormData.twrValid
@@ -34,21 +23,11 @@ function PathDisplayBlock(props){
         pathwayToOffer=<TwrPathRequirement pathway={pathway} readablePath={header} />
         }
     else
-        
-        {
-        validatorIndex.forEach((path)=>
-            {
-            if (path["path"] === pathway) 
-                {
-                   benignPaths=path["specialty"]
-                } 
-            }
-            )
-          
+       {
+         benignPaths=validatorIndex[pathway]["specialty"]
          pathwayToOffer=benignPaths.map((pathway, index)=><NonTwrRefOption pathway={pathway} readablePath={pathway} key={index} />)
-        }
-         
-        
+       }
+          
 
     //set styling option for diplay block by setting CSS class
     useEffect(()=>{

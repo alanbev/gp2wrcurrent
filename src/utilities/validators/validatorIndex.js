@@ -35,8 +35,10 @@ import validateWilms from "./validateWilms";
 import validateNonSpecific from "./validateNonSpecific";
 import validateChildConcern from "./validateChildConcern";
 
-const validatorIndex=[
+const validatorIndex=
 {
+    
+colorectal:{
 path:"colorectal",  
 symptoms:[
     "weightLoss",
@@ -50,11 +52,11 @@ symptoms:[
     "fit"],
 validator:validateColo,
 displayAs:"Colorectal",
-requirements:"Two Fit tests, Colorectal blood bundle",
+requirements:["FIT tests", "Colorectal blood bundle"],
 specialty:["colorectal surgery", "gastroenterology"],
 },
 
-{
+lung:{
 path:"lung",  
 symptoms:[
     "weightLoss"
@@ -73,11 +75,11 @@ symptoms:[
     ,"chestInfection"],
 validator:validateLung,
 displayAs:"Lung",
-requirements:"",
+requirements:[],
 specialty:["respiratory"],
 },
 
-    {
+mesothelioma:{
 path:"mesothelioma",  
 symptoms:[
     "weightLoss"
@@ -95,11 +97,11 @@ symptoms:[
    ],
 validator:validateMesothelioma,
 displayAs:"Mesothelioma",
-requirements:"",
+requirements:[],
 specialty:["respiratory"]
 },
 
-{
+oesophagus:{
 path:"oesophagus",
 symptoms:[
     "weightLoss",
@@ -114,13 +116,14 @@ symptoms:[
     "vomiting",
     "haematemesis"
     ],
+
 validator:validateOesophagus,
 displayAs:"Oesophageal Carcinoma",
-requirements:"",
+requirements:[],
 specialty:["upper GI surgery", "gastroenterology"]
 },
 
-{
+pancreas:{
 path: "pancreas",
 symptoms: [
     "weightLoss",
@@ -134,11 +137,11 @@ symptoms: [
     "cobh"],
 validator: validatePancreas,
 displayAs: "Pancreatic Cancer",
-requirements:"",
+requirements:[],
 specialty:["hepatobiliary surgery", "gastroenterology"]
 },
 
-{
+stomach:{
 path:"stomach",
 symptoms:[
     "upperAbdoPain",
@@ -157,23 +160,23 @@ symptoms:[
     ],
 validator:validateStomach,
 displayAs:"Stomach Cancer",
-requirements:"",
+requirements:[],
 specialty:["upper GI surgery", "gastroenterology"]
 },
 
 
-{
+liverGb:{
 path:"liverGb",
 symptoms:[
     "LiverGbMass"
     ],
 validator:validateLiverGb,
 displayAs:"Liver or Gall Bladder Cancer",
-requirements:"",
+requirements:[],
 specialty:["heptobiliary surgery", "gastroenterology"]
 },
 
-{
+breast:{
 path:"breast",
 symptoms:[
     "breastLump",
@@ -185,11 +188,11 @@ symptoms:[
     ],
 validator:validateBreast,
 displayAs:"Breast",
-requirements:"",
+requirements:[],
 specialty:["breast surgery"]
 },
 
-{
+ovarian:{
 path:"ovarian",
 symptoms:[
     "abdoMass",
@@ -209,11 +212,11 @@ symptoms:[
         ],
     validator:validateOvarian,
     displayAs:"Ovarian Cancer",
-    requirements:"",
+    requirements:[],
     specialty:["gynaecology"]
     },
 
-    {
+endometrial:{
 path:"endometrial",
 symptoms:[
     "diabetes",
@@ -228,44 +231,44 @@ symptoms:[
         ],
     validator:validateEndometrial,
     displayAs:"Endometrial Cancer",
-    requirements:"",
+    requirements:[],
     specialty:["gynaecology"]
     },
 
-    {
+    cervical:{
     path:"cervical",
     symptoms:[
     "abnCervix"
     ],
     validator:validateCervical,
     displayAs:"Cervical Cancer",
-    requirements:"",
+    requirements:[],
     specialty:["gynaecology"]
     },
 
-    {
+ vulval:{
     path:"vulval",
     symptoms:[
     "vulvalLump"
         ],
     validator:validateVulval,
     displayAs:"Vulval Cancer",
-    requirements:"",
+    requirements:[],
     specialty:["gynaecology"]
     },
 
-    {
+    vaginal:{
     path:"vaginal",
     symptoms:[
         "vaginalMass"
         ],
     validator:validateVaginal,
     displayAs:"Vaginal Cancer",
-    requirements:"",
+    requirements:[],
     specialty:["gynaecology"]
     },
 
-    {path:"prostate",
+    prostate:{path:"prostate",
     symptoms:[
         "urinaryFrequency",
         "urinaryRetention",
@@ -276,11 +279,11 @@ symptoms:[
         ],
     validator:validateProstate,
     displayAs:"Prostate Cancer",
-    requirements:"",
+    requirements:[],
     specialty:["urology"]
     },
 
-    {path:"bladder",
+    bladder:{path:"bladder",
     symptoms:[
         "recUti",
         "haematuria",
@@ -289,22 +292,23 @@ symptoms:[
         ],
     validator:validateBladder,
     displayAs:"Bladder Cancer",
-    requirements:"",
+    requirements:[],
     specialty:["urology"]
     },
 
     
-    {path:"renal",
+    renal:{path:"renal",
     symptoms:[
         "haematuria"
         ],
     validator:validateRenal,
     displayAs:"Renal Cancer",
-    requirements:"",
+    requirements:[],
     specialty:["urology"]
     },
 
-    {path:"testicular",
+    testicular:{
+    path:"testicular",
     symptoms:[
         "testisEnlargement",
         "testisShape",
@@ -312,110 +316,91 @@ symptoms:[
         ],
     validator:validateTesticular,
     displayAs:"Testicular Cancer",
-    requirements:"",
+    requirements:[],
     specialty:["urology"]
     },
 
-    {path:"penile",
+    penile:{
+    path:"penile",
     symptoms:[
         "penileMass",
         "foreskin",
         ],
     validator:validatePenile,
     displayAs:"Penile Cancer",
-    requirements:"",
+    requirements:[],
     specialty:["urology"]
     },
 
-{path:"testicular",
-    symptoms:[
-        "testisEnlargement",
-        "testisShape",
-        "testisOther"
-        ],
-    validator:validateTesticular,
-    displayAs:"Testicular Cancer",
-    requirements:"",
-    specialty:["urology"]
-    },
+   
 
-    {path:"penile",
-    symptoms:[
-        "penileMass",
-        "foreskin",
-        ],
-    validator:validatePenile,
-    displayAs:"Penile Cancer",
-    requirements:"",
-    specialty:["urology"]
-    },
-
+   
     //skin pathways
 
-    {path:"melanoma",
+    melanoma:{path:"melanoma",
     symptoms:["pigmentedLesion",
             "dermoscopyMelanoma",
             "nodularMelanoma",
             ],
     validator:validateMelanoma,
     displayAs:"Melanoma",
-    requirements:"",
+    requirements:[],
     specialty:["dermatology"]
     },
 
     
-    {path:"squamous",
+    squamous:{path:"squamous",
     symptoms:["squamous"],
     validator:validateSquamous,
     displayAs:"Squamous Cell Carcinoma",
-    requirements:"",
+    requirements:[],
     specialty:["dermatology"]
     },
 
-    {path:"basal",
+    basal:{path:"basal",
     symptoms:["basal", "basalConcerning"],
     validator:validateBasal,
     displayAs:"Basal Cell Carcinoma",
-    requirements:"",
+    requirements:[],
     specialty:["dermatology"]
     },
 
     // head, neck,CNS
 
-    {path:"laryngeal",
+    laryngeal:{path:"laryngeal",
     symptoms:["hoarse", "neckLump"],
     validator:validatelaryngeal,
     displayAs:"Laryngeal cancer",
-    requirements:"",
+    requirements:[],
     specialty:["ENT"]
     },
 
-    {path:"oral",
+    oral:{path:"oral",
     symptoms:["neckLump", "oralUlcer", "oralLump","oralRedPatch"], 
     validator:validateOral,
     displayAs:"Oral cancer",
-    requirements:"",
+    requirements:[],
     specialty:["faciomaxillary surgery"]
     },
 
-    {path:"thyroid",
+    thyroid:{path:"thyroid",
     symptoms:["thyroid"], 
     validator:validateThyroid,
     displayAs:"Thyroid cancer",
-    requirements:"",
+    requirements:[],
     specialty:["ENT"]
     },
 
-    {path:"cns",
+    cns:{path:"cns",
     symptoms:["cns"], 
     validator:validateCns,
     displayAs:"Brain / CNS Cancer",
-    requirements:"",
+    requirements:[],
     specialty:["neurosurgery", "neurology"]
     },
 
 // haematological cancers
-    {path: "leukaemia",
+leukaemia:{path: "leukaemia",
     symptoms: ["pallor",
     "fatigue",
     "fever",
@@ -428,12 +413,13 @@ symptoms:[
     "bonePain"],
     validator:validateLeukaemia,
     displayAs: "Leukaemia",
-    requirements:"",
+    requirements:[],
     specialty:["haematology"]
 },
     
 
-    {path: "myeloma",
+myeloma:{
+    path: "myeloma",
     symptoms: ["esr",
     "hypercalcaemia",
     "bence",
@@ -444,11 +430,12 @@ symptoms:[
     "bonePain"],
     validator:validateMyeloma,
     displayAs: "Myeloma",
-    requirements:"",
+    requirements:[],
     specialty:["haematology"]
     },
 
 
+    nonHodgkins:
     {path: "nonHodgkins",
     symptoms: ["lymphadenopathy",
     "hepatosplenomegaly",
@@ -460,11 +447,12 @@ symptoms:[
     "weightLoss"],
     validator:validateNonHodgekins,
     displayAs: "Non-Hodgkin's Lymphoma",
-    requirements:"",
+    requirements:[],
     specialty:["haematology"]
     },
 
 
+    hodgkins:
     {path: "hodgkins",
     symptoms: ["lymphadenopathy",
     "fever",
@@ -475,33 +463,36 @@ symptoms:[
     "alcLnPain"],
     validator:validateHodgekins,
     displayAs: "Hodgkin's Lymphoma",
-    requirements:"",
+    requirements:[],
     specialty:["haematology"]
     },
 
     //sarcoma validators
 
+    boneSarcoma:
     {path: "boneSarcoma",
     symptoms: ["xrBoneSarcoma",
     "bonePain",
     "bonelump",],
     validator:validateBoneSarcoma,
     displayAs: "Bone Sarcoma",
-    requirements:"",
+    requirements:[],
     specialty:["orthopaedic surgery"]},
 
+    softTissueSarcoma:
     {path: "softTissueSarcoma",
     symptoms: ["usSarcoma",
     "stLump"],
     validator:validateSoftTissueSarcoma,
     displayAs: "Soft Tissue Sarcoma",
-    requirements:"",
+    requirements:[],
     specialty:["orthopaedic surgery"]
     },
 
 
     //childhood tumours
 
+    neuroblastoma:
     {path: "neuroblastoma",
     symptoms: ["upperAbdoMass",
         "hepatosplenomegaly",
@@ -511,18 +502,20 @@ symptoms:[
         "pelvicMass"],
     validator:validateNeuroblastoma,
     displayAs: "Neuroblastoma",
-    requirements:"",
+    requirements:[],
     specialty:["paediatrics"]
     },
 
 
+    retinoblastoma:
     {path: "retinoblastoma",
     symptoms: ["squint", "lossRedReflex"],
     validator:validateRetinoblastoma,
     displayAs: "Retinoblastoma",
-    requirements:"",
+    requirements:[],
     specialty:["opthalmology", "paediatrics"]},
 
+    wilms:
     {path: "wilms",
     symptoms: ["upperAbdoMass",
                 "hepatosplenomegaly",
@@ -533,14 +526,15 @@ symptoms:[
                 "haematuria"],
     validator:validateWilms,
     displayAs: "Wilm's Tumour",
-    requirements:"",
+    requirements:[],
     specialty:["paediatrics"]
     },
 
 
     //non specific
 
-    {path: "nonSpecific",
+    nonSpecific:{
+    path: "nonSpecific",
     symptoms: ["weightLoss", 
     "fatigue",
     "malaise",
@@ -552,21 +546,22 @@ symptoms:[
     "nonSpecPain"],
     validator:validateNonSpecific,
     displayAs: "Non-specific symptoms",
-    requirements:"Chest X Ray, FIT test, Urine Dipstick and culture, FBC, U&E, ESR, CRP, Thyroid function, LFT, globulins, HBA1c, Bone Profile, Ferritin, Iron Studies, B12, Folate",
+    requirements:["Chest X Ray", "FIT tests", "Urine Dipstick and culture", "FBC","U&E", "ESR", "CRP", "Thyroid function", "LFT", "Globulins", "HBA1c", "Bone Profile", "Ferritin", "Iron Studies", "B12", "Folate","(PSA or Ca125)"],
     specialty:["gastroenterlogy", "general medicine", "orthopaedics", "paediatrics"]
     },
 
 
 
+    childConcern:
     {path: "childConcern",
     symptoms: [
     "childConcern",
    ],
     validator:validateChildConcern,
     displayAs: "Concern about a child",
-    requirements:"",
+    requirements:[],
     specialty:[ "paediatrics"]
     }
 
-]
+}
 export default validatorIndex

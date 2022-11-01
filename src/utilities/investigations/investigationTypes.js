@@ -24,7 +24,7 @@ urine:[
     ],
 
 stool:[
-    "FIT test",
+    "FIT tests",
     "Calprotectin"
     ],
 
