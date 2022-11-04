@@ -5,7 +5,6 @@ const itemTextTweaker=(element, item, itemText)=>
 
 //some code written to determine item from itemText - item now sent to this function so this code could be improved to use item instead- future work
 {
-    console.log(element["symptom"])
 if (itemText === " smear" || itemText === " trace")
     {
     itemText =`a ${itemText} of`

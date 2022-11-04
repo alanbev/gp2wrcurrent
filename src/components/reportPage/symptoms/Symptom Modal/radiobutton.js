@@ -17,7 +17,7 @@ function RadioButton(props) {
                     <p className="checkboxItem">
                     <input
                     type = "radio"
-                    id =  {option.value}
+                    id =  {`${name}${option.value}`}
                     {...field}
                     value = {option.value}
                     checked = {field.value===(option.value)}

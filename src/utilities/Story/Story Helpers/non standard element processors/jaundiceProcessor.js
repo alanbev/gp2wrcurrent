@@ -48,7 +48,6 @@ if (element["Alcohol_Excess:"] !== "" || element["IV_drug_abuse:"] !== "" || ele
             featureList.push(feature)
             }
         })
-        console.log("featureList",featureList)
         let featureCount=featureList.length
 
         featureList.forEach((describedFeature)=>

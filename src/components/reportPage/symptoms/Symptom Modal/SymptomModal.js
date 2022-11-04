@@ -1,5 +1,5 @@
-import React, { useEffect, useRef, useState } from 'react';
-import { Box, Button, Paper, Typography, Modal } from '@mui/material';
+import React  from 'react';
+import { Box, Typography, Modal } from '@mui/material';
 import ModalSymptomForm from './modalSymptomForm';
 
 

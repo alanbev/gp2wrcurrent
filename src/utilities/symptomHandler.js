@@ -31,7 +31,6 @@ const symptomHandler = {
 
 initialValuesBuilder:(questions)=>
     {
-        console.log(questions)
     let newObject={}
     questions.forEach(item => {
     

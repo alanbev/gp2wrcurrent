@@ -67,7 +67,7 @@ extraSymptomDetails.forEach(element => {
         sentenceBeingWritten++
         newSymptomGroup= element["symptomGroup"] 
         switch (sentenceBeingWritten)
-        {
+            {
             case 0:
             start= "" 
             break 
@@ -86,11 +86,9 @@ extraSymptomDetails.forEach(element => {
 
             default:  
             start= "  They also have" 
+            }
         }
-        }
-        console.log("element",element)
-
- 
+       
 // calls dedicated code modules for processing complex sentences.
     if (element.symptom === "Weight Loss")
         {
@@ -248,8 +246,6 @@ extraSymptomDetails.forEach(element => {
             }
         if (Object.keys(element).includes("Size_(cm)") && element["Size_(cm)"] ==="")
             {
-                console.log(sentence.trimStart().slice(0,1)
-                )
             if (["a", "e", "i", "o", "u"].includes(sentence.trimStart().slice(0,1)))
                 {
                 start += " an"

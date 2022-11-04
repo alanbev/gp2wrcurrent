@@ -16,9 +16,13 @@ function Report(props)
  const [ixList, setIxList] = useState([])
  const [rdc, setRdc] =useState([])
  const [nonRdc,setNonRdc] =useState([])
+ const [genericQuestionsAsked, setGenericQuestionsAsked]= useState(false)
+ const [ clinicQuestions, setClinicQuestions] = useState()
  const [formData, setFormData]=useState((props.formData))
  const modifiedFormData=useRef()
  const navigate = useNavigate();
+
+ 
 
  modifiedFormData.current=reportUtils.ValidateTwr(formData)
 
@@ -30,7 +34,7 @@ const showOutcome = () =>
 {  
 let outcome ={
 story:"",
-SymptomDetails:extraSymptomDetails,
+
 investigations:{
   blood:[],
   urine:[],
@@ -41,7 +45,11 @@ investigations:{
 clinics:{
   rdc:[],
   nonRdc:[]
-  }
+  },
+rdcClinicInfo:rdc,
+nonRDCclinicInfo:nonRdc,
+symptoms:formData.symptomList,
+SymptomDetails:extraSymptomDetails,
 }
 
 outcome.story = story
@@ -62,7 +70,14 @@ navigate('../Outcome')
 }
 
    return(
-     <SymptomDetailsContext.Provider value = {{ extraSymptomDetails, setExtraSymptomDetails, story, setStory, ixList,setIxList, rdc, setRdc, nonRdc, setNonRdc }}>
+     <SymptomDetailsContext.Provider value = {{ 
+      extraSymptomDetails, setExtraSymptomDetails,
+      story, setStory, 
+      ixList,setIxList, 
+      rdc, setRdc, nonRdc, 
+      setNonRdc,
+      genericQuestionsAsked, setGenericQuestionsAsked,
+      clinicQuestions, setClinicQuestions }}>
    
    <Grid container >
    

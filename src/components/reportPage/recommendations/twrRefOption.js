@@ -1,19 +1,20 @@
-import React, { useState, useContext } from 'react';
-import clinicRequirements from '../../../utilities/clinic requirements/clinicrequirements';
+import React, { useState, useContext, useEffect } from 'react';
+import { Box  } from '@mui/material';
 import { SymptomDetailsContext } from '../../../utilities/context';
+import ExtraFormQuestionsModal from './extra form questions/ExtraFormQuestionsModal';
 
 function TwrRefOptions(props) {
 const [pathwaySelected, setPathwaySelected]=useState(false)
 const {rdc, setRdc} = useContext(SymptomDetailsContext )
+const [modalOpen, setModalOpen] = useState(false)
+
 const clickFunction=()=>{
   let newRdc= rdc  
-    if (clinicRequirements.hasOwnProperty(props.pathway))
-    {
-    //display requirements form
-    }
-  (setPathwaySelected(pathwaySelected ===true ? false : true))
+  
+  setPathwaySelected((pathwaySelected ===true ? false : true))
   if (!pathwaySelected)
     {
+    setModalOpen(true )
    newRdc.push(props.readablePath)
     }
   else
@@ -28,13 +29,14 @@ const clickFunction=()=>{
         }
     }
   setRdc(newRdc)
-  console.log(rdc)
-  
   }
 return (  
 <>
     <div id="twrOption">
        Refer under {props.readablePath} Two Week Rule Pathway < button id={props.pathway} onClick={clickFunction}>{(pathwaySelected ? "Remove from Order" : "Add to Order")} </button> </div>
+       <Box>
+       <ExtraFormQuestionsModal path={props.pathway} readablePath={props.readablePath} modalOpen={modalOpen} setModalOpen={setModalOpen} pathwayType={"rdc"}/>
+       </Box>
 </>
     );
 }

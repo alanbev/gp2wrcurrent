@@ -54,12 +54,13 @@ orderPathways(formData)
 
 ValidateTwr(formData)// root method for validation- 
 {
-    //formData.age=this.getAge(formData.dob);  //taken out of use when incput conveted to age 
+    //formData.age=this.getAge(formData.dob);  //taken out of use when incput conveted to age(can be restored in app taking dob)
     formData.age=parseInt(formData.age)
     formData.twrValid={}
     formData.message={}
     formData.investigations=[]
     console.log(formData)
+    //this.logAvailableClinics(validatorIndex) //uncomment to log available clincs to console(development use)
     this.findValidators(formData)
     this.validators.forEach((funct)=>{funct(formData)})
     let paths=this.orderPathways(formData)
@@ -97,7 +98,18 @@ findValidators(formData)
             return false
     }
     )}}
-        }
+        },
+
+    logAvailableClinics(validatorIndex)
+    //function to search validatorIndex for a current list of available RDC and non RDC clincs at each site - does not run unless call in validatetwr is uncommented
+    {console.log(Object.keys(validatorIndex))
+    let clinics = new Set()
+    for (let path in validatorIndex)
+    {
+        clinics.add(...validatorIndex[path]["specialty"])
+        console.log(clinics)
+    } 
+    }     
 }
 
 

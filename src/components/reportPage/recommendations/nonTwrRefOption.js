@@ -1,20 +1,20 @@
 import React, { useState, useContext } from 'react';
-import clinicRequirements from '../../../utilities/clinic requirements/clinicrequirements';
 import { SymptomDetailsContext } from '../../../utilities/context';
+import { Box, Typography  } from '@mui/material';
+import ExtraFormQuestionsModal from './extra form questions/ExtraFormQuestionsModal';
 
 
 function NonTwrRefOption(props) {
   const [pathwaySelected, setPathwaySelected]=useState(false)
   const {nonRdc,setNonRdc} = useContext(SymptomDetailsContext )
+  const [modalOpen, setModalOpen] = useState(false)
   const clickFunction=()=>{
     let newNonRdc=nonRdc  
-      if (clinicRequirements.hasOwnProperty(props.pathway))
-      {
-      //display requirements form
-      }
-    (setPathwaySelected(pathwaySelected ===true ? false : true))
+      
+    setPathwaySelected(pathwaySelected ===true ? false : true)
     if (!pathwaySelected)
       {
+      setModalOpen(true)
      newNonRdc.push(props.readablePath)
       }
     else
@@ -29,15 +29,19 @@ function NonTwrRefOption(props) {
           }
       }
     setNonRdc(newNonRdc)
-    console.log(nonRdc)
-    
     }
+    
   return (  
-  <>
+  <Box>
+    
       <div id="twrOption">
         Refer to {props.readablePath} (Not RDC) 
         < button id={props.pathway} onClick={clickFunction}>{(pathwaySelected ? "Remove from Order" : "Add to Order")} </button> </div>
-  </>
+
+        <Box>
+       <ExtraFormQuestionsModal path={props.pathway} readablePath={props.readablePath} modalOpen={modalOpen} setModalOpen={setModalOpen} pathwayType={"nonRdc"}/>
+       </Box>
+  </Box>
       );
   }
   

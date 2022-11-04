@@ -28,8 +28,7 @@ function Investigations(props){
         key ++
         }
     
-    const onSubmit=(values)=>
-        {console.log("investigations",values)
+    const onSubmit=(values)=>{
         setIxList(values)
         }
 

@@ -7,16 +7,11 @@ import "../../../../css/report.css"
 function StoryEditor(props)
 {
 const {story, setStory} = useContext(SymptomDetailsContext)
-console.log(story)
-
 let initialValues = {storyText: story}
-
 const onSubmit=(values)=>
    {
-    console.log("values",values)
-  setStory(values.storyText)
-     props.handleClose()
-    console.log(story)
+    setStory(values.storyText)
+    props.handleClose()
    }
 
 return(

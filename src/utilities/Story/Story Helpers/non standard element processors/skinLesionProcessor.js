@@ -35,7 +35,6 @@ if (area && (element["Site(s)"] !== "" || (Object.keys(element).includes("Size_(
 
 let symptomKey = element["symptom"].replaceAll(" ", "_")
 assembledElement += ` ${lesionType[symptomKey]}`
-console.log(symptomKey)
 
 if (element["Site(s)"] !== "")
     {

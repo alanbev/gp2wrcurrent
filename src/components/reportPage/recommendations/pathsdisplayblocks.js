@@ -3,7 +3,7 @@ import '../../../css/App.css';
 import validatorIndex from "../../../utilities/validators/validatorIndex";
 import NonTwrRefOption from "./nonTwrRefOption";
 import TwrPathRequirement from "./twrPathRequirement";
-import { Box, Paper, Grid } from  '@mui/material';
+import { Box, Paper, Grid, Typography } from  '@mui/material';
 
 
 function PathDisplayBlock(props){
@@ -47,6 +47,8 @@ function PathDisplayBlock(props){
             
     let notTWR=`The patient's symptoms do NOT meet the NICE 2wr criteria for the ${header} pathway`
     let messageToDisplay=((message !=="" || twrPaths[props.eachPath[0]]) ? message : notTWR)
+    let clinicHeader= (benignPaths.length > 0 ? "Non RDC referal options to consider:" : "")
+      
 
     return(
     <Grid item sx={{p:1}} xs={12} sm={6} md={6}>
@@ -54,6 +56,7 @@ function PathDisplayBlock(props){
     <Box className={displayStyle}>
     <h2>{header}</h2>
     <div className="pathMessage">{messageToDisplay}</div>
+    <div><Typography variant="subtext1">{clinicHeader}</Typography></div>
     <div className="pathToOffer">{pathwayToOffer} </div>
     </Box>
     </Paper>

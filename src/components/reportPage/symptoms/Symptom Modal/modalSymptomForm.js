@@ -78,7 +78,7 @@ initialValues[symptom]=element}
         return (<Grid item  xs={12} key={index}> <CheckboxGroup symptom={symptom}  key={0} /> </Grid>)
 
 
-      case "date": // still has problems date format in story!
+      case "date":
       return (<Grid item xs={5} sm={4} key={index}> <InputField type={"date"} symptom ={symptom}  key={0} /> </Grid>)
 
       default:{return(<></>)}

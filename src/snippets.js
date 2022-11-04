@@ -69,7 +69,7 @@ return ( <Grid item alignSelf="auto" xs={2} sm={4} md={4} key={props.key}>
 
 initialValuesBuilder:(questions)=>
     {
-        console.log ("initial values - questions", questions)
+  
     let newObject={}
     const keylist = questions.map(item=>{return item["label"]})
     for(const eachKey of keylist)

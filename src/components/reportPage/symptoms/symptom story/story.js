@@ -39,8 +39,6 @@ const FinishedAdding=()=>
         }
     }
  
-console.log("extra symptom details",extraSymptomDetails)
-
 useEffect(()=>{setText(storyCore.writeSymptomText(extraSymptomDetails, props.melanomaSevenPoint, props.idaValues))
 })
 

@@ -20,7 +20,6 @@ const clickFunction=(e)=>
 useEffect(()=>{
     if (modalOpen===false && opened === true)
         {
-        console.log("index", props.index)
         props.setIndexReturning(props.index)
         }
         },[modalOpen]) 
