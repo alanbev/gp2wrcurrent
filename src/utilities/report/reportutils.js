@@ -1,7 +1,7 @@
 //imports for the validators to be used- these also need to be added to the validators list below
-import buildSymptomScores from './buildSymptomScores.js'
-import validatorIndex from './validators/validatorIndex.js'
-import sexExclude from './validators/sexExclude.js'
+import buildSymptomScores from '../buildSymptomScores.js'
+import validatorIndex from '../validators/validatorIndex.js'
+import sexExclude from '../validators/sexExclude.js'
 
 const reportUtils=
 {

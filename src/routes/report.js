@@ -1,12 +1,13 @@
 import '../css/App.css';
 import React, { useState, useRef}from'react';
 import { useNavigate } from 'react-router-dom'
-import reportUtils from '../utilities/reportutils.js'
+import reportUtils from '../utilities/report/reportutils';
 import PathDisplayBlock from '../components/reportPage/recommendations/pathsdisplayblocks.js';
 import Investigations from '../components/reportPage/investigations/investigations.js';
 import { Grid, Typography, Button } from  '@mui/material';
 import SymptomBox from '../components/reportPage/symptoms/symptomBox';
 import { SymptomDetailsContext } from '../utilities/context.js'
+import buildOutcomeObject from '../utilities/report/buildoutcomeobject';
 
 
 function Report(props)
@@ -30,43 +31,12 @@ function Report(props)
 
 let investigationBlock=<Investigations formData={formData}/>
  
-const showOutcome = () => 
-{  
-let outcome ={
-story:"",
-
-investigations:{
-  blood:[],
-  urine:[],
-  stool:[],
-  imaging:[],
-  endoscopy:[],
-  },
-clinics:{
-  rdc:[],
-  nonRdc:[]
-  },
-clinicInfo:clinicQuestions,
-symptoms:formData.symptomList,
-SymptomDetails:extraSymptomDetails,
-}
-
-outcome.story = story
-
-for (let ixType in ixList)
-  {
-    for (let ix in ixList[ixType])
-      {
-      if (ixList[ixType][ix] === true)
-        {outcome.investigations[ixType].push(ix)}
-      }
+const showOutcome =()=> 
+  {  
+  let outcome = buildOutcomeObject(clinicQuestions, formData, extraSymptomDetails, story, ixList, rdc, nonRdc)
+  props.setOutcomeData(outcome)
+  navigate('../Outcome')
   }
-
-outcome.clinics.rdc.push(...rdc)
-outcome.clinics.nonRdc.push(...new Set(nonRdc))
-props.setOutcomeData(outcome)
-navigate('../Outcome')
-}
 
    return(
      <SymptomDetailsContext.Provider value = {{ 
