@@ -7,7 +7,7 @@ import ListItem from '../components/outcomePage/listItem';
 
 function Outcome(props) {
 const [outcome , setOutcome] = useState(props.outcomeData)
-
+console.log(outcome)
 let clinicsToRefer={}
 for (let clinicType in outcome.clinics)
     {

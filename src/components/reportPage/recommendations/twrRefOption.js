@@ -8,14 +8,14 @@ const [pathwaySelected, setPathwaySelected]=useState(false)
 const {rdc, setRdc} = useContext(SymptomDetailsContext )
 const [modalOpen, setModalOpen] = useState(false)
 
+
 const clickFunction=()=>{
   let newRdc= rdc  
-  
   setPathwaySelected((pathwaySelected ===true ? false : true))
   if (!pathwaySelected)
-    {
-    setModalOpen(true )
-   newRdc.push(props.readablePath)
+    { 
+    setModalOpen(true)
+    newRdc.push(props.readablePath)
     }
   else
     {

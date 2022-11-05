@@ -2,7 +2,6 @@ import React, {  useRef, useContext } from 'react';
 import {  Button, Box, Grid } from '@mui/material';
 import { Formik, Form, Field, ErrorMessage, validateYupSchema } from 'formik';
 import * as Yup from 'yup'
-import extraSymptomsIndex from '../../../../symptom lists/symptomsExtraInfo/extraSymptomsIndex';
 import symptomHandler from '../../../../utilities/symptomHandler';
 import RadioButton from '../../symptoms/Symptom Modal/radiobutton';
 import CheckboxGroup from '../../symptoms/Symptom Modal/checkboxgroup';
@@ -13,20 +12,24 @@ import { SymptomDetailsContext } from '../../../../utilities/context.js'
 
 function ExtraFormQuestions(props){
   
-const { clinicQuestions, setClinicQuestions } = useContext(SymptomDetailsContext) 
+const { clinicQuestions, setClinicQuestions, setGenericQuestionsAsked} = useContext(SymptomDetailsContext) 
 let initialValues= props.initialValues
 const formValues=useRef()
 const validationSchema={}
  
- const onSubmit=(values)=>
-   {
-    let newAnswers= {...clinicQuestions, ...values}
-  setClinicQuestions(newAnswers)
-    props.handleClose()
+ const onSubmit=(values)=>{
+  let newAnswers={}
+  newAnswers= {...clinicQuestions}
+ newAnswers[props.pathwayType][props.path]={...values} 
+setClinicQuestions(newAnswers)
+if (props.pathwayType === "rdc")
+      {
+      setGenericQuestionsAsked(true)
+      }
+  props.setModalOpen(false)
    }
 
-
-const onChange=(symptom,element)=>{;
+const onChange=(symptom,element)=>{
 initialValues[symptom]=element} 
 
  let formQuestions=props.questions.map((symptom, index)=>{
@@ -38,7 +41,7 @@ initialValues[symptom]=element}
     {
       case "radio button":
         symptom["optionObject"]=symptomHandler.ListOptions(symptom.options, "checkbox")
-       return (<Grid item xs={6} sm={4} key={index}> <RadioButton  symptom={symptom}   key={0} /> </Grid>)
+       return (<Grid item xs={6} sm={4} key={index}> <RadioButton  symptom={symptom}   key={0} onchange={onChange}/> </Grid>)
 
       case "number":
       return (<Grid item xs={6} sm={4} key={index}> <InputField type={"number"} symptom ={symptom} min={"0"} key={0} /> </Grid>)
@@ -73,8 +76,6 @@ initialValues[symptom]=element}
  }})
 
 
-
- 
 return(
 
         <Formik
@@ -83,7 +84,6 @@ return(
         //validationSchema={validationSchema}
         innerRef={formValues}
         >
-
 
        <Form>
            
@@ -94,13 +94,9 @@ return(
        </Grid> 
        </Box>
        
-        
         </Form>
       </Formik>
-
 )
-
-
 
 }
 export default ExtraFormQuestions

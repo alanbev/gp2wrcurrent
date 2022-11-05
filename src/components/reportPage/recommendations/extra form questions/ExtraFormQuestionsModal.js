@@ -11,7 +11,6 @@ import whichHospital from '../../../../utilities/clinic questions/whichhospitalq
 import nonRdcQuestions from '../../../../utilities/clinic questions/nonrdcquestions';
 
 
-
 function ExtraFormQuestionsModal(props){
 
 const style={
@@ -30,15 +29,18 @@ const style={
 
     const {genericQuestionsAsked, setGenericQuestionsAsked, clinicQuestions, setClinicQuestions}= useContext(SymptomDetailsContext)
     const [formQuestions, setFormQuestions]= useState([])
+    const [initialValues, setInitialValues] = useState({})
+    let genericQuestions=genericQuestionsAsked
 
     useEffect(()=>{
     let questionsForForm=[whichHospital(props.path, props.pathwayType)]
       if (props.pathwayType==="rdc")
         {
-    if (!genericQuestionsAsked)
+    if (!genericQuestions)
         {
         questionsForForm.push(...generic)    
         }
+      
     let path= `${props.path}Path`
     if (pathwayQuestionIndex.hasOwnProperty(path))
         {
@@ -49,31 +51,17 @@ const style={
         {
         questionsForForm.push(...nonRdcQuestions)
         }
-    setFormQuestions(questionsForForm)
-    
-},[genericQuestionsAsked])
-
-
-let initialValues={}
- useEffect(()=>{createInitialValues()},[formQuestions])
-
-const createInitialValues=()=>
-    {
-    formQuestions.forEach((question)=> 
-        {
-        initialValues[question["label"].replaceAll(" ","_")]=""
-        })
-    }
-
-const handleClose=()=>{
-  if (props.pathwayType === "rdc)")
-    {
-    setGenericQuestionsAsked(true)
-    }
-    props.setModalOpen(false)
-  }
-
    
+
+    let initial={}
+    questionsForForm.forEach((question)=>{
+    initial[(question["label"].replaceAll(" ","_"))]=""})
+    setInitialValues(initial)
+    setFormQuestions(questionsForForm)},[genericQuestionsAsked])//refreshes form questions if a previous form with generic questions has been submitted
+
+  const handleClose =()=>{
+  props.setModalOpen(false)
+  }
 
 return(
 <Modal
@@ -88,7 +76,7 @@ return(
     </Typography>
     <Typography variant='subtext3'></Typography>
    <Box sx={{m:2}}>
-    <ExtraFormQuestions initialValues={initialValues} questions={formQuestions} setClinicQuestions={setClinicQuestions} handleClose={handleClose}/>
+    <ExtraFormQuestions initialValues={initialValues} questions={formQuestions} setClinicQuestions={setClinicQuestions} path={props.path} pathwayType={props.pathwayType} setModalOpen={props.setModalOpen}/>
   </Box>
   </Box>
 </Modal>)

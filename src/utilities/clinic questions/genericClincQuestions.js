@@ -25,7 +25,7 @@ const generic=[
     },
 
     {
-    label:"Has the patient been given suspected cancer referral information? E.g. postcard/text",
+    label:"Has the patient been given suspected cancer referral information? (postcard or text",
     controlType:"radio button",
     options:["Yes", "No"]
     },

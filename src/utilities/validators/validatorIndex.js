@@ -130,6 +130,7 @@ symptoms: [
     "nausea",
     "jaundice",
     "diabetes",
+    "elevatedGlucose",
     "upperAbdoPain",
     "abdoPain",
     "backPain",
@@ -138,7 +139,7 @@ symptoms: [
 validator: validatePancreas,
 displayAs: "Pancreatic Cancer",
 requirements:[],
-specialty:["hepatobiliary surgery", "gastroenterology"]
+specialty:["hepatobiliary surgery", "gastroenterology", "endocrinology"]
 },
 
 stomach:{
@@ -547,7 +548,7 @@ myeloma:{
     validator:validateNonSpecific,
     displayAs: "Non-specific symptoms",
     requirements:["Chest X Ray", "FIT tests", "Urine Dipstick and culture", "FBC","U&E", "ESR", "CRP", "Thyroid function", "LFT", "Globulins", "HBA1c", "Bone Profile", "Ferritin", "Iron Studies", "B12", "Folate","(PSA or Ca125)"],
-    specialty:["gastroenterlogy", "general medicine", "orthopaedics", "paediatrics"]
+    specialty:["gastroenterology", "general medicine", "orthopaedics", "paediatrics"]
     },
 
 

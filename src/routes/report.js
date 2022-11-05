@@ -17,7 +17,7 @@ function Report(props)
  const [rdc, setRdc] =useState([])
  const [nonRdc,setNonRdc] =useState([])
  const [genericQuestionsAsked, setGenericQuestionsAsked]= useState(false)
- const [ clinicQuestions, setClinicQuestions] = useState()
+ const [ clinicQuestions, setClinicQuestions] = useState({rdc:{},nonRdc:{}})
  const [formData, setFormData]=useState((props.formData))
  const modifiedFormData=useRef()
  const navigate = useNavigate();
@@ -46,8 +46,7 @@ clinics:{
   rdc:[],
   nonRdc:[]
   },
-rdcClinicInfo:rdc,
-nonRDCclinicInfo:nonRdc,
+clinicInfo:clinicQuestions,
 symptoms:formData.symptomList,
 SymptomDetails:extraSymptomDetails,
 }
