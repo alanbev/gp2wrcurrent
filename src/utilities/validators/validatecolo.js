@@ -17,7 +17,7 @@ else if( (formData.cobh || formData.idAnaemia)//check DG30 criteria for recommen
     {
      formData.message.colorectal= "The patient does not meet the NICE criteria for Two week rule colorectal referal but on the basis of their symtoms, FIT testing is recommended with consideration of a colorectal 2wr referal if FIT +ve"
 
-    formData.investigations.push("FIT test")
+    formData.investigations.push("FIT tests")
     }
 return formData
 }

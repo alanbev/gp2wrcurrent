@@ -23,8 +23,6 @@ function Report(props)
  const modifiedFormData=useRef()
  const navigate = useNavigate();
 
- 
-
  modifiedFormData.current=reportUtils.ValidateTwr(formData)
 
   let pathBlocks=modifiedFormData.current.sortedPaths.map((eachPath,index)=><PathDisplayBlock eachPath={eachPath} modifiedFormData={modifiedFormData.current} key={index}/>)
