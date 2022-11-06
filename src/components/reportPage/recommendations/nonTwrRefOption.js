@@ -1,6 +1,6 @@
 import React, { useState, useContext } from 'react';
 import { SymptomDetailsContext } from '../../../utilities/context';
-import { Box, Typography  } from '@mui/material';
+import { Box } from '@mui/material';
 import ExtraFormQuestionsModal from './extra form questions/ExtraFormQuestionsModal';
 
 

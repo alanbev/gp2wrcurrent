@@ -1,21 +1,36 @@
 const investigationTypes=
 {blood:[
    "FBC",
+   "Coagulaton Screen",
+   "INR",
     "ESR",
     "U&E",
     "LFT",
     "Bone Profile",
+    "Fasting Glucose",
+    "Random Glucose",
+    "Amylase",
+    "Fasting Lipids",
+    "Random Lipids",
     "CRP",
     "Thyroid funtion",
     "Globulins",
     "HBA1c",
+    "B12",
     "Ferritin",
     "Iron Studies",
     "B12",
     "Folate",
+    "Vit D",
     "Plasma Protein electrophoresis",
+    "Glandular Fever Screen",
+    "Hb-opath Screen",
+    "Coeliac screen",
+
+    "ACR",
     "Ca125",
-    "PSA" 
+    "PSA",
+    "Ca19-9" 
     ],
 
 urine:[ 
@@ -25,7 +40,9 @@ urine:[
 
 stool:[
     "FIT tests",
-    "Calprotectin"
+    "Calprotectin",
+    "Elastase",
+    "Stool culture"
     ],
 
 imaging:[

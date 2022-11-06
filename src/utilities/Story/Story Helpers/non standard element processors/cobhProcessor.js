@@ -83,11 +83,11 @@ if (element["Present_for_several:"] !== "")
     }
 
 
-if (element["Urgency"] !== "" || element["Tenesmus"] !== "" || element["Incontinence / Soiling"] !== "")
+if (element["Urgency:"] !== "" || element["Tenesmus:"] !== "" || element["Incontinence_/_soiling:"] !== "")
     {
     assembledElement += ". They report"
     let featureList = []
-    const possibleFeatures=["Urgency:", "Tenesmus:", "Incontinence / Soiling:"]
+    const possibleFeatures=["Urgency:", "Tenesmus:", "Incontinence_/_soiling:"]
     possibleFeatures.forEach ((feature)=>
         {
         if (element[feature] !== "")
@@ -107,7 +107,7 @@ if (element["Urgency"] !== "" || element["Tenesmus"] !== "" || element["Incontin
                 {
                 assembledElement +=  " a history of "   
                 }
-            assembledElement += describedFeature.toLowerCase().replace("_", " ").replace(":", "")
+            assembledElement += describedFeature.toLowerCase().replaceAll("_", " ").replace(":", "")
             
             switch (featureCount)
                 {

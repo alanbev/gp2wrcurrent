@@ -52,7 +52,7 @@ symptoms:[
     "fit"],
 validator:validateColo,
 displayAs:"Colorectal",
-requirements:["FIT tests", "Colorectal blood bundle"],
+requirements:["FIT tests", "Stool culture", "FBC", "Ferritin", "U&E", "Thyroid function", "LFT", "Coeliac screen", "CRP", "ESR", "Calprotectin"],
 specialty:["colorectal surgery", "gastroenterology"],
 },
 

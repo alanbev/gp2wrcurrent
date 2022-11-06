@@ -1,7 +1,6 @@
 import React, { useContext, useState }  from 'react';
 import { Box, Typography, Modal } from '@mui/material';
 import { Formik } from 'formik';
-import symptomHandler from '../../../../utilities/symptomHandler';
 import { SymptomDetailsContext } from '../../../../utilities/context';
 import generic from '../../../../utilities/clinic questions/genericClincQuestions';
 import pathwayQuestionIndex from '../../../../utilities/clinic questions/pathwayQuestionIndex';
@@ -27,7 +26,7 @@ const style={
     overflow:"scroll"
     };
 
-    const {genericQuestionsAsked, setGenericQuestionsAsked, clinicQuestions, setClinicQuestions}= useContext(SymptomDetailsContext)
+    const {genericQuestionsAsked, setClinicQuestions}= useContext(SymptomDetailsContext)
     const [formQuestions, setFormQuestions]= useState([])
     const [initialValues, setInitialValues] = useState({})
     let genericQuestions=genericQuestionsAsked
