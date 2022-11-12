@@ -32,6 +32,7 @@ function InvestigationTypeBlock(props){
         typeOfInvestigation={props.typeOfInvestigation} 
       investigationName={eachInvestigation}
       initialValues={props.initialValues} 
+      displayClass={(props.NG12Investigations.includes(eachInvestigation) ?"NG12investigation" : (props.showAll ? "notNG12Investigation" : "hidden"))}
         key={key}
         />)
   let displayOption =(props.listOfInvestigations.length===0 ? "hidden" :"investigationsBlock")       

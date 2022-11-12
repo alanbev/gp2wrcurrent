@@ -28,14 +28,20 @@ border:solid magenta;
     margin-bottom: 10px;
 }
 
-.investigation{
+.NG12investigation{
     margin-right: 30px;
+    color: black;
+}
+
+.notNG12Investigation{
+    margin-right: 30px;
+    color: rgb(133, 130, 33);
 }
 
 #investigationsBlock{
     padding:15px;
     margin:10px;
-    background-color: palevioletred;
+    background-color: rgb(238, 212, 220);
 }
 
 #hidden{
@@ -89,6 +95,5 @@ margin: 5px
 #storyText{
 min-width: 90%;
 min-height: 400px;
-
-
 }
+

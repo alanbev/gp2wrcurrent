@@ -7,7 +7,7 @@ function InvestigationInputItem(props)
     let investigationId=`${props.typeOfInvestigation}.${props.investigationName}`
 
     return (
-         <p className='investigation'>  
+         <p className={props.displayClass}>  
         <label htmlFor ={investigationId}>{props.investigationName}</label>
         <Field type="checkbox" id={investigationId} name={investigationId} checked={props.initialValues[investigationId]} />
         </p>  

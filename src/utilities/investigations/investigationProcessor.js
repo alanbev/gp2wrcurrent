@@ -1,17 +1,15 @@
 import investigationTypes from "./investigationTypes"
 
-const investigationSorter=(uniqueInvestigations)=>  
+const investigationSorter=()=>  
 {
 let investigationsArray={}
 for (let key in investigationTypes)
     {
     investigationsArray[key]={}
-    investigationTypes[key].forEach(element => {
-    if (uniqueInvestigations.includes(element)) 
+    investigationTypes[key].forEach(element => 
         {
         investigationsArray[key][element] = false
-        }
-    });
+        });
     }
 
 return investigationsArray
