@@ -1,4 +1,4 @@
-import React, { useState,  useRef } from 'react';
+import React, { useState,  useRef, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom'
 import { Formik, Form, Field, ErrorMessage } from 'formik';
 import * as Yup from 'yup'
@@ -20,6 +20,7 @@ function SymptomForm(props) {
   const [showMelanomaCriteria, setMelanomaCriteria] = useState(false);// sets state of melanoma criteria checker popup show prop
   const [showIdAnaemia, setIdAnaemia] = useState(false);// sets state of id anaemia checker popup show prop
   const formValues = useRef(null)
+ 
 
   const handleChange = (e) =>
   //control function for popup boxes - linked to event handlers on checkboxesmand recieves event from thme
@@ -77,6 +78,9 @@ function SymptomForm(props) {
     navigate('./Report')
   }
 
+ 
+   
+
   return (
     <Container component={'main'} maxWidth='xl' >
 
@@ -107,7 +111,7 @@ function SymptomForm(props) {
             {allSymptoms}
           
           </Grid>
-            <Button sx={{ m: 1 }} variant='contained' type='submit'>Show NICE Recommendations</Button>
+            <Button sx={{ m: 1 }} variant="contained" type='submit'>Show NICE Recommendations</Button>
         
         </Form>
       </Formik>

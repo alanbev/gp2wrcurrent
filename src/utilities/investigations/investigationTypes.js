@@ -1,7 +1,7 @@
 const investigationTypes=
 {blood:[
    "FBC",
-   "Coagulaton Screen",
+   "Coagulation Screen",
    "INR",
     "ESR",
     "U&E",
@@ -26,7 +26,6 @@ const investigationTypes=
     "Glandular Fever Screen",
     "Hb-opath Screen",
     "Coeliac screen",
-
     "ACR",
     "Ca125",
     "PSA",

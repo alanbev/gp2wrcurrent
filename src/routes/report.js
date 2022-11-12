@@ -4,7 +4,7 @@ import { useNavigate } from 'react-router-dom'
 import reportUtils from '../utilities/report/reportutils';
 import PathDisplayBlock from '../components/reportPage/recommendations/pathsdisplayblocks.js';
 import Investigations from '../components/reportPage/investigations/investigations.js';
-import { Grid, Typography, Button } from  '@mui/material';
+import { Grid, Typography, Button, Alert } from  '@mui/material';
 import SymptomBox from '../components/reportPage/symptoms/symptomBox';
 import { SymptomDetailsContext } from '../utilities/context.js'
 import buildOutcomeObject from '../utilities/report/buildoutcomeobject';
@@ -14,27 +14,62 @@ function Report(props)
 {
  const [extraSymptomDetails, setExtraSymptomDetails] = useState([]) 
  const [story,setStory] = useState()
- const [ixList, setIxList] = useState([])
+ const [ixList, setIxList] = useState()
  const [rdc, setRdc] =useState([])
  const [nonRdc,setNonRdc] =useState([])
  const [genericQuestionsAsked, setGenericQuestionsAsked]= useState(false)
  const [ clinicQuestions, setClinicQuestions] = useState({rdc:{},nonRdc:{}})
  const [formData, setFormData]=useState((props.formData))
+ const [alertIX, setAlertIx] = useState(false)
+ const [alertStory, setAlertStory]= useState(false)
  const modifiedFormData=useRef()
  const navigate = useNavigate();
+
 
  modifiedFormData.current=reportUtils.ValidateTwr(formData)
 
   let pathBlocks=modifiedFormData.current.sortedPaths.map((eachPath,index)=><PathDisplayBlock eachPath={eachPath} modifiedFormData={modifiedFormData.current} key={index}/>)
 
 let investigationBlock=<Investigations formData={formData}/>
- 
-const showOutcome =()=> 
-  {  
+
+const removeIxalert=()=>
+  {
+  setAlertIx(false)
+  if (!alertStory)
+    {showOutcome()}
+  }
+
+const removeStoryAlert=()=>
+  {
+  setAlertStory(false)
+  if (!alertIX)
+    {showOutcome()}
+  }
+
+const veryfyComplete =()=> 
+  {  let proceed = true
+  if (formData.investigations.length > 0 && ixList === undefined)
+    {
+      setAlertIx(true)
+      proceed = false
+    } 
+    
+  if (story === undefined || story === "")
+      {
+      setAlertStory(true)
+      proceed = false
+      }
+      if (proceed)
+        {showOutcome()}
+    }
+
+  const showOutcome=()=>
+    {
   let outcome = buildOutcomeObject(clinicQuestions, formData, extraSymptomDetails, story, ixList, rdc, nonRdc)
   props.setOutcomeData(outcome)
   navigate('../Outcome')
-  }
+    }
+  
 
    return(
      <SymptomDetailsContext.Provider value = {{ 
@@ -72,7 +107,12 @@ const showOutcome =()=>
   </Grid>
 </Grid>
 <Grid>
-<Button size='large' variant='contained' onClick={showOutcome}> Finished</Button>
+  {alertIX && <Alert severity='warning'> You have not requested any investigations <Button variant='outlined' onClick={removeIxalert}>Ignore warning</Button></Alert>}
+
+  {alertStory && <Alert severity='warning'> You have not entered any clinical history <Button variant='outlined' onClick={removeStoryAlert}>Ignore warning</Button></Alert>}
+
+<Button size='large' variant='contained' onClick={veryfyComplete}> Finished</Button>
+
 </Grid>
   </Grid>
   </SymptomDetailsContext.Provider>

@@ -13,16 +13,12 @@ function Investigations(props){
     let uniqueInvestigations=[...new Set(props.formData.investigations)]
     const [showAll, setShowAll]= useState(false)
 
-
-
     const investigations = investigationSorter()
-    console.log("investigationsArray",investigations)
-
     let initialValues= investigations
-
     let investigationsBlock=[]
     let allInvestigations=[]
     let key=0
+
     for (let typeOfInvestigation in investigations)
         {
         let listOfInvestigations=Object.keys(investigations[typeOfInvestigation])
@@ -42,9 +38,9 @@ function Investigations(props){
     return (
         <main>
         <Paper>
-        <Button onClick={changeButton}> {(showAll ? "Show NG12 recommended investigations" : "Show all available Investigations")} </Button>
+        <Button variant="outlined" onClick={changeButton}> {(showAll ? "Show NG12 recommended investigations" : "Show all available Investigations")} </Button>
         
-        <Box id={displayOption}> NICE recommends considering the following investigations (see individual pathway recommendations above). Please note these may not be performed in secondary care if they are not relevant to a specialty you have made a two week referal to and you should therefore consider arranging these now. Select the investigations you feel are appropraite and click Submit
+        <Box id={displayOption}> NICE recommends considering the following investigations (see individual pathway recommendations above). Please note these may not be performed in secondary care if they are not relevant to a specialty you have made a two week referal to and you should therefore consider arranging these now. Select the investigations you feel are appropriate and  then CLICK ORDER INVESTIGATIONS
         </Box>
         
         <Formik
@@ -57,7 +53,7 @@ function Investigations(props){
         {allInvestigations}  
 
         </div>
-        <input type="submit"/> 
+        <Button variant="contained" size="large"  type="submit"> Order Investigations</Button>
         </Form>
         </Formik>
         </Paper>
