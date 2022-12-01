@@ -5,20 +5,19 @@ import  {Box, } from '@mui/material/';
 
 
 function CheckboxGroup(props) {
-
     const { label, name, optionObject, ...rest } = props.symptom
     return (
-        <Box  className="checkboxContainer">
+        <Box  className="checkboxContainer"  >
         <label> {label} </label>
         <Field  name={name} {...rest}>
 {({field }) => {
          return optionObject.map( (option) =>{
             return (
-                <React.Fragment key = {option.key}>
+                <React.Fragment key = {`${name}${option.key}`}>
                     <p className="checkboxItem">
                     <input
                     type = "checkbox"
-                    id =  {option.value}
+                    id =  {`${name}${option.value}`}
                     {...field}
                     value = {option.value}
                     checked = {field.value.includes(option.value)}

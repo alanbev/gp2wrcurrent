@@ -1,6 +1,6 @@
 import '../css/App.css';
 import '../css/outcome.css';
-import React, { useState }from'react';
+import React, { useState, useEffect }from'react';
 import { Grid, Box, Paper, Typography, Button, Alert } from  '@mui/material';
 import PatientDetails from '../components/outcomePage/patientDetails';
 import ListItem from '../components/outcomePage/listItem';
@@ -14,7 +14,6 @@ for (let clinicType in outcome.clinics)
     clinicsToRefer[clinicType]= outcome.clinics[clinicType].map((eachClinic, key)=><ListItem item={eachClinic} key={key} />)
     }
 
-
 let investigationsForDisplay = {}
 for (let investigationType in outcome.investigations)
     {
@@ -22,6 +21,10 @@ for (let investigationType in outcome.investigations)
     }
 
 const printFunction=()=>{window.print()}
+
+useEffect(() => {
+    window.scrollTo(0, 0)
+  }, [])
 
 return (<Box margin={2} >
 

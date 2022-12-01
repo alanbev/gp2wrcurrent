@@ -12,12 +12,14 @@ import nonRdcQuestions from '../../../../utilities/clinic questions/nonrdcquesti
 
 function ExtraFormQuestionsModal(props){
 
-const style={
+
+  const style={
     position: 'absolute',
     top: '50%',
-    left: '53%',
-    transform: 'translate(-50%, -50%)',
-    width: 480,
+    left: {xs:"40%", sm:"30%"},
+    transform: 'translate(-30%, -50%)',
+    flex: {xs:"50%", sm:"90%"},
+    display:"flex block",
     maxHeight:"90%",
     bgcolor: 'background.paper',
     border: '2px solid #000',
@@ -25,6 +27,7 @@ const style={
     p: 4,
     overflow:"scroll"
     };
+
 
     const {genericQuestionsAsked, setClinicQuestions}= useContext(SymptomDetailsContext)
     const [formQuestions, setFormQuestions]= useState([])

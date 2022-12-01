@@ -5,6 +5,9 @@ import InvestigationTypeBlock from './InvestigationTypeBlock.js'
 import { Box, Paper, Button } from '@mui/material';
 import "../../../css/report.css"
 import { SymptomDetailsContext } from '../../../utilities/context.js'
+import investigationExtraQuestions from "../../../utilities/investigations/investigationextraquestions"
+import InvestigationExtraQuestionsModal from "./investigatonextraquestionsmodal";
+
 
 
 function Investigations(props){
@@ -12,12 +15,14 @@ function Investigations(props){
     const {ixList,setIxList,} = useContext(SymptomDetailsContext) 
     let uniqueInvestigations=[...new Set(props.formData.investigations)]
     const [showAll, setShowAll]= useState(false)
-
     const investigations = investigationSorter()
     let initialValues= investigations
     let investigationsBlock=[]
-    let allInvestigations=[]
     let key=0
+    let allInvestigations=[]
+    const [investigationExtraQuestionsModalOpen,setInvestigationExtraQuestionsModalOpen] =useState(false)
+    const [investigationsForQuestions, setInvestigationsForQuestions] = useState([])
+ 
 
     for (let typeOfInvestigation in investigations)
         {
@@ -28,10 +33,26 @@ function Investigations(props){
         allInvestigations.push(investigationsBlock)
         key ++
         }
+
     
+
     const onSubmit=(values)=>{
         setIxList(values)
+      let investigationsForQuestionsAccumulator=[]
+       for (let type in values)
+        {
+        for (let investigation in values[type])
+            {
+            if (values[type][investigation])
+                {
+                investigationsForQuestionsAccumulator.push(investigation)
+                }
+            }
+            setInvestigationsForQuestions(investigationsForQuestionsAccumulator)
         }
+    }
+    
+
      const changeButton =()=>{setShowAll(showAll ? false : true)}
 
     let displayOption =((uniqueInvestigations.length===0  || showAll)  ? "hidden" :"investigationsBlock")
@@ -45,9 +66,8 @@ function Investigations(props){
         
         <Formik
         initialValues={initialValues}
-        onSubmit={onSubmit}
-        >
-
+        onSubmit={onSubmit}>
+            
         <Form>
         <div id="allInvestigationsHolder">
         {allInvestigations}  
@@ -57,6 +77,7 @@ function Investigations(props){
         </Form>
         </Formik>
         </Paper>
+       <InvestigationExtraQuestionsModal  investigationsForQuestions={investigationsForQuestions} modalOpen={investigationExtraQuestionsModalOpen} setModalOpen={setInvestigationExtraQuestionsModalOpen}/>
         </main >
         )
 }

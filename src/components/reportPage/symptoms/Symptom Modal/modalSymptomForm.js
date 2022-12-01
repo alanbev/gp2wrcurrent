@@ -25,8 +25,6 @@ const symptomGroup=props.symptomObject["symptomQuestionGroup"]
    initialValues["symptom"]=props.symptomObject["symptomText"]
    initialValues["symptomGroup"]=props.symptomObject["symptomQuestionGroup"]
 
-
-
 const formValues=useRef()
 
  const validationSchema={}

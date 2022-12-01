@@ -1,5 +1,5 @@
 import '../css/App.css';
-import React, { useState, useRef}from'react';
+import React, { useState, useRef, useEffect}from'react';
 import { useNavigate } from 'react-router-dom'
 import reportUtils from '../utilities/report/reportutils';
 import PathDisplayBlock from '../components/reportPage/recommendations/pathsdisplayblocks.js';
@@ -8,6 +8,7 @@ import { Grid, Typography, Button, Alert } from  '@mui/material';
 import SymptomBox from '../components/reportPage/symptoms/symptomBox';
 import { SymptomDetailsContext } from '../utilities/context.js'
 import buildOutcomeObject from '../utilities/report/buildoutcomeobject';
+import investigationExtraQuestions from '../utilities/investigations/investigationextraquestions';
 
 
 function Report(props)
@@ -19,6 +20,7 @@ function Report(props)
  const [nonRdc,setNonRdc] =useState([])
  const [genericQuestionsAsked, setGenericQuestionsAsked]= useState(false)
  const [ clinicQuestions, setClinicQuestions] = useState({rdc:{},nonRdc:{}})
+ const [investigationQuestions, setInvestigationQuestions] = useState()
  const [formData, setFormData]=useState((props.formData))
  const [alertIX, setAlertIx] = useState(false)
  const [alertStory, setAlertStory]= useState(false)
@@ -65,12 +67,15 @@ const veryfyComplete =()=>
 
   const showOutcome=()=>
     {
-  let outcome = buildOutcomeObject(clinicQuestions, formData, extraSymptomDetails, story, ixList, rdc, nonRdc)
+  let outcome = buildOutcomeObject(clinicQuestions, formData, extraSymptomDetails, story, ixList, rdc, nonRdc, investigationQuestions)
   props.setOutcomeData(outcome)
   navigate('../Outcome')
     }
   
-
+   useEffect(() => {
+      window.scrollTo(0, 0)
+    }, [])
+    
    return(
      <SymptomDetailsContext.Provider value = {{ 
       extraSymptomDetails, setExtraSymptomDetails,
@@ -79,7 +84,8 @@ const veryfyComplete =()=>
       rdc, setRdc, nonRdc, 
       setNonRdc,
       genericQuestionsAsked, setGenericQuestionsAsked,
-      clinicQuestions, setClinicQuestions }}>
+      clinicQuestions, setClinicQuestions,
+      investigationQuestions,setInvestigationQuestions }}>
    
    <Grid container >
    

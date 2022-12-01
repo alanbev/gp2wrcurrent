@@ -31,7 +31,7 @@ return(
 >
   <Box sx={style}>
    
-    <Typography variant='subtext3'>Edit the patient's history if neccessary</Typography>
+    <Typography variant='subtext3'>Edit the patient's history if necessary</Typography>
    <Box sx={{m:2}}>
    <StoryEditor handleClose={handleClose}/> 
   </Box>
