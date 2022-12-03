@@ -4,6 +4,8 @@ import React, { useState, useEffect }from'react';
 import { Grid, Box, Paper, Typography, Button, Alert } from  '@mui/material';
 import PatientDetails from '../components/outcomePage/patientDetails';
 import ListItem from '../components/outcomePage/listItem';
+import QuestionBlock from '../components/outcomePage/questionblock';
+import ReferalPathQuestions from '../components/outcomePage/referalpathquestions';
 
 function Outcome(props) {
 const [outcome , setOutcome] = useState(props.outcomeData)
@@ -145,7 +147,43 @@ return (<Box margin={2} >
     </Box>
     </Paper>
     </Grid>
+    
 
+    <Grid item xs={12} >
+    <Grid container marginBottom={2} spacing={2}>
+    <Grid item xs={12} sm={4} className={(clinicsToRefer.rdc.length>0 ? "outcomeBlock" : "hidden")}>
+        <Paper elevation={5}>
+        <Typography variant='h4'>
+        RDC Referal Information
+        </Typography>
+        
+       < QuestionBlock paths= {outcome.clinicInfo.rdc}/>
+        
+        </Paper>
+        </Grid>
+
+        <Grid item xs={12} sm={4} className={(clinicsToRefer.nonRdc.length>0 ? "outcomeBlock" : "hidden")}>
+        <Paper elevation={5}>
+        <Typography variant='h4'>
+        Non RDC Referal Information
+        </Typography>
+       < QuestionBlock paths= {outcome.clinicInfo.nonRdc}/>
+        </Paper>
+        </Grid>
+
+
+        <Grid item xs={12} sm={4} className={(outcome.investigationRequestInformation !== undefined ? "outcomeBlock" : "hidden")}>
+        <Paper elevation={5}>
+        <Typography variant='h4'>
+        Investigation Order Information
+        </Typography>
+        <Box className="outcomeBox">
+       < ReferalPathQuestions questions = {outcome.investigationRequestInformation}/>
+        </Box>
+        </Paper>
+        </Grid>
+</Grid>
+</Grid>
 </Grid>
 </Grid>
     <Button variant='contained' sx={{marginRight:4}}>Submit to e-referals</Button>

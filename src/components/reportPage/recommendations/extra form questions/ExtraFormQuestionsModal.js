@@ -16,7 +16,7 @@ function ExtraFormQuestionsModal(props){
   const style={
     position: 'absolute',
     top: '50%',
-    left: {xs:"40%", sm:"30%"},
+    left: {xs:"37%", sm:"30%"},
     transform: 'translate(-30%, -50%)',
     flex: {xs:"50%", sm:"90%"},
     display:"flex block",

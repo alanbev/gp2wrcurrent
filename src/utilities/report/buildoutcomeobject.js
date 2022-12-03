@@ -10,7 +10,7 @@ let outcome ={
       imaging:[],
       endoscopy:[],
       },
-      invetigationRequestInformation:investigationQuestions,
+      investigationRequestInformation:investigationQuestions,
     clinics:{
       rdc:[],
       nonRdc:[]

@@ -5,12 +5,13 @@ import ModalSymptomForm from './modalSymptomForm';
 
 function SymptomModal(props){
 
-const style={
+  const style={
     position: 'absolute',
     top: '50%',
-    left: '53%',
-    transform: 'translate(-50%, -50%)',
-    width: 480,
+    left: {xs:"37%", sm:"30%"},
+    transform: 'translate(-30%, -50%)',
+    flex: {xs:"50%", sm:"90%"},
+    display:"flex block",
     maxHeight:"90%",
     bgcolor: 'background.paper',
     border: '2px solid #000',
