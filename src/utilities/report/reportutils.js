@@ -2,6 +2,7 @@
 import buildSymptomScores from '../buildSymptomScores.js'
 import validatorIndex from '../validators/validatorIndex.js'
 import sexExclude from '../validators/sexExclude.js'
+import hospitalClinics from '../clinic questions/hopsitalclinics.js'
 
 const reportUtils=
 {
@@ -109,7 +110,25 @@ findValidators(formData)
         clinics.add(...validatorIndex[path]["specialty"])
         console.log(clinics)
     } 
-    }     
+    },
+
+    rdcClinicsAvailable(){
+    let allRdcClinics = []
+    let paths = []
+    paths.push(...Object.keys(validatorIndex))
+    paths.forEach((path)=>{let newEntry={key:path, value:validatorIndex[path]["displayAs"]}
+    allRdcClinics.push(newEntry)
+    })
+    return allRdcClinics
+    }, 
+    
+    localHospitals(){
+    let hospitals=[]
+    hospitals.push(...Object.keys(hospitalClinics))
+    hospitals.push("Other")
+    console.log(hospitals)
+    return hospitals
+    }
 }
 
 

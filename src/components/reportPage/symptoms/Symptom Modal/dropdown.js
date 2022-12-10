@@ -17,7 +17,7 @@ function DropDown(props) {
         {optionObject.map(option=>{
             return (
                 <option key = {option.key} value = {option.value}>
-                    {option.key}
+                    {option.value}
                 </option>
                 )
         })}

@@ -48,6 +48,10 @@ border:solid magenta;
 display: none;
 }
 
+.hidden{
+    display: none;
+    }
+
 .modalInputBox {width: 80%;
      margin: 5px;
      border-radius:3px;

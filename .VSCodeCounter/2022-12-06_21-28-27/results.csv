@@ -1,0 +1,218 @@
+"filename", "language", "JavaScript", "CSS", "comment", "blank", "total"
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\App.js", "JavaScript", 21, 0, 0, 6, 27
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\initialPage\IdAnaemia.js", "JavaScript", 66, 0, 0, 17, 83
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\initialPage\checkMelanomaCriteria.js", "JavaScript", 46, 0, 0, 11, 57
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\initialPage\chooseSex.js", "JavaScript", 16, 0, 0, 15, 31
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\initialPage\displaySwitch.js", "JavaScript", 15, 0, 0, 5, 20
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\initialPage\inputItem.js", "JavaScript", 11, 0, 0, 3, 14
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\initialPage\numberInputItem.js", "JavaScript", 11, 0, 0, 3, 14
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\initialPage\symptomBlocks.js", "JavaScript", 31, 0, 1, 9, 41
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\outcomePage\listItem.js", "JavaScript", 11, 0, 0, 4, 15
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\outcomePage\nhsNumber.js", "JavaScript", 33, 0, 1, 13, 47
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\outcomePage\patientDetails.js", "JavaScript", 11, 0, 1, 5, 17
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\outcomePage\questionblock.js", "JavaScript", 18, 0, 0, 21, 39
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\outcomePage\referalpathquestions.js", "JavaScript", 32, 0, 0, 8, 40
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\reportPage\investigations\InvestigationInputItem.js", "JavaScript", 14, 0, 0, 3, 17
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\reportPage\investigations\InvestigationTypeBlock.js", "JavaScript", 37, 0, 0, 15, 52
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\reportPage\investigations\investigations.js", "JavaScript", 68, 0, 0, 17, 85
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\reportPage\investigations\investigatonextraquestionsform.js", "JavaScript", 89, 0, 2, 28, 119
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\reportPage\investigations\investigatonextraquestionsmodal.js", "JavaScript", 77, 0, 0, 23, 100
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\reportPage\recommendations\extra form questions\ExtraFormQuestionsModal.js", "JavaScript", 74, 0, 0, 14, 88
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\reportPage\recommendations\extra form questions\extraformquestions.js", "JavaScript", 76, 0, 1, 25, 102
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\reportPage\recommendations\nonTwrRefOption.js", "JavaScript", 40, 0, 0, 10, 50
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\reportPage\recommendations\pathsdisplayblocks.js", "JavaScript", 54, 0, 1, 13, 68
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\reportPage\recommendations\requirementsComponent.js", "JavaScript", 8, 0, 0, 2, 10
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\reportPage\recommendations\twrPathRequirement.js", "JavaScript", 42, 0, 0, 17, 59
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\reportPage\recommendations\twrRefOption.js", "JavaScript", 39, 0, 0, 5, 44
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\reportPage\symptoms\Symptom Modal\SymptomModal.js", "JavaScript", 39, 0, 0, 8, 47
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\reportPage\symptoms\Symptom Modal\checkboxgroup.js", "JavaScript", 32, 0, 0, 6, 38
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\reportPage\symptoms\Symptom Modal\dropdown.js", "JavaScript", 21, 0, 0, 10, 31
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\reportPage\symptoms\Symptom Modal\inputfield.js", "JavaScript", 15, 0, 0, 7, 22
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\reportPage\symptoms\Symptom Modal\modalSymptomForm.js", "JavaScript", 77, 0, 1, 38, 116
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\reportPage\symptoms\Symptom Modal\radiobutton.js", "JavaScript", 32, 0, 0, 5, 37
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\reportPage\symptoms\Symptom Modal\textarea.js", "JavaScript", 13, 0, 0, 9, 22
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\reportPage\symptoms\symptom story\story.js", "JavaScript", 43, 0, 1, 9, 53
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\reportPage\symptoms\symptom story\storyBox.js", "JavaScript", 16, 0, 0, 10, 26
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\reportPage\symptoms\symptom story\storyEditor.js", "JavaScript", 30, 0, 0, 9, 39
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\reportPage\symptoms\symptom story\storyEditorModal.js", "JavaScript", 33, 0, 0, 10, 43
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\reportPage\symptoms\symptomBox.js", "JavaScript", 23, 0, 1, 7, 31
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\components\reportPage\symptoms\symptomItem.js", "JavaScript", 33, 0, 0, 9, 42
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\css\App.css", "CSS", 0, 33, 0, 13, 46
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\css\index.css", "CSS", 0, 15, 0, 6, 21
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\css\outcome.css", "CSS", 0, 12, 0, 2, 14
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\css\report.css", "CSS", 0, 83, 0, 18, 101
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\index.js", "JavaScript", 39, 0, 3, 6, 48
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\reportWebVitals.js", "JavaScript", 12, 0, 0, 2, 14
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\routes\SymptomForm.js", "JavaScript", 95, 0, 2, 31, 128
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\routes\outcome.js", "JavaScript", 165, 0, 0, 29, 194
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\routes\report.js", "JavaScript", 106, 0, 0, 23, 129
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\snippets.js", "JavaScript", 0, 0, 126, 0, 126
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\abdoSymptoms.js", "JavaScript", 34, 0, 0, 11, 45
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\breastSymptoms.js", "JavaScript", 27, 0, 0, 8, 35
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\coloSymptoms.js", "JavaScript", 15, 0, 0, 7, 22
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\femalegenital.js", "JavaScript", 22, 0, 0, 5, 27
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\headneck.js", "JavaScript", 45, 0, 0, 12, 57
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\imaging.js", "JavaScript", 28, 0, 0, 7, 35
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\labTests.js", "JavaScript", 56, 0, 0, 16, 72
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\malegenital.js", "JavaScript", 36, 0, 0, 8, 44
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\melanomaCriteria.js", "JavaScript", 31, 0, 0, 23, 54
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\musculoskeletal.js", "JavaScript", 14, 0, 0, 4, 18
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\nonSpecSymptoms.js", "JavaScript", 45, 0, 0, 17, 62
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\painSymptoms.js", "JavaScript", 36, 0, 0, 11, 47
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\respiratorySymptoms.js", "JavaScript", 43, 0, 0, 15, 58
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\skin.js", "JavaScript", 40, 0, 0, 15, 55
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\extraSymptomsIndex.js", "JavaScript", 148, 0, 0, 9, 157
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\SideDescriptionDuration.js", "JavaScript", 15, 0, 0, 6, 21
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\alcLnPain.js", "JavaScript", 22, 0, 0, 5, 27
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\asbestsos.js", "JavaScript", 23, 0, 0, 8, 31
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\ascites.js", "JavaScript", 13, 0, 0, 6, 19
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\axillalump.js", "JavaScript", 48, 0, 0, 12, 60
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\bleeding.js", "JavaScript", 28, 0, 0, 6, 34
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\bonepain.js", "JavaScript", 28, 0, 0, 11, 39
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\breastLump.js", "JavaScript", 41, 0, 0, 12, 53
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\breastSkin.js", "JavaScript", 25, 0, 0, 8, 33
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\childConcern.js", "JavaScript", 8, 0, 0, 9, 17
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\clubbing.js", "JavaScript", 7, 0, 0, 5, 12
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\cns.js", "JavaScript", 39, 0, 0, 12, 51
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\cobh.js", "JavaScript", 39, 0, 0, 11, 50
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\cough.js", "JavaScript", 18, 0, 0, 6, 24
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\dermoscopy.js", "JavaScript", 19, 0, 0, 6, 25
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\description.js", "JavaScript", 8, 0, 0, 3, 11
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\diabetes.js", "JavaScript", 13, 0, 0, 4, 17
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\duration.js", "JavaScript", 7, 0, 0, 6, 13
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\dvt.js", "JavaScript", 13, 0, 0, 5, 18
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\dyspepsia.js", "JavaScript", 28, 0, 0, 9, 37
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\dysphagia.js", "JavaScript", 18, 0, 0, 9, 27
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\ed.js", "JavaScript", 19, 0, 0, 6, 25
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\fever.js", "JavaScript", 23, 0, 0, 7, 30
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\fit.js", "JavaScript", 27, 0, 0, 10, 37
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\foreskin.js", "JavaScript", 18, 0, 0, 5, 23
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\freqAndDuration.js", "JavaScript", 13, 0, 0, 6, 19
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\freqAndUrgency.js", "JavaScript", 18, 0, 0, 5, 23
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\haematemesis.js", "JavaScript", 18, 0, 0, 7, 25
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\haematuria.js", "JavaScript", 19, 0, 0, 6, 25
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\haemoptysis.js", "JavaScript", 28, 0, 0, 9, 37
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\headache.js", "JavaScript", 35, 0, 0, 17, 52
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\hesRetNocturia.js", "JavaScript", 18, 0, 0, 5, 23
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\hoarse.js", "JavaScript", 23, 0, 0, 8, 31
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\ida.js", "JavaScript", 23, 0, 0, 7, 30
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\imagingQuestions.js", "JavaScript", 23, 0, 0, 9, 32
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\jaundice.js", "JavaScript", 38, 0, 0, 5, 43
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\labTestQuestions.js", "JavaScript", 23, 0, 0, 9, 32
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\leukoplakia.js", "JavaScript", 37, 0, 0, 16, 53
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\lungSigns.js", "JavaScript", 27, 0, 0, 8, 35
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\lymphnode.js", "JavaScript", 12, 0, 0, 3, 15
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\mass.js", "JavaScript", 33, 0, 0, 11, 44
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\massWithAbdoSite.js", "JavaScript", 38, 0, 0, 12, 50
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\massWithSide.js", "JavaScript", 38, 0, 0, 11, 49
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\microHaematuria.js", "JavaScript", 18, 0, 0, 5, 23
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\mouthMass.js", "JavaScript", 46, 0, 0, 11, 57
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\neckNodes.js", "JavaScript", 41, 0, 0, 11, 52
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\nippleDischarge.js", "JavaScript", 16, 0, 0, 5, 21
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\nippleRetraction.js", "JavaScript", 20, 0, 0, 9, 29
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\nonspecpain.js", "JavaScript", 32, 0, 0, 7, 39
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\penileMass.js", "JavaScript", 43, 0, 0, 12, 55
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\pigmented.js", "JavaScript", 24, 0, 0, 7, 31
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\pleural.js", "JavaScript", 11, 0, 0, 4, 15
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\prostate.js", "JavaScript", 8, 0, 0, 3, 11
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\rectalBleeding.js", "JavaScript", 28, 0, 0, 9, 37
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\rectalMass.js", "JavaScript", 33, 0, 0, 12, 45
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\redReflex.js", "JavaScript", 19, 0, 0, 6, 25
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\siteDescriptionDuration.js", "JavaScript", 17, 0, 0, 4, 21
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\siteandduration.js", "JavaScript", 13, 0, 0, 3, 16
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\skinLesion.js", "JavaScript", 19, 0, 0, 10, 29
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\skinNoSize.js", "JavaScript", 15, 0, 0, 4, 19
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\smoker.js", "JavaScript", 19, 0, 0, 10, 29
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\sob.js", "JavaScript", 25, 0, 0, 8, 33
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\squint.js", "JavaScript", 19, 0, 0, 6, 25
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\sti.js", "JavaScript", 13, 0, 0, 7, 20
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\testisAbnormal.js", "JavaScript", 38, 0, 0, 10, 48
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\testisSize.js", "JavaScript", 17, 0, 0, 3, 20
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\thyroid.js", "JavaScript", 35, 0, 0, 17, 52
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\trunkPain.js", "JavaScript", 33, 0, 0, 13, 46
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\vaginalBleeding.js", "JavaScript", 23, 0, 0, 9, 32
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\vaginalDischarge.js", "JavaScript", 28, 0, 0, 6, 34
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\vulval.js", "JavaScript", 32, 0, 0, 26, 58
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsExtraInfo\symptom groups\weightloss.js", "JavaScript", 18, 0, 0, 7, 25
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\symptomsIndex.js", "JavaScript", 34, 0, 2, 5, 41
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\upperGiSymptoms.js", "JavaScript", 31, 0, 0, 10, 41
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\symptom lists\urinary.js", "JavaScript", 29, 0, 0, 13, 42
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\Story\Story Helpers\arrayParser.js", "JavaScript", 24, 0, 0, 4, 28
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\Story\Story Helpers\itemTextTweaker.js", "JavaScript", 462, 0, 4, 66, 532
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\Story\Story Helpers\non standard element processors\asbestosProcessor.js", "JavaScript", 32, 0, 0, 7, 39
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\Story\Story Helpers\non standard element processors\breastSkinChangesProcessor.js", "JavaScript", 33, 0, 0, 10, 43
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\Story\Story Helpers\non standard element processors\chestExaminationProcessor.js", "JavaScript", 51, 0, 0, 11, 62
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\Story\Story Helpers\non standard element processors\cnsProcessor.js", "JavaScript", 75, 0, 0, 17, 92
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\Story\Story Helpers\non standard element processors\cobhProcessor.js", "JavaScript", 104, 0, 0, 27, 131
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\Story\Story Helpers\non standard element processors\dermoscopyProcesor.js", "JavaScript", 29, 0, 0, 13, 42
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\Story\Story Helpers\non standard element processors\fitProcessor.js", "JavaScript", 33, 0, 0, 9, 42
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\Story\Story Helpers\non standard element processors\hoarsenessProcessor.js", "JavaScript", 43, 0, 0, 11, 54
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\Story\Story Helpers\non standard element processors\imagingProcessor.js", "JavaScript", 72, 0, 0, 22, 94
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\Story\Story Helpers\non standard element processors\jaundiceProcessor.js", "JavaScript", 67, 0, 0, 18, 85
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\Story\Story Helpers\non standard element processors\labTestProcessor.js", "JavaScript", 48, 0, 0, 23, 71
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\Story\Story Helpers\non standard element processors\mskProcessor.js", "JavaScript", 26, 0, 0, 7, 33
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\Story\Story Helpers\non standard element processors\nippleRetractionProcessor.js", "JavaScript", 23, 0, 0, 7, 30
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\Story\Story Helpers\non standard element processors\pigmentedSkinProcessor.js", "JavaScript", 46, 0, 0, 12, 58
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\Story\Story Helpers\non standard element processors\redReflexProcessor.js", "JavaScript", 56, 0, 0, 14, 70
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\Story\Story Helpers\non standard element processors\skinLesionProcessor.js", "JavaScript", 47, 0, 0, 11, 58
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\Story\Story Helpers\non standard element processors\smokingProcessor.js", "JavaScript", 30, 0, 0, 5, 35
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\Story\Story Helpers\non standard element processors\sobProcessor.js", "JavaScript", 27, 0, 0, 7, 34
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\Story\Story Helpers\non standard element processors\testisProcessor.js", "JavaScript", 62, 0, 0, 15, 77
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\Story\Story Helpers\non standard element processors\weightLossProcessor.js", "JavaScript", 23, 0, 0, 11, 34
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\Story\Story Helpers\storyelements.js", "JavaScript", 53, 0, 1, 13, 67
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\Story\storyCore.js", "JavaScript", 227, 0, 4, 56, 287
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\buildSymptomScores.js", "JavaScript", 26, 0, 2, 5, 33
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\clinic questions\genericClincQuestions.js", "JavaScript", 53, 0, 0, 16, 69
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\clinic questions\hopsitalclinics.js", "JavaScript", 20, 0, 0, 11, 31
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\clinic questions\nonrdcquestions.js", "JavaScript", 8, 0, 0, 1, 9
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\clinic questions\pathwayQuestionIndex.js", "JavaScript", 6, 0, 0, 5, 11
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\clinic questions\pathwayQuestions\colorectalpath.js", "JavaScript", 13, 0, 0, 5, 18
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\clinic questions\whichhospitalquestion.js", "JavaScript", 16, 0, 0, 4, 20
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\context.js", "JavaScript", 2, 0, 0, 8, 10
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\formutils.js", "JavaScript", 70, 0, 2, 9, 81
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\investigations\investigationProcessor.js", "JavaScript", 15, 0, 0, 8, 23
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\investigations\investigationTypes.js", "JavaScript", 61, 0, 0, 6, 67
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\investigations\investigationextraquestions.js", "JavaScript", 380, 0, 0, 79, 459
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\investigations\investigationnamesimplifier.js", "JavaScript", 8, 0, 1, 2, 11
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\report\buildoutcomeobject.js", "JavaScript", 34, 0, 0, 7, 41
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\report\reportutils.js", "JavaScript", 97, 0, 7, 12, 116
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\symptomHandler.js", "JavaScript", 61, 0, 0, 9, 70
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\ValidateCns.js", "JavaScript", 19, 0, 0, 9, 28
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\ValidateOesophagus.js", "JavaScript", 43, 0, 0, 11, 54
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\sexExclude.js", "JavaScript", 7, 0, 0, 1, 8
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\validateBasal.js", "JavaScript", 10, 0, 0, 2, 12
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\validateBladder.js", "JavaScript", 18, 0, 0, 7, 25
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\validateBoneSarcoma.js", "JavaScript", 31, 0, 0, 2, 33
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\validateBreast.js", "JavaScript", 18, 0, 0, 3, 21
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\validateCervical.js", "JavaScript", 9, 0, 0, 1, 10
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\validateChildConcern.js", "JavaScript", 9, 0, 0, 1, 10
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\validateColo.js", "JavaScript", 23, 0, 0, 2, 25
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\validateEndometrial.js", "JavaScript", 36, 0, 0, 8, 44
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\validateHodgkins.js", "JavaScript", 21, 0, 0, 2, 23
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\validateLaryngeal.js", "JavaScript", 9, 0, 0, 0, 9
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\validateLeukaemia,.js", "JavaScript", 25, 0, 0, 9, 34
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\validateLiverGb.js", "JavaScript", 12, 0, 0, 4, 16
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\validateLung.js", "JavaScript", 47, 0, 0, 11, 58
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\validateMelanoma.js", "JavaScript", 9, 0, 0, 1, 10
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\validateMesothelioma.js", "JavaScript", 36, 0, 0, 8, 44
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\validateMyeloma.js", "JavaScript", 27, 0, 0, 13, 40
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\validateNeuroblastoma.js", "JavaScript", 14, 0, 0, 3, 17
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\validateNonHodgkins.js", "JavaScript", 21, 0, 0, 1, 22
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\validateNonSpecific.js", "JavaScript", 64, 0, 2, 23, 89
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\validateOral.js", "JavaScript", 12, 0, 0, 0, 12
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\validateOvarian.js", "JavaScript", 58, 0, 0, 13, 71
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\validatePancreas.js", "JavaScript", 27, 0, 0, 7, 34
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\validatePenile.js", "JavaScript", 9, 0, 0, 1, 10
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\validateProstate.js", "JavaScript", 23, 0, 0, 9, 32
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\validateRenal.js", "JavaScript", 9, 0, 0, 2, 11
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\validateRetinoblastoma.js", "JavaScript", 26, 0, 0, 7, 33
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\validateSoftTissueSarcoma.js", "JavaScript", 31, 0, 0, 3, 34
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\validateSquamous.js", "JavaScript", 10, 0, 0, 1, 11
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\validateStomach.js", "JavaScript", 48, 0, 0, 11, 59
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\validateTesticular.js", "JavaScript", 16, 0, 0, 4, 20
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\validateThyroid.js", "JavaScript", 9, 0, 0, 1, 10
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\validateVaginal.js", "JavaScript", 9, 0, 0, 1, 10
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\validateVulval.js", "JavaScript", 9, 0, 0, 1, 10
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\validateWilms.js", "JavaScript", 15, 0, 0, 2, 17
+"c:\Users\alanj\OneDrive\Old files\Documents\GitHub\GP-2wr-guide\src\utilities\validators\validatorIndex.js", "JavaScript", 504, 0, 6, 58, 568
+"Total", "-", 8078, 143, 172, 2166, 10559

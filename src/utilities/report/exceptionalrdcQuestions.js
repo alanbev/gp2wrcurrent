@@ -1,0 +1,74 @@
+import reportUtils from "./reportutils"
+
+const exceptionalRdcquestions=[
+    {
+    label:"Which RDC clinic do you want to refer to ?",
+    controlType:"dropdown",
+    options:[...reportUtils.rdcClinicsAvailable()]// gets available RDC paths from validatorIndex
+    },
+
+    {
+    label:"Reason for Referal",
+    controlType:"radio button",
+    options:["Suspicion of cancer on imaging or endoscopy", "Histological proof of cancer", "Concerning lab test" , "Strong clinical suspicion"] , 
+    },
+
+    {
+    label:"Hospital where investigation performed",
+    controlType:"radio button",
+    options:[...reportUtils.localHospitals()],//gets list of area local hospitals from hospitalclinics file in utilities/clinic questions
+    Conditional:["Reason for Referal", ["Suspicion of cancer on imaging or endoscopy", "Histological proof of cancer", "Concerning lab test"] ] 
+    },
+
+    {
+    label:"Where was it performed?",
+    controlType:"text",
+    options:[], //question appears if "Other" selected under hospital
+    Conditional:["Hospital where investigation performed", ["Other"] ] 
+    },
+
+    {
+    label:"Date of test / investigation",
+    controlType:"date",
+    options:[],
+    Conditional:["Reason for Referal", ["Suspicion of cancer on imaging or endoscopy", "Histological proof of cancer", "Concerning lab test"] ] 
+    },
+
+    {
+    label:"Type of imaging",
+    controlType:"radio button",
+    options:["X Ray", "Ultrasound", "CT", "MRI", "Upper GI endoscopy", "Lower GI endoscopy"],
+    Conditional:["Reason for Referal", ["Suspicion of cancer on imaging or endoscopy"  ] ]
+    },
+ 
+  {
+    label:"Type of Lab test",
+    controlType:"text",
+    options:[],
+    Conditional:["Reason for Referal", ["Concerning lab test"] ] 
+    },
+
+    {label:"Result of lab test or histology",
+    controlType:"textarea",
+    options:[],
+    Conditional:["Reason for Referal", ["Histological proof of cancer", "Concerning lab test"] ] 
+    },
+
+    
+    {label:"Result of imaging or endoscopy",
+    controlType:"textarea",
+    options:[],
+    Conditional:["Reason for Referal", ["Suspicion of cancer on imaging or endoscopy"] ] 
+    },
+    {
+    label:"Reason for concern - if not already outlined in clinical history",
+    controlType:"textarea",
+    options:[],
+    Conditional:["Reason for Referal", ["Strong clinical suspicion"] ]  
+    },
+
+    ]
+
+
+    export default exceptionalRdcquestions
+

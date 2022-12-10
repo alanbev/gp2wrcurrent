@@ -1,4 +1,11 @@
 const generic=[
+
+    {
+    label:"WHO Performance status",
+    controlType:"dropdown",
+    options:["0","1","2","3","4","5"]   
+    },
+    
     {
     label:"Patient contact phone number (if different from primary care record)",
     controlType:"text",

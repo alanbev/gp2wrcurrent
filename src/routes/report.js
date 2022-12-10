@@ -9,6 +9,7 @@ import SymptomBox from '../components/reportPage/symptoms/symptomBox';
 import { SymptomDetailsContext } from '../utilities/context.js'
 import buildOutcomeObject from '../utilities/report/buildoutcomeobject';
 import investigationExtraQuestions from '../utilities/investigations/investigationextraquestions';
+import ExceptionalFormQuestionsModal from '../components/reportPage/recommendations/exceptionalrdcpath/exceptionalFormQuestionsModal';
 
 
 function Report(props)
@@ -25,6 +26,7 @@ function Report(props)
  const [alertIX, setAlertIx] = useState(false)
  const [alertStory, setAlertStory]= useState(false)
  const modifiedFormData=useRef()
+ const [exceptionalFormQuestionsModalOpen, setExceptionalQuestionsModalOpen] = useState(false)
  const navigate = useNavigate();
 
 
@@ -71,6 +73,8 @@ const veryfyComplete =()=>
   props.setOutcomeData(outcome)
   navigate('../Outcome')
     }
+
+    const openExceptionalQuestions=()=>{setExceptionalQuestionsModalOpen(true)}
   
    useEffect(() => {
       window.scrollTo(0, 0)
@@ -96,6 +100,8 @@ const veryfyComplete =()=>
        <Typography variant='h4' align="center" sx={{ p:1 }}>  NICE Recommendations</Typography>
        </Grid>
      {pathBlocks}
+     <Button onClick={openExceptionalQuestions}> need to make an RDC referal not offered above. </Button>
+    <ExceptionalFormQuestionsModal modalOpen={exceptionalFormQuestionsModalOpen} setModalOpen={setExceptionalQuestionsModalOpen} />
    </Grid>
    </Grid>
    <Grid item  xs={12} sm={12} md={3}>
