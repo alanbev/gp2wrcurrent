@@ -1,4 +1,4 @@
-import React, { useState, useRef, useContext, useEffect } from 'react';
+import React, { useState, useRef, useEffect } from 'react';
 import {  Button, Box, Grid } from '@mui/material';
 import { Formik, Form, Field, ErrorMessage, validateYupSchema } from 'formik';
 import * as Yup from 'yup'
@@ -8,35 +8,35 @@ import CheckboxGroup from '../../symptoms/Symptom Modal/checkboxgroup';
 import InputField from '../../symptoms/Symptom Modal/inputfield';
 import TextArea from '../../symptoms/Symptom Modal/textarea';
 import DropDown from '../../symptoms/Symptom Modal/dropdown';
-import { SymptomDetailsContext } from '../../../../utilities/context.js'
-import exceptionalRdcquestions from '../../../../utilities/report/exceptionalrdcQuestions';
+import exceptionalRdcquestions from '../../../../utilities/clinic questions/exceptionalrdcQuestions';
 import '../../../../css/report.css'
 
 function ExceptionalFormQuestions(props){
 
-    const formValues=useRef()
+  const formValues=useRef()
+  const [newValues,setNewValues]=useState()
+  const [formQuestions, setFormQuestions]=useState()
+  const initialValues= symptomHandler.initialValuesBuilder(exceptionalRdcquestions)
+  const validationSchema={}
 
-   const [newValues,setNewValues]=useState()
-   const [formQuestions, setFormQuestions]=useState()
+  const onClick=()=>
+    {
+    const setVals=()=>(setNewValues(formValues.current.values))// allows time for react to update state (tried a useEffect but didn't work)
+    const delay=()=> setTimeout(setVals,100)
+    delay()
+    }
 
-   const initialValues= symptomHandler.initialValuesBuilder(exceptionalRdcquestions)
-
-    const onClick=()=>{
-      const setVals=()=>(setNewValues(formValues.current.values))// allows time for react to update state (tried a useEffect but didn't work)
-      const delay=()=> setTimeout(setVals,100)
-      delay()
-      }
-
-   const validationSchema={}
    
    const onSubmit=(values)=>
      {
-      console.log(values)
-      
+      if (values.Hospital_where_investigation_performed === "Other")
+        {
+        values.Hospital_where_investigation_performed = values.Where_was_it_performed
+        }
+      props.setFormValues(values)
      }
  
    useEffect(()=>{
-   
     let localFormQuestions=exceptionalRdcquestions.map((symptom, index)=>
       { (symptom.hasOwnProperty("Conditional") ? symptom["show"]=false : symptom["show"]=true)
    
@@ -47,7 +47,7 @@ function ExceptionalFormQuestions(props){
            let conditional=symptom.Conditional 
             let findConditional=(symptom["Conditional"][0]).replaceAll(" ", "_")
            let controlItem=newValues[findConditional]
-          if (controlItem !== '' && !conditional[1].includes(controlItem))
+          if (!conditional[1].includes(controlItem))
           {
             symptom["show"]=false
           }
@@ -66,12 +66,11 @@ function ExceptionalFormQuestions(props){
         case "text":
          return (<Grid item xs={12} sm={6} key={index}className={(symptom.show ? "modalInputBox" : "hidden")}> <InputField type={"text"} symptom ={symptom}  key={index} /> </Grid>)
   
-        
         case "textarea":
       return (<Grid item xs={12} sm={6} key={index}className={(symptom.show ? "modalInputBox" : "hidden")}> <TextArea  symptom ={symptom}  key={index} /> </Grid>)
         
         case "dropdown": 
-        symptom["optionObject"]=symptom.options
+        symptom["optionObject"]=symptomHandler.ListOptions(symptom.options, "dropdown")
         return(<Grid item xs={12} sm={6} key={index} className={(symptom.show ? "modalInputBox" : "hidden")}> <DropDown  symptom ={symptom}  key={index} /> </Grid>)
   
         case "checkbox group":
@@ -85,11 +84,8 @@ function ExceptionalFormQuestions(props){
         return (<Grid item xs={12} sm={6} key={index} className={(symptom.show ? "modalInputBox" : "hidden")}> <InputField type={"date"} symptom ={symptom}  key={index} /> </Grid>)
   
         default:{return(<></>)}
-   }
- 
-  })
-  setFormQuestions(localFormQuestions)
-},[newValues])
+   }})
+  setFormQuestions(localFormQuestions)},[newValues])
    
   return( <Formik
           initialValues={initialValues}
@@ -100,16 +96,14 @@ function ExceptionalFormQuestions(props){
          <Form>  
           <Box>
         <Grid container>
-          {formQuestions}
+          {formQuestions} <Button sx={{ m: 1 }} variant='contained' size="small" type='submit'>Submit</Button>
           </Grid>
          </Box>
-          <Button sx={{ m: 1 }} variant='contained' size="small" type='submit'>Submit</Button>
           </Form>
         </Formik>
   
   )
-  
-
-
 }
+
+
 export default ExceptionalFormQuestions

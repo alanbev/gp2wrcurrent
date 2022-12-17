@@ -6,15 +6,12 @@ function ReferalPathQuestions(props)
 {
 const [allQuestions,setAllQuestions] = useState([])
 const [questions, setQuestions]=useState(props.questions)
-console.log(allQuestions)
-
 
     useEffect(()=>{
     let questionAccumulator=[]
     if (questions !== undefined)
         {
         let questionList=Object.keys(questions)
-        console.log(questionList)
         questionList.forEach((question)=>{
             let questionWithSpaces=question.replaceAll("_"," ")
             let questionString = `${questionWithSpaces}  : ${questions[question] } `

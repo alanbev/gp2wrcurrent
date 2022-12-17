@@ -2,8 +2,6 @@ import React, {  } from 'react';
 import {Field, ErrorMessage } from 'formik';
 import  {Box, } from '@mui/material/';
 
-
-
 function DropDown(props) {
 
     const { label, name, optionObject } = props.symptom
@@ -17,7 +15,7 @@ function DropDown(props) {
         {optionObject.map(option=>{
             return (
                 <option key = {option.key} value = {option.value}>
-                    {option.value}
+                    {option.key}
                 </option>
                 )
         })}

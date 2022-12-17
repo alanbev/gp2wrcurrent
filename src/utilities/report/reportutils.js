@@ -116,7 +116,7 @@ findValidators(formData)
     let allRdcClinics = []
     let paths = []
     paths.push(...Object.keys(validatorIndex))
-    paths.forEach((path)=>{let newEntry={key:path, value:validatorIndex[path]["displayAs"]}
+    paths.forEach((path)=>{let newEntry=validatorIndex[path]["displayAs"]
     allRdcClinics.push(newEntry)
     })
     return allRdcClinics
@@ -126,10 +126,23 @@ findValidators(formData)
     let hospitals=[]
     hospitals.push(...Object.keys(hospitalClinics))
     hospitals.push("Other")
-    console.log(hospitals)
     return hospitals
+    },
+
+getPathLabel(readablePath){
+for (let cancerType in validatorIndex)
+    {
+    if (validatorIndex[cancerType]["displayAs"]=== readablePath)
+        {
+        return validatorIndex[cancerType].path
+        }
     }
 }
+
+
+}
+
+
 
 
 export default reportUtils

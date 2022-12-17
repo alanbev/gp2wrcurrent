@@ -1,12 +1,15 @@
-import React, { useContext, useState }  from 'react';
-import { Box, Typography, Modal } from '@mui/material';
-import { useEffect } from 'react';
+import React, { useContext, useState , useEffect, useRef}  from 'react';
+import { Box, Typography, Modal, Button } from '@mui/material'
 import ExceptionalFormQuestions from './exeptionalformquestions';
 import reportUtils from '../../../../utilities/report/reportutils';
-
+import ExtraFormQuestionsModal from '../extra form questions/ExtraFormQuestionsModal';
+import exceptionalRefStoryBuilder from '../../../../utilities/Story/exceptionalRefStoryBuilder';
+import { SymptomDetailsContext } from '../../../../utilities/context';
+import StoryEditor from '../../symptoms/symptom story/storyEditor';
+import '../../../../css/report.css'
+import { Formik, Form, Field } from 'formik';
 
 function ExceptionalFormQuestionsModal(props){
-
 
   const style={
     position: 'absolute',
@@ -23,12 +26,74 @@ function ExceptionalFormQuestionsModal(props){
     overflow:"scroll"
     };
 
+const {story, setStory, rdc, setRdc, exceptionalRefDetails, setExeptionalRefDetails } = useContext(SymptomDetailsContext)
+const [formValues, setFormValues] = useState()
+const [efcModalOpen, setEfcModalOpen] = useState(false)
+const [efcHasBeenOpened, setEfcHasBeenOpened]=useState(false)
+const [storyEditorBoxOpen, setStoryEditorBoxOpen] = useState(false)
+const [storyInitialValues, setStoryInitialValues] = useState()
+const [selectedPathway, setSelectedPathway] = useState()
+const [pathLabel, setPathLabel]= useState()
+const storyRef =useRef()
 
+useEffect(()=>{
+  if (formValues !== undefined)
+    {
+    setSelectedPathway(formValues.Which_RDC_clinic_do_you_want_to_refer_to)
+    let label=reportUtils.getPathLabel(formValues.Which_RDC_clinic_do_you_want_to_refer_to)
+    setPathLabel(label)
+    let exceptionalReferalStory=exceptionalRefStoryBuilder(formValues) 
+    let initialStory=""
+    if (story !== undefined)
+      {
+      initialStory=story + exceptionalReferalStory
+      }
+    else 
+      {
+      initialStory=exceptionalReferalStory
+      }
+      setStoryInitialValues({"storyText": initialStory})
+    }
+}, [formValues])
 
-const handleClose=()=>{props.setModalOpen(false)}
+useEffect(()=>{
+  if (storyInitialValues !== undefined)
+    { 
+    setStoryEditorBoxOpen(true)
+    }
+  },[storyInitialValues])
 
-return(
-<Modal
+  useEffect(()=>{ 
+    if (storyEditorBoxOpen)
+    {
+    storyRef.current.scrollIntoView({ behavior: 'smooth' })
+}},[storyEditorBoxOpen])
+
+const handleClose =()=> 
+  {
+  props.setModalOpen(false)
+  }
+
+const onSubmit=(values)=>
+  {
+  setStory(values.storyText)
+  rdc.push(selectedPathway)
+  setRdc(rdc)
+  let updatedExceptionalRef = exceptionalRefDetails.push(values)
+  setExeptionalRefDetails(updatedExceptionalRef)
+  setEfcModalOpen(true)
+  setEfcHasBeenOpened(true)// prevents useEffect below closing Modal before extraformQuestions has opened
+  }
+
+useEffect(()=>{
+  if (efcHasBeenOpened && !efcModalOpen)
+    {
+    handleClose()
+    }
+},[efcModalOpen])
+//closes modal only after extraForQuestions Modal has been closed
+
+return(<Modal
   open={props.modalOpen}
   onClose={handleClose}
   aria-labelledby="modal-modal-title"
@@ -38,13 +103,32 @@ return(
     <Typography id="modal-modal-title" variant="h6" component="h2">
   If you have reason to make an urgent RDC referal that is not covered by NG12 referal guidelines, please document this here. If you are not sure if RDC referal is needed, consider making an Advice and Guidance request.
     </Typography>
-    <Typography variant='subtext3'></Typography>
+  
    <Box sx={{m:2}}>
-    <ExceptionalFormQuestions setModalOpen={props.setModalOpen}/>
+    <ExceptionalFormQuestions setModalOpen={props.setModalOpen} setFormValues={setFormValues} />
   </Box>
-  </Box>
-</Modal>)
 
+  <Box className={(storyEditorBoxOpen ? "modalInputBox" : "hidden")}>
+  <Formik
+    enableReinitialize
+    initialValues={storyInitialValues}
+    onSubmit={onSubmit}
+    >
+      
+   <Form >
+    <Box sx={{border:"solid", borderColor:"grey.300",borderRadius:"10px", width:"auto", margin:1}}>
+    <label htmlFor={"storyText"}> {"History"} </label>
+    <p><Field as = 'textarea'className="textAreaInputBox" id={"storyText"}  name={"storyText"} /></p>
+    </Box>
+     <Button  ref={storyRef} sx={{ m: 1 }} variant='contained' size="small" type='submit' >Save Story and make {selectedPathway} referal
+</Button>
+    </Form>
+  </Formik>
+  </Box>
+  <ExtraFormQuestionsModal modalOpen={efcModalOpen}  setModalOpen={setEfcModalOpen} path={pathLabel} pathwayType={"rdc"}/>
+  </Box>
+
+</Modal>)
 }
 
 export default ExceptionalFormQuestionsModal

@@ -4,11 +4,10 @@ import { useNavigate } from 'react-router-dom'
 import reportUtils from '../utilities/report/reportutils';
 import PathDisplayBlock from '../components/reportPage/recommendations/pathsdisplayblocks.js';
 import Investigations from '../components/reportPage/investigations/investigations.js';
-import { Grid, Typography, Button, Alert } from  '@mui/material';
+import { Grid, Typography, Button, Alert, Box } from  '@mui/material';
 import SymptomBox from '../components/reportPage/symptoms/symptomBox';
 import { SymptomDetailsContext } from '../utilities/context.js'
 import buildOutcomeObject from '../utilities/report/buildoutcomeobject';
-import investigationExtraQuestions from '../utilities/investigations/investigationextraquestions';
 import ExceptionalFormQuestionsModal from '../components/reportPage/recommendations/exceptionalrdcpath/exceptionalFormQuestionsModal';
 
 
@@ -22,6 +21,7 @@ function Report(props)
  const [genericQuestionsAsked, setGenericQuestionsAsked]= useState(false)
  const [ clinicQuestions, setClinicQuestions] = useState({rdc:{},nonRdc:{}})
  const [investigationQuestions, setInvestigationQuestions] = useState()
+ const [ exceptionalRefDetails,setExeptionalRefDetails] = useState([])
  const [formData, setFormData]=useState((props.formData))
  const [alertIX, setAlertIx] = useState(false)
  const [alertStory, setAlertStory]= useState(false)
@@ -69,7 +69,7 @@ const veryfyComplete =()=>
 
   const showOutcome=()=>
     {
-  let outcome = buildOutcomeObject(clinicQuestions, formData, extraSymptomDetails, story, ixList, rdc, nonRdc, investigationQuestions)
+  let outcome = buildOutcomeObject(clinicQuestions, formData, extraSymptomDetails, story, ixList, rdc, nonRdc, investigationQuestions,exceptionalRefDetails)
   props.setOutcomeData(outcome)
   navigate('../Outcome')
     }
@@ -85,11 +85,12 @@ const veryfyComplete =()=>
       extraSymptomDetails, setExtraSymptomDetails,
       story, setStory, 
       ixList,setIxList, 
-      rdc, setRdc, nonRdc, 
-      setNonRdc,
+      rdc, setRdc, 
+      nonRdc, setNonRdc,
       genericQuestionsAsked, setGenericQuestionsAsked,
       clinicQuestions, setClinicQuestions,
-      investigationQuestions,setInvestigationQuestions }}>
+      investigationQuestions,setInvestigationQuestions,
+      exceptionalRefDetails,setExeptionalRefDetails }}>
    
    <Grid container >
    
@@ -100,7 +101,11 @@ const veryfyComplete =()=>
        <Typography variant='h4' align="center" sx={{ p:1 }}>  NICE Recommendations</Typography>
        </Grid>
      {pathBlocks}
-     <Button onClick={openExceptionalQuestions}> need to make an RDC referal not offered above. </Button>
+     <Box className='pathDisplayBlocktwr'>
+      <Typography variant='h6'> Exceptional referal</Typography>
+      <Typography variant='body1'>If you recieved an investigation or lab results suggestive of a cancer on RDC path not offered above or have a very strong clinical suspicion of cancer on an pathway which hasn't been offered you can make a referal here.  </Typography>
+     <Button variant='contained'  onClick={openExceptionalQuestions}> Make an RDC referal not covered by NG12 Guidance. </Button>
+     </Box>
     <ExceptionalFormQuestionsModal modalOpen={exceptionalFormQuestionsModalOpen} setModalOpen={setExceptionalQuestionsModalOpen} />
    </Grid>
    </Grid>

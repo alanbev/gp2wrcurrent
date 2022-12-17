@@ -1,4 +1,4 @@
-const buildOutcomeObject=(clinicQuestions, formData, extraSymptomDetails, story, ixList, rdc, nonRdc, investigationQuestions) =>
+const buildOutcomeObject=(clinicQuestions, formData, extraSymptomDetails, story, ixList, rdc, nonRdc, investigationQuestions,exceptionalRefDetails) =>
 {
 let outcome ={
     story:"",
@@ -18,6 +18,7 @@ let outcome ={
     clinicInfo:clinicQuestions,
     symptoms:formData.symptomList,
     SymptomDetails:extraSymptomDetails,
+    exceptionalRefDetails:exceptionalRefDetails
     }
     
     outcome.story = story

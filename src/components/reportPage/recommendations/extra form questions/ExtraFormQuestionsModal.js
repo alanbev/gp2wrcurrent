@@ -6,12 +6,11 @@ import generic from '../../../../utilities/clinic questions/genericClincQuestion
 import pathwayQuestionIndex from '../../../../utilities/clinic questions/pathwayQuestionIndex';
 import { useEffect } from 'react';
 import ExtraFormQuestions from './extraformquestions';
-import whichHospital from '../../../../utilities/clinic questions/whichhospitalquestion';
+import whichHospital from '../../../../utilities/clinic questions/whichhospital.';
 import nonRdcQuestions from '../../../../utilities/clinic questions/nonrdcquestions';
 
 
 function ExtraFormQuestionsModal(props){
-
 
   const style={
     position: 'absolute',
@@ -28,7 +27,6 @@ function ExtraFormQuestionsModal(props){
     overflow:"scroll"
     };
 
-
     const {genericQuestionsAsked, setClinicQuestions}= useContext(SymptomDetailsContext)
     const [formQuestions, setFormQuestions]= useState([])
     const [initialValues, setInitialValues] = useState({})
@@ -38,17 +36,17 @@ function ExtraFormQuestionsModal(props){
     let questionsForForm=[whichHospital(props.path, props.pathwayType)]
       if (props.pathwayType==="rdc")
         {
-    if (!genericQuestions)
-        {
-        questionsForForm.push(...generic)    
-        }
+        if (!genericQuestions)
+          {
+          questionsForForm.push(...generic)    
+          }
       
-    let path= `${props.path}Path`
-    if (pathwayQuestionIndex.hasOwnProperty(path))
-        {
-        questionsForForm.push(...pathwayQuestionIndex[path])
+        let path = `${props.path}Path`
+        if (pathwayQuestionIndex.hasOwnProperty(path))
+            {
+            questionsForForm.push(...pathwayQuestionIndex[path])
+            }
         }
-      }
       else
         {
         questionsForForm.push(...nonRdcQuestions)
@@ -59,7 +57,7 @@ function ExtraFormQuestionsModal(props){
     questionsForForm.forEach((question)=>{
     initial[(question["label"].replaceAll(" ","_"))]=""})
     setInitialValues(initial)
-    setFormQuestions(questionsForForm)},[genericQuestionsAsked])//refreshes form questions if a previous form with generic questions has been submitted
+    setFormQuestions(questionsForForm)},[genericQuestionsAsked, props.path])//refreshes form questions if a previous form with generic questions has been submitted
 
   const handleClose =()=>{
   props.setModalOpen(false)

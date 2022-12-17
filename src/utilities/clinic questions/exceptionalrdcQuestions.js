@@ -1,8 +1,8 @@
-import reportUtils from "./reportutils"
+import reportUtils from "../report/reportutils"
 
 const exceptionalRdcquestions=[
     {
-    label:"Which RDC clinic do you want to refer to ?",
+    label:"Which RDC clinic do you want to refer to",
     controlType:"dropdown",
     options:[...reportUtils.rdcClinicsAvailable()]// gets available RDC paths from validatorIndex
     },
@@ -21,14 +21,14 @@ const exceptionalRdcquestions=[
     },
 
     {
-    label:"Where was it performed?",
+    label:"Where was it performed",
     controlType:"text",
     options:[], //question appears if "Other" selected under hospital
     Conditional:["Hospital where investigation performed", ["Other"] ] 
     },
 
     {
-    label:"Date of test / investigation",
+    label:"Date of test or investigation",
     controlType:"date",
     options:[],
     Conditional:["Reason for Referal", ["Suspicion of cancer on imaging or endoscopy", "Histological proof of cancer", "Concerning lab test"] ] 
@@ -61,7 +61,7 @@ const exceptionalRdcquestions=[
     Conditional:["Reason for Referal", ["Suspicion of cancer on imaging or endoscopy"] ] 
     },
     {
-    label:"Reason for concern - if not already outlined in clinical history",
+    label:"Reason for concern if not already outlined in clinical history",
     controlType:"textarea",
     options:[],
     Conditional:["Reason for Referal", ["Strong clinical suspicion"] ]  
