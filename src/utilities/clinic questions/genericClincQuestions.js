@@ -3,7 +3,8 @@ const generic=[
     {
     label:"WHO Performance status",
     controlType:"dropdown",
-    options:["0","1","2","3","4","5"]   
+    options:["0","1","2","3","4","5"], 
+    required:true 
     },
     
     {

@@ -34,6 +34,7 @@ const [storyEditorBoxOpen, setStoryEditorBoxOpen] = useState(false)
 const [storyInitialValues, setStoryInitialValues] = useState()
 const [selectedPathway, setSelectedPathway] = useState()
 const [pathLabel, setPathLabel]= useState()
+const [formSubmitted, setFormSubmitted] = useState(false)
 const storyRef =useRef()
 
 useEffect(()=>{
@@ -77,13 +78,26 @@ const handleClose =()=>
 const onSubmit=(values)=>
   {
   setStory(values.storyText)
-  rdc.push(selectedPathway)
-  setRdc(rdc)
-  let updatedExceptionalRef = exceptionalRefDetails.push(values)
-  setExeptionalRefDetails(updatedExceptionalRef)
+  
   setEfcModalOpen(true)
   setEfcHasBeenOpened(true)// prevents useEffect below closing Modal before extraformQuestions has opened
   }
+
+  useEffect((values)=>{
+    if (formSubmitted)
+      { 
+        rdc.push(selectedPathway)
+        setRdc(rdc)
+        let updatedExceptionalRef = exceptionalRefDetails.push(values)
+        setExeptionalRefDetails(updatedExceptionalRef)
+      }
+    },[formSubmitted])//checks that question form has been submitted before completing clinc order
+
+
+
+
+
+
 
 useEffect(()=>{
   if (efcHasBeenOpened && !efcModalOpen)
@@ -125,7 +139,7 @@ return(<Modal
     </Form>
   </Formik>
   </Box>
-  <ExtraFormQuestionsModal modalOpen={efcModalOpen}  setModalOpen={setEfcModalOpen} path={pathLabel} pathwayType={"rdc"}/>
+  <ExtraFormQuestionsModal modalOpen={efcModalOpen}  setModalOpen={setEfcModalOpen} path={pathLabel} pathwayType={"rdc"} setFormSubmitted={setFormSubmitted}/>
   </Box>
 
 </Modal>)

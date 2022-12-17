@@ -1,6 +1,7 @@
 import React, {  } from 'react';
 import {Field, ErrorMessage } from 'formik';
 import  {Box, } from '@mui/material/';
+import {Alert} from '@mui/material/';
 
 
 function RadioButton(props) {
@@ -30,6 +31,9 @@ function RadioButton(props) {
             })
         }}
        </Field>
+       <ErrorMessage name={name} >
+            {errorMsg => <Alert severity='error' >{errorMsg}</Alert>}
+          </ErrorMessage>
         </Box>
      
      );

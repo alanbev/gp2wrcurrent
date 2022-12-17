@@ -1,6 +1,7 @@
 import React, {  } from 'react';
 import {Field, ErrorMessage } from 'formik';
-import  {Box, } from '@mui/material/';
+import  {Box, Alert} from '@mui/material/';
+
 
 function DropDown(props) {
 
@@ -20,6 +21,9 @@ function DropDown(props) {
                 )
         })}
        </Field>
+       <ErrorMessage name={name} >
+            {errorMsg => <Alert severity='error' >{errorMsg}</Alert>}
+          </ErrorMessage>
         </Box>
      
      );

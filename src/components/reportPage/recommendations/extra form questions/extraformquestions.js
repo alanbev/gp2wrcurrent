@@ -9,13 +9,14 @@ import InputField from '../../symptoms/Symptom Modal/inputfield';
 import TextArea from '../../symptoms/Symptom Modal/textarea';
 import DropDown from '../../symptoms/Symptom Modal/dropdown';
 import { SymptomDetailsContext } from '../../../../utilities/context.js'
+import reportUtils from '../../../../utilities/report/reportutils';
 
 function ExtraFormQuestions(props){
   
 const { clinicQuestions, setClinicQuestions, setGenericQuestionsAsked} = useContext(SymptomDetailsContext) 
 let initialValues= props.initialValues
 const formValues=useRef()
-const validationSchema={}
+const validationSchema=props.validationSchema
  
  const onSubmit=(values)=>{
   let newAnswers={}
@@ -26,6 +27,7 @@ if (props.pathwayType === "rdc")
       {
       setGenericQuestionsAsked(true)
       }
+  props.setFormSubmitted(true)
   props.setModalOpen(false)
    }
 
@@ -81,7 +83,7 @@ return(
         <Formik
         initialValues={initialValues}
         onSubmit={onSubmit}
-        //validationSchema={validationSchema}
+        validationSchema={validationSchema}
         innerRef={formValues}
         >
 
@@ -90,7 +92,7 @@ return(
         <Box>
         <Grid container >
         {formQuestions}
-         <Button sx={{ m: 1 }} variant='contained' size="small" type='submit'>Submit</Button>
+         <Button sx={{ m: 1 }} variant='contained' size="small" type='submit'>Request Clinic Appointment</Button>
        </Grid> 
        </Box>
        

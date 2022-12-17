@@ -4,13 +4,15 @@ const exceptionalRdcquestions=[
     {
     label:"Which RDC clinic do you want to refer to",
     controlType:"dropdown",
-    options:[...reportUtils.rdcClinicsAvailable()]// gets available RDC paths from validatorIndex
+    options:[...reportUtils.rdcClinicsAvailable()],// gets available RDC paths from validatorIndex
+    required:true
     },
 
     {
     label:"Reason for Referal",
     controlType:"radio button",
-    options:["Suspicion of cancer on imaging or endoscopy", "Histological proof of cancer", "Concerning lab test" , "Strong clinical suspicion"] , 
+    options:["Suspicion of cancer on imaging or endoscopy", "Histological proof of cancer", "Concerning lab test" , "Strong clinical suspicion"] ,
+    required:true 
     },
 
     {
@@ -38,14 +40,14 @@ const exceptionalRdcquestions=[
     label:"Type of imaging",
     controlType:"radio button",
     options:["X Ray", "Ultrasound", "CT", "MRI", "Upper GI endoscopy", "Lower GI endoscopy"],
-    Conditional:["Reason for Referal", ["Suspicion of cancer on imaging or endoscopy"  ] ]
+    Conditional:["Reason for Referal", ["Suspicion of cancer on imaging or endoscopy" ], "Required"  ]
     },
  
   {
     label:"Type of Lab test",
     controlType:"text",
     options:[],
-    Conditional:["Reason for Referal", ["Concerning lab test"] ] 
+    Conditional:["Reason for Referal", ["Concerning lab test"],"Required"],
     },
 
     {label:"Result of lab test or histology",

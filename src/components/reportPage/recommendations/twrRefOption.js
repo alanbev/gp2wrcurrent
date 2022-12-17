@@ -7,18 +7,19 @@ function TwrRefOptions(props) {
 const [pathwaySelected, setPathwaySelected]=useState(false)
 const {rdc, setRdc} = useContext(SymptomDetailsContext )
 const [modalOpen, setModalOpen] = useState(false)
-
+const [formSubmitted, setFormSubmitted]=useState(false)
 
 const clickFunction=()=>{
-  let newRdc= rdc  
-  setPathwaySelected((pathwaySelected ===true ? false : true))
-  if (!pathwaySelected)
+
+  if (!pathwaySelected && !formSubmitted)
     { 
     setModalOpen(true)
-    newRdc.push(props.readablePath)
     }
-  else
-    {
+
+  else// code to remove path from list
+    {  
+      let newRdc= rdc  
+      setPathwaySelected(false)
       for( let index = 0; index < rdc.length; index ++)
         { 
         
@@ -26,16 +27,28 @@ const clickFunction=()=>{
           { 
             newRdc.splice(index, 1); 
           }
-        }
+        } 
+       setRdc(newRdc)
+       setFormSubmitted(false)
     }
-  setRdc(newRdc)
   }
+
+useEffect(()=>{
+  if (formSubmitted)
+    { let newRdc= rdc  
+      newRdc.push(props.readablePath)
+      setPathwaySelected(true)
+      setModalOpen(false)
+      console.log("formSubmitted",formSubmitted)
+    }
+  },[formSubmitted])//checks that question form has been submitted before completing clinc order
+
 return (  
 <>
     <div id="twrOption">
        Refer under {props.readablePath} Two Week Rule Pathway < button id={props.pathway} onClick={clickFunction}>{(pathwaySelected ? "Remove from Order" : "Add to Order")} </button> </div>
        <Box>
-       <ExtraFormQuestionsModal path={props.pathway} readablePath={props.readablePath} modalOpen={modalOpen} setModalOpen={setModalOpen} pathwayType={"rdc"}/>
+       <ExtraFormQuestionsModal path={props.pathway} readablePath={props.readablePath} modalOpen={modalOpen} setModalOpen={setModalOpen} pathwayType={"rdc"} setFormSubmitted={setFormSubmitted}/>
        </Box>
 </>
     );

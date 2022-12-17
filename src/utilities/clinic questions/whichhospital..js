@@ -12,7 +12,8 @@ const whichHospital=(clinic, pathwayType)=>{
     let hopitalQuestion={
         label:"Which hospital trust do you want to refer to?",
         controlType:"radio button",
-        options:[...hospitals]
+        options:[...hospitals],
+        required:true
     }
 
 return (hopitalQuestion)

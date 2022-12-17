@@ -58,6 +58,10 @@ if (formValues.Reason_for_Referal=== "Strong clinical suspicion")
         {
         story += ` which showed ${formValues.Result_of_lab_test_or_histology}`
         }  
+    else
+        {
+        story += " which showed a strong suspicion of cancer"
+        }
     
 }
 story += ".\n\n"

@@ -3,6 +3,7 @@ import buildSymptomScores from '../buildSymptomScores.js'
 import validatorIndex from '../validators/validatorIndex.js'
 import sexExclude from '../validators/sexExclude.js'
 import hospitalClinics from '../clinic questions/hopsitalclinics.js'
+import * as Yup from 'yup'
 
 const reportUtils=
 {
@@ -137,7 +138,25 @@ for (let cancerType in validatorIndex)
         return validatorIndex[cancerType].path
         }
     }
+},
+
+buildValidationsSchema(questionList)
+{
+let validation = {}
+questionList.forEach((question)=>
+    {
+    if (question.hasOwnProperty("required")  && question.required)
+        {
+        let label =question["label"]
+        let labelNoWhitespace= label.replaceAll(" ","_")
+        validation[labelNoWhitespace]= Yup.string().required("Any entry is required here")
+        }
+    })
+    console.log(validation)
+return validation
+
 }
+
 
 
 }

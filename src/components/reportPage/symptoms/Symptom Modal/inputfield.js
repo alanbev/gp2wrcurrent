@@ -1,6 +1,6 @@
 import React, {  } from 'react';
 import {Field, ErrorMessage } from 'formik';
-import  {Box, } from '@mui/material/';
+import  {Box, Alert} from '@mui/material/';
 import '../../../../css/report.css'
 
 function InputField(props) {
@@ -12,7 +12,10 @@ function InputField(props) {
         <Box sx={{border:"solid", borderColor:"grey.300",borderRadius:"10px", width:"auto", margin:1}}>
         <label htmlFor={name}> {label} </label>
         <Field className="modalInputBox" type={type} id={name}  name={name} {...rest} />
-       
+        <ErrorMessage name={name} >
+            {errorMsg => <Alert severity='error' >{errorMsg}</Alert>}
+          </ErrorMessage>
+    
         </Box>
      
      );

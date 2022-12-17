@@ -10,6 +10,7 @@ import TextArea from '../../symptoms/Symptom Modal/textarea';
 import DropDown from '../../symptoms/Symptom Modal/dropdown';
 import exceptionalRdcquestions from '../../../../utilities/clinic questions/exceptionalrdcQuestions';
 import '../../../../css/report.css'
+import reportUtils from '../../../../utilities/report/reportutils';
 
 function ExceptionalFormQuestions(props){
 
@@ -17,18 +18,23 @@ function ExceptionalFormQuestions(props){
   const [newValues,setNewValues]=useState()
   const [formQuestions, setFormQuestions]=useState()
   const initialValues= symptomHandler.initialValuesBuilder(exceptionalRdcquestions)
-  const validationSchema={}
+ const validationSchema=Yup.object(reportUtils.buildValidationsSchema(exceptionalRdcquestions))
+ 
+
+ 
 
   const onClick=()=>
     {
     const setVals=()=>(setNewValues(formValues.current.values))// allows time for react to update state (tried a useEffect but didn't work)
     const delay=()=> setTimeout(setVals,100)
     delay()
+    clearTimeout(delay)
     }
 
    
-   const onSubmit=(values)=>
+   const onSubmit=(values,errors)=>
      {
+      console.log("Errors", errors)
       if (values.Hospital_where_investigation_performed === "Other")
         {
         values.Hospital_where_investigation_performed = values.Where_was_it_performed
@@ -51,7 +57,13 @@ function ExceptionalFormQuestions(props){
           {
             symptom["show"]=false
           }
-          else {symptom["show"]=true} 
+          else {
+            symptom["show"]=true
+            if (symptom.Conditional[2]  && symptom.Conditional[2] === "Required")
+              {
+               symptom.required=true 
+              }
+          } 
         }
 
    switch(symptom["controlType"])
@@ -87,10 +99,11 @@ function ExceptionalFormQuestions(props){
    }})
   setFormQuestions(localFormQuestions)},[newValues])
    
+
   return( <Formik
           initialValues={initialValues}
           onSubmit={onSubmit}
-          //validationSchema={validationSchema}
+          validationSchema={validationSchema}
           innerRef={formValues}
           >
          <Form>  
