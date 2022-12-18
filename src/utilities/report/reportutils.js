@@ -147,11 +147,20 @@ questionList.forEach((question)=>
     {
     if (question.hasOwnProperty("required")  && question.required)
         {
-        let label =question["label"]
+        let label = question["label"]
+        let control=question["controlType"]
         let labelNoWhitespace= label.replaceAll(" ","_")
-        validation[labelNoWhitespace]= Yup.string().required("Any entry is required here")
-        }
-    })
+        console.log(question, question["controlType"], control)
+        if (control === 'checkbox group extra wide')
+            {
+            console.log("This has run")
+            validation[labelNoWhitespace]= Yup.array().required( "Any entry is required here")
+            }
+        else
+            {
+            validation[labelNoWhitespace]= Yup.string().required("Any entry is required here")
+            }
+    }})
     console.log(validation)
 return validation
 

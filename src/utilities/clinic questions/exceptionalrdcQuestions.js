@@ -1,6 +1,9 @@
 import reportUtils from "../report/reportutils"
 
 const exceptionalRdcquestions=[
+
+  //schema for Conditional field:- [Field that controls conditions, [Area of possible returns at cause filed to be displayed]. (optional) "Required"- field must be completed if desplayed.]   Can also use Required:true property on object to may filed compulsory but will cause problem if used on Conditional field since prevents submit if not displayed.
+
     {
     label:"Which RDC clinic do you want to refer to",
     controlType:"dropdown",

@@ -1,6 +1,6 @@
 import React, {  useRef, useContext, useEffect } from 'react';
 import {  Button, Box, Grid } from '@mui/material';
-import { Formik, Form, Field, ErrorMessage, validateYupSchema } from 'formik';
+import { Formik, Form, Field,} from 'formik';
 import * as Yup from 'yup'
 import symptomHandler from '../../../utilities/symptomHandler';
 import RadioButton from '../symptoms/Symptom Modal/radiobutton';
@@ -9,6 +9,7 @@ import InputField from '../symptoms/Symptom Modal/inputfield';
 import TextArea from '../symptoms/Symptom Modal/textarea';
 import DropDown from '../symptoms/Symptom Modal/dropdown';
 import { SymptomDetailsContext } from '../../../utilities/context';
+import reportUtils from '../../../utilities/report/reportutils';
 
 function InvestigationExtraQuestionsForm (props){
 
@@ -16,14 +17,20 @@ const {setInvestigationQuestions} = useContext(SymptomDetailsContext)
 let initialValues={}
 
 const formValues=useRef()
+console.log(props.questions)
 
-const validationSchema={}
+const validationSchema =  Yup.object(reportUtils.buildValidationsSchema(props.questions))
+
+console.log(validationSchema)
 
 const onSubmit=(values)=>
    {
     setInvestigationQuestions(values)
+    console.log("values",values)
+    props.setSubmitted(true)
     props.handleClose()
    }
+
 const getInitialValues=()=>
   {
   props.questions.forEach((question)=>
@@ -95,7 +102,7 @@ return(
         <Formik
         initialValues={initialValues}
         onSubmit={onSubmit}
-        //validationSchema={validationSchema}
+        validationSchema={validationSchema}
         innerRef={formValues}
         >
        <Form>

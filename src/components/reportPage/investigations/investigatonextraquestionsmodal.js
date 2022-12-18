@@ -1,8 +1,9 @@
-import React, {useState, useEffect} from 'react';
-import { Box, Typography, Modal } from '@mui/material';
+import React, {useState, useEffect, useContext} from 'react';
+import { Box, Typography, Modal, Button, Alert } from '@mui/material';
 import InvestigationExtraQuestionsForm from './investigatonextraquestionsform';
 import investigationExtraQuestions from '../../../utilities/investigations/investigationextraquestions';
 import investigationNameSimplifier from '../../../utilities/investigations/investigationnamesimplifier';
+import { SymptomDetailsContext } from '../../../utilities/context.js'
 
 
 
@@ -12,6 +13,9 @@ function InvestigationExtraQuestionsModal (props){
 
   const [questions, setQuestions] = useState()
   const [investigationsForQuestions, setInvestigationsForQuestions] = useState(props.investigationsForQuestions)
+  const [submitted, setSubmitted] =useState(false)
+  const [alertNotSubmitted, setAlertNotSubmitted]= useState(false)
+  const {ixList,setIxList,} = useContext(SymptomDetailsContext) 
 
 
 
@@ -70,9 +74,34 @@ const style={
       },[questions])
 
 
-const handleClose=()=>{props.setModalOpen(false)}
+const handleClose=()=>{
+  if (submitted)
+    {
+    props.setModalOpen(false)
+    }
+  else
+    {
+     setAlertNotSubmitted(true) //prevents closing form without submitting questions and keeping investigtions
+    }
+  }
+  
+  useEffect(()=>{
+    if(submitted)
+    {
+      props.setModalOpen(false)
+    }
+  },[submitted])//needed becuase closure on handleClose prevents modal closing if correct submit carried out
 
-const output=<InvestigationExtraQuestionsForm  questions={questions} handleClose={handleClose}/> 
+
+
+const removeInvestigations=()=>
+  {
+  setIxList([])
+  setAlertNotSubmitted(false)
+  props.setModalOpen(false)
+  }
+
+const output=<InvestigationExtraQuestionsForm  questions={questions} handleClose={handleClose} setSubmitted={setSubmitted}/> 
 
 return(
 <Modal
@@ -90,6 +119,7 @@ return(
    <Box sx={{m:2}}>
     {output}
   </Box>
+  {alertNotSubmitted && <Alert severity='warning'> You are trying to close the form without submitting it. If you do this, none of your investigation orders will be saved. <Button variant='outlined' onClick={removeInvestigations}>Ignore warning</Button></Alert>}
   </Box>
 </Modal>)
 
