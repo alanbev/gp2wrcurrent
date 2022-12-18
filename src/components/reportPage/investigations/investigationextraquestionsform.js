@@ -15,18 +15,12 @@ function InvestigationExtraQuestionsForm (props){
 
 const {setInvestigationQuestions} = useContext(SymptomDetailsContext) 
 let initialValues={}
-
 const formValues=useRef()
-console.log(props.questions)
-
 const validationSchema =  Yup.object(reportUtils.buildValidationsSchema(props.questions))
-
-console.log(validationSchema)
 
 const onSubmit=(values)=>
    {
     setInvestigationQuestions(values)
-    console.log("values",values)
     props.setSubmitted(true)
     props.handleClose()
    }

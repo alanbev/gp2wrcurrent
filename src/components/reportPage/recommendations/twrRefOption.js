@@ -39,7 +39,6 @@ useEffect(()=>{
       newRdc.push(props.readablePath)
       setPathwaySelected(true)
       setModalOpen(false)
-      console.log("formSubmitted",formSubmitted)
     }
   },[formSubmitted])//checks that question form has been submitted before completing clinc order
 

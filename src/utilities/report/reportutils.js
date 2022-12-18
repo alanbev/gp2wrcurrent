@@ -103,8 +103,8 @@ findValidators(formData)
         },
 
     logAvailableClinics(validatorIndex)
-    //function to search validatorIndex for a current list of available RDC and non RDC clincs at each site - does not run unless call in validatetwr is uncommented
-    {console.log(Object.keys(validatorIndex))
+    //function to search validatorIndex for a current list of available RDC and non RDC clincs at each site - does not run unless call in validatetwr is uncommented- DEV use only
+    {
     let clinics = new Set()
     for (let path in validatorIndex)
     {
@@ -150,10 +150,8 @@ questionList.forEach((question)=>
         let label = question["label"]
         let control=question["controlType"]
         let labelNoWhitespace= label.replaceAll(" ","_")
-        console.log(question, question["controlType"], control)
         if (control === 'checkbox group extra wide')
             {
-            console.log("This has run")
             validation[labelNoWhitespace]= Yup.array().required( "Any entry is required here")
             }
         else
@@ -161,7 +159,6 @@ questionList.forEach((question)=>
             validation[labelNoWhitespace]= Yup.string().required("Any entry is required here")
             }
     }})
-    console.log(validation)
 return validation
 
 }

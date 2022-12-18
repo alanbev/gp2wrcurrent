@@ -5,14 +5,13 @@ import InvestigationTypeBlock from './InvestigationTypeBlock.js'
 import { Box, Paper, Button } from '@mui/material';
 import "../../../css/report.css"
 import { SymptomDetailsContext } from '../../../utilities/context.js'
-import investigationExtraQuestions from "../../../utilities/investigations/investigationextraquestions"
-import InvestigationExtraQuestionsModal from "./investigatonextraquestionsmodal";
+import InvestigationExtraQuestionsModal from "./investigationextraquestionsmodal";
 
 
 
 function Investigations(props){
     
-    const {ixList,setIxList,} = useContext(SymptomDetailsContext) 
+    const {setIxList,} = useContext(SymptomDetailsContext) 
     let uniqueInvestigations=[...new Set(props.formData.investigations)]
     const [showAll, setShowAll]= useState(false)
     const investigations = investigationSorter()

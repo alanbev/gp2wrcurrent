@@ -1,6 +1,6 @@
 import React, {useState, useEffect, useContext} from 'react';
 import { Box, Typography, Modal, Button, Alert } from '@mui/material';
-import InvestigationExtraQuestionsForm from './investigatonextraquestionsform';
+import InvestigationExtraQuestionsForm from './investigationextraquestionsform';
 import investigationExtraQuestions from '../../../utilities/investigations/investigationextraquestions';
 import investigationNameSimplifier from '../../../utilities/investigations/investigationnamesimplifier';
 import { SymptomDetailsContext } from '../../../utilities/context.js'
@@ -15,7 +15,7 @@ function InvestigationExtraQuestionsModal (props){
   const [investigationsForQuestions, setInvestigationsForQuestions] = useState(props.investigationsForQuestions)
   const [submitted, setSubmitted] =useState(false)
   const [alertNotSubmitted, setAlertNotSubmitted]= useState(false)
-  const {ixList,setIxList,} = useContext(SymptomDetailsContext) 
+  const {setIxList} = useContext(SymptomDetailsContext) 
 
 
 

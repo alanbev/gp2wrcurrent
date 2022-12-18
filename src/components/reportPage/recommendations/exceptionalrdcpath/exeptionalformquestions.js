@@ -34,7 +34,6 @@ function ExceptionalFormQuestions(props){
    
    const onSubmit=(values,errors)=>
      {
-      console.log("Errors", errors)
       if (values.Hospital_where_investigation_performed === "Other")
         {
         values.Hospital_where_investigation_performed = values.Where_was_it_performed
