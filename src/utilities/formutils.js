@@ -4,11 +4,13 @@ const formUtils=
 {
 
 initialValuesObjectBuilder(objectList,calledFrom)
+
     //generates initialValues object for Formik from array of symptmom object arrays
     {
+        console.log("objectList", objectList)
     let keylist = []
     let newObject={}
-    if (calledFrom==="mainForm")//manual enty of initalValues for main form goes here 
+    if (calledFrom ==="mainForm")//manual enty of initalValues for main form goes here 
         {
         newObject["age"]=""
         newObject["sex"]=""
@@ -19,11 +21,16 @@ initialValuesObjectBuilder(objectList,calledFrom)
             {
             newObject[eachKey]=false
             }
-        }}
-    else
+        }}console.log("newObject",newObject)
+        return newObject
+    },
+
+    simplifiedInitialValuesObjectBuilder(objectList,calledFrom)
         {
+    let keylist = []
+    let newObject={}
         keylist = objectList.map(item=>{return item.symptom})
-        }//simpler versio  to deal with cases where single array of object
+        //simpler version  to deal with cases where single array of object
 
     for (const eachKey of keylist)
             {

@@ -1,4 +1,4 @@
-import React, { useState,  useRef, useEffect } from 'react';
+import React, { useState,  useRef } from 'react';
 import { useNavigate } from 'react-router-dom'
 import { Formik, Form, Field, ErrorMessage } from 'formik';
 import * as Yup from 'yup'
@@ -46,8 +46,8 @@ function SymptomForm(props) {
     setIdAnaemia(false)
   }
 
-  const setMelanoma = (criteriMet) => {
-    formValues.current.values.pigmentedLesion = criteriMet
+  const setMelanoma = (criteriaMet) => {
+    formValues.current.values.pigmentedLesion = criteriaMet
     setMelanomaCriteria(false)
   }
 
@@ -64,15 +64,21 @@ function SymptomForm(props) {
 
   const allSymptoms = typesOfSymptoms.map((eachTypeOfSymptom, index) => <SymptomBlock eachTypeOfSymptom={eachTypeOfSymptom} sex={sex} key={index} accordian={accordian} />)
 
-  const initialValues = formUtils.initialValuesObjectBuilder(symptomsIndex, "mainForm")
+
+
+  console.log("initialValues",formUtils.initialValuesObjectBuilder(symptomsIndex, "mainForm"))
+   const initialValues=formUtils.initialValuesObjectBuilder(symptomsIndex, "mainForm")
+
 
   const validationSchema = Yup.object({
     age: Yup.number().required("Please enter the Patient's age"),
   })
 
   const onSubmit = (values) => {
+    console.log("firstvalues", values)
     values = formUtils.buildSymptomList(values)
     values.sex = sex
+    console.log("values",values)
     props.setFormData(values)
 
     navigate('./Report')

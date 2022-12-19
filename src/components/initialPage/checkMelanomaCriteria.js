@@ -14,7 +14,7 @@ const [melanomaMessage,setMelanomaMessage]=useState("")
 
 useEffect(()=>{setShow(props.showMelanomaCriteria)},[props.showMelanomaCriteria])
 
-const initialValues=formUtils.initialValuesObjectBuilder(melanomaCriteria,"melanama")
+const initialValues=formUtils.simplifiedInitialValuesObjectBuilder(melanomaCriteria,"melanama")
 
 const componentsToDisplay=melanomaCriteria.map((value,key)=><InputItem symptom={value} key={key}/>)   
 

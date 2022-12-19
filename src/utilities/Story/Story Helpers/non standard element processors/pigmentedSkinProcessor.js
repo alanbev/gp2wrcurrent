@@ -11,7 +11,7 @@ if (element["Size"] !== "")
     assembledElement += `  which is ${element["Size"]}cm in diameter`
     }
 
-if (element["Site"] !== "")
+if (element["Site(s)"] !== "")
     {
     assembledElement += ` on their ${element["Site(s)"]} `
     }
@@ -21,7 +21,7 @@ if (element["Description"] !== "")
     assembledElement += ` described as ${element["Description"]}`
     }
 
-if (element["Present_for_several"] !== "")
+if (element["Present_for_several:"] !== "")
     assembledElement += ` for several ${(element["Present_for_several:"]).toLowerCase()}`
 
 assembledElement += "."
@@ -49,7 +49,7 @@ if (element["Use_info_from_checklist:"] === "Yes")
         }
     let pointsText = arrayParser(pointList)
 
-    assembledElement += `.  The lesion has concering features from the melanoma seven point checklist including ${pointsText}`
+    assembledElement += `  The lesion has concering features from the melanoma seven point checklist including ${pointsText}`
     }
 
 return (assembledElement)
