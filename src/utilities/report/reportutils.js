@@ -37,7 +37,7 @@ orderPathways(formData)
             }
         )
                 // boosts priority of path if two week rule valid    
-            if (formData.twrValid[path] || path==="retinoblastoma")// also boosts retinoblatoma due to possible need for emergency referal.
+            if (formData.twrValid[path] || path==="retinoblastoma")// also boosts retinoblatoma due to possible need for emergency referral.
                 {
                score += this.twrBoost
                 }

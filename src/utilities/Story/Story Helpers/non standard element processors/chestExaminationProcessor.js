@@ -35,9 +35,9 @@ if (element["Percussion"].length !== 0)
     assembledElement += `.  Percussion revealed ${percussionFindings}`
     }
 
-if (element["Ausculation"] .length !== 0)
+if (element["Ausculation"].length !== 0)
     {
-    if (element["Percussion"] .length !== 0)
+    if (element["Percussion"].length !== 0)
         {
         assembledElement += ".  Auscultation revealed"
         }

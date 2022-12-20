@@ -33,7 +33,7 @@ render(
 
         </IconButton>
         <Typography variant="h6" component="div" sx={{ flexGrow: 1 }}>
-          Two Week Rule Referal Helper
+          Two Week Rule Referral Helper
         </Typography>
       </Toolbar>
     </AppBar>

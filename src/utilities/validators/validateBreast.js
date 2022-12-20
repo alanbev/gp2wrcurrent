@@ -8,7 +8,7 @@ const validateBreast=(formData)=>
             formData.twrValid.breast=true
             return formData
         }
-const nonUrgentBreast="Consider non-urgent referal to the Breast Clinic"
+const nonUrgentBreast="Consider non-urgent referral to the Breast Clinic"
 
     if (formData.breastLump)
     {

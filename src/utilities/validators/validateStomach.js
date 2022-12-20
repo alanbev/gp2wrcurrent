@@ -4,11 +4,11 @@ const validateStomach=(formData)=>
     formData.twrValid.stomach=true
     return formData
     }  
-const urgentOGD="Nice guidelines suggest referal for urgent (within two weeks) direct access Upper GI endoscopy"
+const urgentOGD="Nice guidelines suggest referral for urgent (within two weeks) direct access Upper GI endoscopy"
 
-const routOGD="Nice guidelines suggest referal for non-urgent direct access Upper GI endoscopy"
+const routOGD="Nice guidelines suggest referral for non-urgent direct access Upper GI endoscopy"
 
-const treatmentResistantDysepsia= "Nice guidelines suggest referal for non-urgent direct access Upper GI endoscopy if the patient's dyspepsia is resistant to treatment"
+const treatmentResistantDysepsia= "Nice guidelines suggest referral for non-urgent direct access Upper GI endoscopy if the patient's dyspepsia is resistant to treatment"
 
 if (formData.dysphagia)
     {

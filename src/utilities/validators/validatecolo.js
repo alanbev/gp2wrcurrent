@@ -2,13 +2,13 @@ const validateColo=(formData)=>//check NG12 criteria
 {
 
 
-const refer = "NICE recommends an RDC referal"
+const refer = "NICE recommends an RDC referral"
 
-const consider = "Nice recommends considering RDC referal if appropriate"
+const consider = "Nice recommends considering RDC referral if appropriate"
 
 const fitNegativeMessage =" however patients with negative FIT tests who do not have overt rectal bleeding, a palpable rectal or abdominal mass or Iron Deficiency anaemia have a very low risk of colorectal cancer and, in accordance with LSC Cancer Alliance policy,  are only likely to be offered a colorectal RDC appointment or investigation in exceptional circumstances"
 
-const fitRecommendedMessage="The patient does not meet the NICE criteria for Two week rule colorectal referal but on the basis of their symtoms, FIT testing is recommended with consideration of a colorectal 2wr referal if FIT +ve."
+const fitRecommendedMessage="The patient does not meet the NICE criteria for Two week rule colorectal referral but on the basis of their symtoms, FIT testing is recommended with consideration of a colorectal 2wr referral if FIT +ve."
 
 let message =""
 

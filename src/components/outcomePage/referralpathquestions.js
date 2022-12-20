@@ -2,7 +2,7 @@ import React, {useState, useEffect} from 'react';
 import { Box,  Typography} from '@mui/material';
 import '../../css/App.css';
 
-function ReferalPathQuestions(props)
+function ReferralPathQuestions(props)
 {
 const [allQuestions,setAllQuestions] = useState([])
 const [questions, setQuestions]=useState(props.questions)
@@ -34,4 +34,4 @@ return(
     </Box>
 )
 }
-export default ReferalPathQuestions
+export default ReferralPathQuestions

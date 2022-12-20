@@ -47,7 +47,7 @@ function PathDisplayBlock(props){
             
     let notTWR=`The patient's symptoms do NOT meet the NICE 2wr criteria for the ${header} pathway`
     let messageToDisplay=((message !=="" || twrPaths[props.eachPath[0]]) ? message : notTWR)
-    let clinicHeader= (benignPaths.length > 0 ? "Non RDC referal options to consider:" : "")
+    let clinicHeader= (benignPaths.length > 0 ? "Non RDC referral options to consider:" : "")
       
 
     return(

@@ -43,15 +43,15 @@ useEffect(()=>{
     setSelectedPathway(formValues.Which_RDC_clinic_do_you_want_to_refer_to)
     let label=reportUtils.getPathLabel(formValues.Which_RDC_clinic_do_you_want_to_refer_to)
     setPathLabel(label)
-    let exceptionalReferalStory=exceptionalRefStoryBuilder(formValues) 
+    let exceptionalReferralStory=exceptionalRefStoryBuilder(formValues) 
     let initialStory=""
     if (story !== undefined)
       {
-      initialStory=story + exceptionalReferalStory
+      initialStory=story + exceptionalReferralStory
       }
     else 
       {
-      initialStory=exceptionalReferalStory
+      initialStory=exceptionalReferralStory
       }
       setStoryInitialValues({"storyText": initialStory})
     }
@@ -115,7 +115,7 @@ return(<Modal
 >
   <Box sx={style}>
     <Typography id="modal-modal-title" variant="h6" component="h2">
-  If you have reason to make an urgent RDC referal that is not covered by NG12 referal guidelines, please document this here. If you are not sure if RDC referal is needed, consider making an Advice and Guidance request.
+  If you have reason to make an urgent RDC referral that is not covered by NG12 referral guidelines, please document this here. If you are not sure if RDC referral is needed, consider making an Advice and Guidance request.
     </Typography>
   
    <Box sx={{m:2}}>
@@ -134,7 +134,7 @@ return(<Modal
     <label htmlFor={"storyText"}> {"History"} </label>
     <p><Field as = 'textarea'className="textAreaInputBox" id={"storyText"}  name={"storyText"} /></p>
     </Box>
-     <Button  ref={storyRef} sx={{ m: 1 }} variant='contained' size="small" type='submit' >Save Story and make {selectedPathway} referal
+     <Button  ref={storyRef} sx={{ m: 1 }} variant='contained' size="small" type='submit' >Save Story and make {selectedPathway} referral
 </Button>
     </Form>
   </Formik>

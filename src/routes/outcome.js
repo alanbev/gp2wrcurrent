@@ -5,7 +5,7 @@ import { Grid, Box, Paper, Typography, Button, Alert } from  '@mui/material';
 import PatientDetails from '../components/outcomePage/patientDetails';
 import ListItem from '../components/outcomePage/listItem';
 import QuestionBlock from '../components/outcomePage/questionblock';
-import ReferalPathQuestions from '../components/outcomePage/referalpathquestions';
+import ReferralPathQuestions from '../components/outcomePage/referralpathquestions';
 
 function Outcome(props) {
 const [outcome , setOutcome] = useState(props.outcomeData)
@@ -154,7 +154,7 @@ return (<Box margin={2} >
     <Grid item xs={12} sm={4} className={(clinicsToRefer.rdc.length>0 ? "outcomeBlock" : "hidden")}>
         <Paper elevation={5}>
         <Typography variant='h4'>
-        RDC Referal Information
+        RDC Referral Information
         </Typography>
         
        < QuestionBlock paths= {outcome.clinicInfo.rdc}/>
@@ -165,7 +165,7 @@ return (<Box margin={2} >
         <Grid item xs={12} sm={4} className={(clinicsToRefer.nonRdc.length>0 ? "outcomeBlock" : "hidden")}>
         <Paper elevation={5}>
         <Typography variant='h4'>
-        Non RDC Referal Information
+        Non RDC Referral Information
         </Typography>
        < QuestionBlock paths= {outcome.clinicInfo.nonRdc}/>
         </Paper>
@@ -178,7 +178,7 @@ return (<Box margin={2} >
         Investigation Order Information
         </Typography>
         <Box className="outcomeBox">
-       < ReferalPathQuestions questions = {outcome.investigationRequestInformation}/>
+       < ReferralPathQuestions questions = {outcome.investigationRequestInformation}/>
         </Box>
         </Paper>
         </Grid>
@@ -186,7 +186,7 @@ return (<Box margin={2} >
 </Grid>
 </Grid>
 </Grid>
-    <Button variant='contained' sx={{marginRight:4}}>Submit to e-referals</Button>
+    <Button variant='contained' sx={{marginRight:4}}>Submit to e-referrals</Button>
     <Button variant='contained' onClick={printFunction}>Print Outcome </Button>
     </Box>)
 }

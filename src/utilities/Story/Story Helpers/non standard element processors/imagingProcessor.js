@@ -62,10 +62,6 @@ switch (element["Cancer_on_imaging:"]) {
     assembledElement += " showed a possibility of"
     break;
 
-    case "Possibility of cancer":
-    assembledElement += " showed a possibility of"
-    break;
-
     case "Can't exclude cancer":
     assembledElement += " could not exclude"
     break;

@@ -102,9 +102,9 @@ const veryfyComplete =()=>
        </Grid>
      {pathBlocks}
      <Box className='pathDisplayBlocktwr'>
-      <Typography variant='h6'> Exceptional referal</Typography>
-      <Typography variant='body1'>If you recieved an investigation or lab results suggestive of a cancer on RDC path not offered above or have a very strong clinical suspicion of cancer on an pathway which hasn't been offered you can make a referal here.  </Typography>
-     <Button variant='contained'  onClick={openExceptionalQuestions}> Make an RDC referal not covered by NG12 Guidance. </Button>
+      <Typography variant='h6'> Exceptional referral</Typography>
+      <Typography variant='body1'>If you recieved an investigation or lab results suggestive of a cancer on RDC path not offered above or have a very strong clinical suspicion of cancer on an pathway which hasn't been offered you can make a referral here.  </Typography>
+     <Button variant='contained'  onClick={openExceptionalQuestions}> Make an RDC referral not covered by NG12 Guidance. </Button>
      </Box>
     <ExceptionalFormQuestionsModal modalOpen={exceptionalFormQuestionsModalOpen} setModalOpen={setExceptionalQuestionsModalOpen} />
    </Grid>

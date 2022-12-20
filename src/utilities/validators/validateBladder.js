@@ -13,7 +13,7 @@ if (formData.haematuria && !formData.uti)
 
 if (formData.age >= 60 && (formData.microHaematuria || formData.haematuria) && formData.recUti)
     {
-    formData.message.bladder = "NICE recommends consideration of non-urgent urological referal"
+    formData.message.bladder = "NICE recommends consideration of non-urgent urological referral"
     }
 
 return formData

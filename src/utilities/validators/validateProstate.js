@@ -11,7 +11,7 @@ if (formData.urinaryFrequency || formData.urinaryRetention || formData.haematuri
     {
         if (formData.psa)
             {
-            formData.message.prostate="NICE recomends consideration of referal under the prostate two week rule pathway but that the patients's preferences and any co-morbidity should be taken into considration before making hte decision";
+            formData.message.prostate="NICE recomends consideration of referral under the prostate two week rule pathway but that the patients's preferences and any co-morbidity should be taken into considration before making hte decision";
             formData.twrValid.prostate=true;
             }
         else

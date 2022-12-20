@@ -1,6 +1,6 @@
 const validateEndometrial=(formData)=>//check NG12 criteria
     {
-    const youngPvBleed="Two week rule referal for post menopausal bleeding in patients under 55 is not mandatory but should be considered"
+    const youngPvBleed="Two week rule referral for post menopausal bleeding in patients under 55 is not mandatory but should be considered"
 
     const pelvicUltrasound="NICE recommend consideration of a direct access pelvic ultrasound"
 

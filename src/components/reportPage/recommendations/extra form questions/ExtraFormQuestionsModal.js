@@ -77,7 +77,7 @@ return(
 >
   <Box sx={style}>
     <Typography id="modal-modal-title" variant="h6" component="h2">
-     Extra questions for a {props.readablePath} referal
+     Extra questions for a {props.readablePath} referral
     </Typography>
     <Typography variant='subtext3'></Typography>
    <Box sx={{m:2}}>

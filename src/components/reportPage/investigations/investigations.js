@@ -60,7 +60,7 @@ function Investigations(props){
         <Paper>
         <Button variant="outlined" onClick={changeButton}> {(showAll ? "Show NG12 recommended investigations" : "Show all available Investigations")} </Button>
         
-        <Box id={displayOption}> NICE recommends considering the following investigations (see individual pathway recommendations above). Please note these may not be performed in secondary care if they are not relevant to a specialty you have made a two week referal to and you should therefore consider arranging these now. Select the investigations you feel are appropriate and  then CLICK ORDER INVESTIGATIONS
+        <Box id={displayOption}> NICE recommends considering the following investigations (see individual pathway recommendations above). Please note these may not be performed in secondary care if they are not relevant to a specialty you have made a two week referral to and you should therefore consider arranging these now. Select the investigations you feel are appropriate and  then CLICK ORDER INVESTIGATIONS
         </Box>
         
         <Formik

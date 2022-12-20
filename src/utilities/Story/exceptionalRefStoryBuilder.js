@@ -2,7 +2,7 @@ const exceptionalRefStoryBuilder=(formValues)=>
 
 {
 let story = "\n\n" 
-if (formValues.Reason_for_Referal=== "Strong clinical suspicion")
+if (formValues.Reason_for_Referral=== "Strong clinical suspicion")
     {
     story += `I have high level of concern about the possibility of cancer`
     }
@@ -14,7 +14,7 @@ if (formValues.Reason_for_Referal=== "Strong clinical suspicion")
         {
         story += "The patient had"
 
-        if(formValues.Reason_for_Referal==="Histological proof of cancer")
+        if(formValues.Reason_for_Referral==="Histological proof of cancer")
             {
             story += " a histological analysis"
             }
@@ -23,7 +23,7 @@ if (formValues.Reason_for_Referal=== "Strong clinical suspicion")
             { 
             let test
             let testType
-            if (formValues.Reason_for_Referal === "Suspicion of cancer on imaging or endoscopy")
+            if (formValues.Reason_for_Referral === "Suspicion of cancer on imaging or endoscopy")
                 {
                 test =  formValues.Type_of_imaging
                 testType = " examination"
@@ -49,7 +49,7 @@ if (formValues.Reason_for_Referal=== "Strong clinical suspicion")
     story += ` on ${testDateString}`
     }
 
-    if (formValues.Result_of_imaging_or_endoscopy !="")
+    if (formValues.Result_of_imaging_or_endoscopy !=="")
         {
         story += ` which showed ${formValues.Result_of_imaging_or_endoscopy}`
         }
