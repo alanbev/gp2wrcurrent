@@ -1,12 +1,13 @@
 import React from 'react';
-import {Field} from 'formik';  
+import {Field, useField} from 'formik';  
 
 function NumberInputItem(props) {
-  
+ 
     return (
          <p>  
-        <label htmlFor ={props.value}>{props.value}</label>
-        <Field type="number" id={props.value} name={props.value} min="0" />
+        <label htmlFor ={props.name}>{props.display}</label>
+        <Field type="number" id={props.name} name={props.name}  min="0" 
+        />
          </p>   
     );
 }

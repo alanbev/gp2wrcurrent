@@ -12,8 +12,6 @@ const fitRecommendedMessage="The patient does not meet the NICE criteria for Two
 
 let message =""
 
-console.log(formData.age, formData.weightLoss, formData.abdoPain)
-
 if ((formData.age>=40 && formData.weightLoss && formData.abdoPain)
 ||(formData.age>=50 && formData.rectalBleeding)
 ||(formData.age>=60 && (formData.idAnaemia || formData.cobh))

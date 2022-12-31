@@ -1,9 +1,9 @@
 import React, {  } from 'react';
-import {Field, ErrorMessage } from 'formik';
+import {Field, ErrorMessage, withFormik } from 'formik';
 import  {Box, Alert} from '@mui/material/';
 import '../../../../css/report.css'
 
-function InputField(props) {
+function InputField (props) {
 
     const { type, symptom, ...rest} = props
     const { label, name } = props.symptom

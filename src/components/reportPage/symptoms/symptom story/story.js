@@ -12,7 +12,6 @@ const [oldText, setOldText] = useState()
 
 
 const [modalOpen, setModalOpen]= useState(false) //controls editor box modal
-
 const FinishedAdding=()=>
     {
     if (story === undefined || story === text )

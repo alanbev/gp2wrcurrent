@@ -3,13 +3,13 @@ import { useNavigate } from 'react-router-dom'
 import { Formik, Form, Field, ErrorMessage } from 'formik';
 import * as Yup from 'yup'
 import '../css/App.css';
-import InputItem from '../components/initialPage/inputItem.js';
+import InputItem from '../components/initialPage/ironDeficiency/inputItem.js';
 import SymptomBlock from '../components/initialPage/symptomBlocks.js';
 import formUtils from '../utilities/formutils.js';
 import symptomsIndex from '../symptom lists/symptomsIndex.js';
 import DisplaySwitch from '../components/initialPage/displaySwitch';
 import ChooseSex from '../components/initialPage/chooseSex';
-import IdAnaemia from '../components/initialPage/IdAnaemia';
+import IdAnaemia from '../components/initialPage/ironDeficiency/idaAnaemiaNew';
 import CheckMelanomaCriteria from '../components/initialPage/checkMelanomaCriteria';
 import { Container, Alert, Typography, Button, Grid } from '@mui/material';
 
@@ -18,7 +18,7 @@ function SymptomForm(props) {
   const [accordian, setAccordian] = useState(true); //sets state of compact mode
   const [sex, setSex] = useState("male");
   const [showMelanomaCriteria, setMelanomaCriteria] = useState(false);// sets state of melanoma criteria checker popup show prop
-  const [showIdAnaemia, setIdAnaemia] = useState(false);// sets state of id anaemia checker popup show prop
+  const [showIdAnaemia, setShowIdAnaemia] = useState(false);// sets state of id anaemia checker popup show prop
   const formValues = useRef(null)
  
 
@@ -33,8 +33,8 @@ function SymptomForm(props) {
     }
 
     if (e.currentTarget.id === "idAnaemia") {
-      if (formValues.current.values.pigmentedLesion === false) {
-        setIdAnaemia(showIdAnaemia ? false : true)
+      if (formValues.current.values.idAnaemia === false) {
+        setShowIdAnaemia(showIdAnaemia ? false : true)
       }
     }
   }
@@ -43,7 +43,7 @@ function SymptomForm(props) {
   const setAnaemia = (isidAnaemia) => {
     formValues.current.values.anaemia = (isidAnaemia ? false : true)
     formValues.current.values.idAnaemia = isidAnaemia
-    setIdAnaemia(false)
+    setShowIdAnaemia(false)
   }
 
   const setMelanoma = (criteriaMet) => {
@@ -64,21 +64,14 @@ function SymptomForm(props) {
 
   const allSymptoms = typesOfSymptoms.map((eachTypeOfSymptom, index) => <SymptomBlock eachTypeOfSymptom={eachTypeOfSymptom} sex={sex} key={index} accordian={accordian} />)
 
-
-
-  console.log("initialValues",formUtils.initialValuesObjectBuilder(symptomsIndex, "mainForm"))
-   const initialValues=formUtils.initialValuesObjectBuilder(symptomsIndex, "mainForm")
-
-
+  const initialValues=formUtils.initialValuesObjectBuilder(symptomsIndex, "mainForm")
   const validationSchema = Yup.object({
     age: Yup.number().required("Please enter the Patient's age"),
   })
 
   const onSubmit = (values) => {
-    console.log("firstvalues", values)
     values = formUtils.buildSymptomList(values)
     values.sex = sex
-    console.log("values",values)
     props.setFormData(values)
 
     navigate('./Report')
@@ -122,7 +115,7 @@ function SymptomForm(props) {
         </Form>
       </Formik>
       <CheckMelanomaCriteria showMelanomaCriteria={showMelanomaCriteria} setMelanomaSevenPoint={props.setMelanomaSevenPoint} setMelanoma={setMelanoma}></CheckMelanomaCriteria>
-      <IdAnaemia showIdAnaemia={showIdAnaemia} setIdaValues={props.setIdaValues} setAnaemia={setAnaemia} />
+      <IdAnaemia showIdAnaemia={showIdAnaemia} setIdaValues={props.setIdaValues} setAnaemia={setAnaemia} sex={sex}/>
 
 
     </Container>

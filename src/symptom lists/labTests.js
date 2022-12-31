@@ -6,7 +6,7 @@ const labTests=
     },
 
     {symptom:"idAnaemia",
-    displayAs: "Iron Deficiency Anaemia(microcytosis or low ferritin",
+    displayAs: "Iron Deficiency Anaemia",
     questionGroup: "labTestQuestions"
     },
 

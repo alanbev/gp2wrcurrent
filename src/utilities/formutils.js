@@ -7,7 +7,6 @@ initialValuesObjectBuilder(objectList,calledFrom)
 
     //generates initialValues object for Formik from array of symptmom object arrays
     {
-        console.log("objectList", objectList)
     let keylist = []
     let newObject={}
     if (calledFrom ==="mainForm")//manual enty of initalValues for main form goes here 
@@ -21,7 +20,7 @@ initialValuesObjectBuilder(objectList,calledFrom)
             {
             newObject[eachKey]=false
             }
-        }}console.log("newObject",newObject)
+        }}
         return newObject
     },
 
@@ -73,16 +72,7 @@ melanomaScore(values)
     
 
     },
-idAnaemiaChecker(values)
-// draft version only - needs to be rewritten with proper ID anaemia criteria
 
-    {
-    if (values.Haemoglobin>12 || values.MCV > 100 || values.Ferritin > 100)
-        {
-        return false
-        }
-    else {return true}
-    }
 
 }
 export default formUtils

@@ -27,6 +27,7 @@ const storyCore=
 {
 writeSymptomText: (extraSymptomDetails, melanomaSevenPoint, idaValues)=>
 {
+console.log(idaValues)
 let newSymptomGroup = ""
 let  newSymptomGroupForWrite =""
 let paragraph = "The patient has "
@@ -180,7 +181,7 @@ extraSymptomDetails.forEach(element => {
 
     else if (element["symptomGroup"] === "labTestQuestions")
     {
-    sentence = labTestProcessor(element)
+    sentence = labTestProcessor(element,idaValues)
     }
 
     else if (element["symptomGroup"] ===  "fit")
@@ -192,10 +193,6 @@ extraSymptomDetails.forEach(element => {
     {
     sentence = imagingProcessor(element)
     }
-
-
-
-
 // generic sentence constructor - uses itemTextTweaker to make small modifications to sentence elenents//
 
     else{

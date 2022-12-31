@@ -4,7 +4,7 @@ import Popup from "reactjs-popup";
 import '../../css/App.css'
 import melanomaCriteria from "../../symptom lists/melanomaCriteria";
 import formUtils from "../../utilities/formutils";
-import InputItem from "./inputItem.js";
+import InputItem from "./ironDeficiency/inputItem.js";
 
 
 function CheckMelanomaCriteria(props)

@@ -22,7 +22,7 @@ return(
       {symptomItems}
     </Box>
    
-    <StoryBox modalHasRun={modalHasRun} melanomaSevenPoint={props.melanomaSevenPoint}/> 
+    <StoryBox modalHasRun={modalHasRun} melanomaSevenPoint={props.melanomaSevenPoint} idaValues={props.idaValues}/> 
     
     </Paper>
 )

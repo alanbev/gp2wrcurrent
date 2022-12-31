@@ -1,6 +1,5 @@
-const labTestProcessor=(element)=>
+const labTestProcessor=(element,idaValues)=>
 {
-
 let assembledElement = ""
 
 switch (element["symptom"]) {
@@ -47,6 +46,19 @@ if (element["Results_available_electronically_in_GP_record?"] !== "")
 if (element["Result(s)_(if_not_available_electronically):"] !== "")
     {
         assembledElement += `. The result was ${element["Result(s)_(if_not_available_electonically):"]}`
+    }
+
+if (element["symptom"] === "Iron Deficiency Anaemia")
+    {
+    assembledElement += `. They ${(idaValues.ironReplacement ? "have" : "have not")} been on iron replacement therapy`
+        if (idaValues.riseOnIron !== "" && idaValues.riseOnIron)
+            {
+            assembledElement +=` and this has resulted in a haemoglobin rise of over 10g/l`
+            }
+
+    assembledElement += `. ${(idaValues.ironReplacement ? "Before iron replacement they had" : "They have")}`
+    assembledElement += ` a haemoglobin of ${idaValues.Haemoglobin}g/l${idaValues.MCV === "" ? " and " : ", "}a ferritin of ${(idaValues.Ferritin)}ug/l${idaValues.TIBC ==="" && idaValues.MCV !== "" ? " and " : (idaValues.TIBC !== "" && idaValues.MCV !== "" ? ", " : "")}${idaValues.MCV !== "" ? ` an MCV of ${idaValues.MCV}fl` : ""}${idaValues.TIBC ? `, a TIBC of ${idaValues.TIBC}umol/l and an iron saturation of ${idaValues.ironSat}%` : ""}`
+
     }
 
 if (element["Comments"] !== "")
