@@ -1,6 +1,6 @@
-import React, {  useRef, useContext, useEffect } from 'react';
+import React, {  useRef, useContext } from 'react';
 import {  Button, Box, Grid } from '@mui/material';
-import { Formik, Form, Field,} from 'formik';
+import { Formik, Form } from 'formik';
 import * as Yup from 'yup'
 import symptomHandler from '../../../utilities/symptomHandler';
 import RadioButton from '../symptoms/Symptom Modal/radiobutton';

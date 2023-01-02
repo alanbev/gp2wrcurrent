@@ -51,7 +51,7 @@ const riseOnIron=()=>
     {
     let symptom={}
     symptom.name="riseOnIron"
-    symptom.label=`Has the patient's haemoglobin rise by at least ${idaThresholds.hbRiseIron} on iron replacement?` 
+    symptom.label=`Has the patient's haemoglobin rise by at least ${idaThresholds.hbRiseIron}g/l on iron replacement?` 
     symptom.optionObject=optionObject
     riseOnIronQuestion=<RadioButton symptom={symptom}/>
     }

@@ -4,7 +4,6 @@ import { Box,  Typography } from '@mui/material';
 
 function ListItem(props)
 {
-
 return(
 <Box>
 <Typography variant='subtext1'>{props.item}</Typography>

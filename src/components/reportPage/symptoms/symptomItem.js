@@ -24,7 +24,6 @@ useEffect(()=>{
         }
         },[modalOpen]) 
         
-
 return(<>
     <Box>
     <Typography variant='subtext' >

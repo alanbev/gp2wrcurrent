@@ -3,25 +3,19 @@ import React from 'react';
 
 function ChooseSex(props)
 {
-const handleChange=()=>
-{
-props.setSex(props.sex==="male" ? "female" : "male")
 
-}
+const handleChange=()=>
+    {
+    props.setSex(props.sex==="male" ? "female" : "male")
+    }
 
 return(
 <ToggleButtonGroup orientation="horizontal" value={props.sex} exclusive={true} onChange={handleChange}>
-<ToggleButton value="male" name="male">Male</ToggleButton>
-<ToggleButton value="female" name="female">Female</ToggleButton>
-
-
+    <ToggleButton value="male" name="male" color='warning'>Male </ToggleButton >
+    <ToggleButton value="female" name="female" color='warning'>Female</ToggleButton>
 </ToggleButtonGroup> 
 )
-
 }
-
-
-
 
 export default ChooseSex
 

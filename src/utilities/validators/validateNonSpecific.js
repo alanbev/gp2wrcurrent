@@ -85,5 +85,4 @@ const validateNonSpecific=(formData)=>
     export default validateNonSpecific
 
 
-    /*("Chest X Ray","FIT test",
-    "Urine Dipstick and culture","FBC", "U&E", "ESR", "CRP", "Thyroid funtion", "LFT", "Globulins", "HBA1c", "Bone Profile","Ferritin","Iron Studies","B12", "Folate")*/
+    

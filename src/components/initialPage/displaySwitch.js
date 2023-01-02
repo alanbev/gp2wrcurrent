@@ -7,8 +7,7 @@ function DisplaySwitch (props)
 const onChange=()=>
     {
     props.setAccordian(props.accordian ? false : true)
-    }
-
+}
 
 return(
 <div>

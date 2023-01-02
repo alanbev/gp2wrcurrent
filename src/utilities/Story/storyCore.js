@@ -27,7 +27,6 @@ const storyCore=
 {
 writeSymptomText: (extraSymptomDetails, melanomaSevenPoint, idaValues)=>
 {
-console.log(idaValues)
 let newSymptomGroup = ""
 let  newSymptomGroupForWrite =""
 let paragraph = "The patient has "

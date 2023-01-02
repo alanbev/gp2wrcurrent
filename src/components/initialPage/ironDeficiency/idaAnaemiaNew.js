@@ -3,9 +3,7 @@ import React, {useState, useEffect} from "react";
 import Popup from "reactjs-popup";
 import NumberInputItem from "../numberInputItem";
 import '../../../css/App.css'
-import * as Yup from 'yup'
-import formUtils from "../../../utilities/formutils";
-import idaThresholds from "../../../utilities/idAnaemia/idaThresholds";
+
 
 import IronReplacement from "./ironReplacement";
 import { Box, Typography } from "@mui/material";

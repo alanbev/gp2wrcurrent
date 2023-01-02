@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import NhsNumber from './nhsNumber';
-import { Box, Alert, Typography, Button, Grid } from '@mui/material';
+import { Box } from '@mui/material';
 
 
 function PatientDetails(props) {

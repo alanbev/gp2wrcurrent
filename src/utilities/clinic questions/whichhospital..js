@@ -1,4 +1,4 @@
-import hospitalClinics from "./hopsitalclinics"
+import hospitalClinics from "./hospitalclinics"
 
 
 const whichHospital=(clinic, pathwayType)=>{

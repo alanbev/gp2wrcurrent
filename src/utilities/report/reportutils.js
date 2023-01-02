@@ -2,7 +2,7 @@
 import buildSymptomScores from '../buildSymptomScores.js'
 import validatorIndex from '../validators/validatorIndex.js'
 import sexExclude from '../validators/sexExclude.js'
-import hospitalClinics from '../clinic questions/hopsitalclinics.js'
+import hospitalClinics from '../clinic questions/hospitalclinics.js'
 import * as Yup from 'yup'
 
 const reportUtils=

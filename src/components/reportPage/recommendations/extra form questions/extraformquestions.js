@@ -1,7 +1,6 @@
 import React, {  useRef, useContext } from 'react';
 import {  Button, Box, Grid } from '@mui/material';
-import { Formik, Form, Field, ErrorMessage, validateYupSchema } from 'formik';
-import * as Yup from 'yup'
+import { Formik, Form } from 'formik';
 import symptomHandler from '../../../../utilities/symptomHandler';
 import RadioButton from '../../symptoms/Symptom Modal/radiobutton';
 import CheckboxGroup from '../../symptoms/Symptom Modal/checkboxgroup';
@@ -9,7 +8,7 @@ import InputField from '../../symptoms/Symptom Modal/inputfield';
 import TextArea from '../../symptoms/Symptom Modal/textarea';
 import DropDown from '../../symptoms/Symptom Modal/dropdown';
 import { SymptomDetailsContext } from '../../../../utilities/context.js'
-import reportUtils from '../../../../utilities/report/reportutils';
+
 
 function ExtraFormQuestions(props){
   

@@ -1,7 +1,6 @@
 import React, {  useRef, useContext } from 'react';
 import {  Button, Box, Grid } from '@mui/material';
-import { Formik, Form, Field, ErrorMessage, validateYupSchema } from 'formik';
-import * as Yup from 'yup'
+import { Formik, Form } from 'formik';
 import extraSymptomsIndex from '../../../../symptom lists/symptomsExtraInfo/extraSymptomsIndex';
 import symptomHandler from '../../../../utilities/symptomHandler';
 import RadioButton from './radiobutton';

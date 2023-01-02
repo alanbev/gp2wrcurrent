@@ -6,9 +6,6 @@ import investigationNameSimplifier from '../../../utilities/investigations/inves
 import { SymptomDetailsContext } from '../../../utilities/context.js'
 
 
-
-
-
 function InvestigationExtraQuestionsModal (props){
 
   const [questions, setQuestions] = useState()
@@ -16,8 +13,6 @@ function InvestigationExtraQuestionsModal (props){
   const [submitted, setSubmitted] =useState(false)
   const [alertNotSubmitted, setAlertNotSubmitted]= useState(false)
   const {setIxList} = useContext(SymptomDetailsContext) 
-
-
 
 const style={
     position: 'absolute',
@@ -34,9 +29,7 @@ const style={
     overflow:"scroll"
     };
 
-
     useEffect(()=>setInvestigationsForQuestions(props.investigationsForQuestions),[props.investigationsForQuestions])
-
 
     useEffect(()=>
     {
@@ -92,8 +85,6 @@ const handleClose=()=>{
     }
   },[submitted])//needed becuase closure on handleClose prevents modal closing if correct submit carried out
 
-
-
 const removeInvestigations=()=>
   {
   setIxList([])
@@ -115,7 +106,6 @@ return(
       Required Information for the Investigations you have requested
     </Typography>
     <br></br>
-   
    <Box sx={{m:2}}>
     {output}
   </Box>
@@ -124,7 +114,5 @@ return(
 </Modal>)
 
 }
-
-
 
 export default InvestigationExtraQuestionsModal

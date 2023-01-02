@@ -52,7 +52,7 @@ symptoms:[
     "fit"],
 validator:validateColo,
 displayAs:"Colorectal",
-requirements:["FIT tests", "Stool culture", "FBC", "Ferritin", "U&E", "Thyroid function", "LFT", "Coeliac screen", "CRP", "ESR", "Calprotectin"],
+requirements:["FIT tests", "Stool culture", "FBC", "Ferritin", "Iron Studies", "U&E", "Thyroid function", "LFT", "Coeliac screen", "CRP", "ESR", "Calprotectin"],
 specialty:["colorectal surgery", "gastroenterology"],
 },
 
@@ -75,7 +75,7 @@ symptoms:[
     ,"chestInfection"],
 validator:validateLung,
 displayAs:"Lung",
-requirements:[],
+requirements:[ "Chest X Ray"],
 specialty:["respiratory"],
 },
 
@@ -97,7 +97,7 @@ symptoms:[
    ],
 validator:validateMesothelioma,
 displayAs:"Mesothelioma",
-requirements:[],
+requirements:[ "Chest X Ray"],
 specialty:["respiratory"]
 },
 
@@ -119,7 +119,7 @@ symptoms:[
 
 validator:validateOesophagus,
 displayAs:"Oesophageal Carcinoma",
-requirements:[],
+requirements:["FBC", "CRP", "LFT", "U&E", "Ferritin", "Iron Studies","INR", "HbA1c" ],
 specialty:["upper GI surgery", "gastroenterology"]
 },
 
@@ -138,7 +138,7 @@ symptoms: [
     "cobh"],
 validator: validatePancreas,
 displayAs: "Pancreatic Cancer",
-requirements:[],
+requirements:["FBC", "CRP", "LFT", "U&E", "Ferritin", "Iron Studies","INR", "HbA1c" ],
 specialty:["hepatobiliary surgery", "gastroenterology", "endocrinology"]
 },
 
@@ -161,7 +161,7 @@ symptoms:[
     ],
 validator:validateStomach,
 displayAs:"Stomach Cancer",
-requirements:[],
+requirements:["FBC", "CRP", "LFT", "U&E", "Ferritin", "Iron Studies","INR", "HbA1c" ],
 specialty:["upper GI surgery", "gastroenterology"]
 },
 
@@ -173,7 +173,7 @@ symptoms:[
     ],
 validator:validateLiverGb,
 displayAs:"Liver or Gall Bladder Cancer",
-requirements:[],
+requirements:["FBC", "CRP", "LFT", "U&E", "Ferritin", "Iron Studies","INR", "HbA1c" ],
 specialty:["heptobiliary surgery", "gastroenterology"]
 },
 
@@ -232,7 +232,7 @@ symptoms:[
         ],
     validator:validateEndometrial,
     displayAs:"Endometrial Cancer",
-    requirements:[],
+    requirements:["Ca125", "U&Es", "FBC", "Random Glucose"],
     specialty:["gynaecology"]
     },
 
@@ -243,7 +243,7 @@ symptoms:[
     ],
     validator:validateCervical,
     displayAs:"Cervical Cancer",
-    requirements:[],
+    requirements:["Ca125", "U&Es", "FBC", "Random Glucose"],
     specialty:["gynaecology"]
     },
 
@@ -254,7 +254,7 @@ symptoms:[
         ],
     validator:validateVulval,
     displayAs:"Vulval Cancer",
-    requirements:[],
+    requirements:["Ca125", "U&Es", "FBC", "Random Glucose"],
     specialty:["gynaecology"]
     },
 
@@ -265,7 +265,7 @@ symptoms:[
         ],
     validator:validateVaginal,
     displayAs:"Vaginal Cancer",
-    requirements:[],
+    requirements:["Ca125", "U&Es", "FBC", "Random Glucose"],
     specialty:["gynaecology"]
     },
 
@@ -372,7 +372,7 @@ symptoms:[
     symptoms:["hoarse", "neckLump"],
     validator:validatelaryngeal,
     displayAs:"Laryngeal cancer",
-    requirements:[],
+    requirements:["FBC", "U&Es", "Thyroid function"],
     specialty:["ENT"]
     },
 
@@ -380,7 +380,7 @@ symptoms:[
     symptoms:["neckLump", "oralUlcer", "oralLump","oralRedPatch"], 
     validator:validateOral,
     displayAs:"Oral cancer",
-    requirements:[],
+    requirements:["FBC", "U&Es", "Thyroid function"],
     specialty:["faciomaxillary surgery"]
     },
 
@@ -388,7 +388,7 @@ symptoms:[
     symptoms:["thyroid"], 
     validator:validateThyroid,
     displayAs:"Thyroid cancer",
-    requirements:[],
+    requirements:["FBC", "U&Es", "Thyroid function"],
     specialty:["ENT"]
     },
 
@@ -396,7 +396,7 @@ symptoms:[
     symptoms:["cns"], 
     validator:validateCns,
     displayAs:"Brain / CNS Cancer",
-    requirements:[],
+    requirements:["U&E","MRI brain", "CT brain (if MRI contraindicated)"],
     specialty:["neurosurgery", "neurology"]
     },
 

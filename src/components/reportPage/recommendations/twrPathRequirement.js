@@ -33,7 +33,7 @@ function TwrPathRequirement(props)
                 {setRequirementsMet(true)}
             else
                 {
-                setRequirementsText(`The requirements for referral under the ${props.readablePath} pathway are ${requirements}`)
+                setRequirementsText(`The requirements for referral under the ${props.readablePath} pathway are ${requirements} If the patient is Warfarin please also arrange an INR.`  )
                 }  
                 
         let componentToSet = (requirementsMet ? <TwrRefOptions pathway={props.pathway} readablePath = {props.readablePath}/>: <RequirementsComponent requirementsText={requirementsText}  clickFunction={clickFunction}/>)

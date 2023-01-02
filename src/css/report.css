@@ -61,7 +61,10 @@ display: none;
 
 .checkboxItem{
 display:inline-block;
-margin: 5px
+margin: 5px;
+overflow-wrap: break-word;
+
+
 
 }
 
@@ -76,8 +79,28 @@ margin: 5px
     flex-flow: column wrap;
     width: auto; 
     margin: 5px;
-    padding:5px
+    padding:5px;
+    overflow:auto;
 }
+   @media screen and (max-width: 1000px) {
+       .checkboxContainer {
+        border: solid;
+        border-color: lightgrey;
+        border-radius:10px;
+        max-height:400px; 
+        max-width:100%;
+        line-height: 80%;
+        display: flex;
+        flex-flow: column wrap;
+        width: auto; 
+        margin: 5px;
+        padding:5px;
+        overflow:auto;
+        }
+      }
+
+
+
 
 .radioboxContainer {
     border: solid;

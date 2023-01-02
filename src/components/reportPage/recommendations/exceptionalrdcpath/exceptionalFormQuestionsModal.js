@@ -5,7 +5,6 @@ import reportUtils from '../../../../utilities/report/reportutils';
 import ExtraFormQuestionsModal from '../extra form questions/ExtraFormQuestionsModal';
 import exceptionalRefStoryBuilder from '../../../../utilities/Story/exceptionalRefStoryBuilder';
 import { SymptomDetailsContext } from '../../../../utilities/context';
-import StoryEditor from '../../symptoms/symptom story/storyEditor';
 import '../../../../css/report.css'
 import { Formik, Form, Field } from 'formik';
 

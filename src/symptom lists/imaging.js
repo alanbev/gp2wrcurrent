@@ -1,12 +1,12 @@
 const imaging =
 [
     {symptom:"cxrLung",
-    displayAs:"Chest XR suggesting lung cancer",
+    displayAs:"Chest XR / CT suggesting lung cancer",
     questionGroup: "imagingQuestions"
     },
     
     {symptom:"cxrPleural",
-    displayAs:"Chest XR suggesting pleural disease",
+    displayAs:"Chest XR / CT suggesting pleural disease",
     questionGroup: "imagingQuestions"
     },
 

@@ -20,7 +20,7 @@ const headache = [
 
     {label:"Headache features",
     controlType:"checkbox group",
-    options:["aura", "nausea", "motion sensitivity", "photophobia", "phonophobia"]
+    options:["aura", "nausea","vomiting", "motion sensitivity","posture related pain",  "photophobia", "pulse-synchronous tinnitus", "phonophobia", "papilloedema"]
     },
 
     {label:"Other features",

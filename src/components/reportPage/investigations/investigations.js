@@ -8,7 +8,6 @@ import { SymptomDetailsContext } from '../../../utilities/context.js'
 import InvestigationExtraQuestionsModal from "./investigationextraquestionsmodal";
 
 
-
 function Investigations(props){
     
     const {setIxList,} = useContext(SymptomDetailsContext) 
