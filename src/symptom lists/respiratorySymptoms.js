@@ -1,7 +1,7 @@
 const respiratorySymptoms=[
 
 {symptom:"smoker",
-displayAs:"Patient is /has been smoker",
+displayAs:"Patient is/ has ever been smoker",
 questionGroup: "smoker"
 },
 
@@ -34,7 +34,6 @@ questionGroup: "freqAndDuration"
 displayAs:"Finger clubbing",
 questionGroup: "clubbing"
 },
-
 
 {symptom:"neckNodes",
 displayAs:"Supraclavicular / cervical lymphadenopathy",

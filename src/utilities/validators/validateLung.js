@@ -9,6 +9,7 @@ if (formData.age<40)
     {
      return formData   
     }
+
 if (formData.haemoptysis)
     {
     formData.twrValid.lung=true
@@ -36,11 +37,11 @@ if (formData.chestInfection ||
         }
 
 
-const XrSymptoms=["cough", "fatigue", "sob", "chestPain,", "weightLoss", "appetiteLoss" ]
+const XrSymptoms=["cough", "fatigue", "sob", "chestPain", "weightLoss", "appetiteLoss" ]
 let xrSymptomCount=0
 
 formData.symptomList.forEach(symptom=>
-  {if (XrSymptoms.includes (symptom))
+  {if (XrSymptoms.includes(symptom))
         {
         xrSymptomCount+=1  
         }

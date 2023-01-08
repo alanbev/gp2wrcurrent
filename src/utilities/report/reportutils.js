@@ -61,7 +61,7 @@ ValidateTwr(formData)// root method for validation-
     formData.twrValid={}
     formData.message={}
     formData.investigations=[]
-    console.log(formData)
+
     //this.logAvailableClinics(validatorIndex) //uncomment to log available clincs to console(development use)
     this.findValidators(formData)
     this.validators.forEach((funct)=>{funct(formData)})
