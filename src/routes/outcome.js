@@ -6,6 +6,7 @@ import PatientDetails from '../components/outcomePage/patientDetails';
 import ListItem from '../components/outcomePage/listItem';
 import QuestionBlock from '../components/outcomePage/questionblock';
 import ReferralPathQuestions from '../components/outcomePage/referralpathquestions';
+import dispatch from '../utilities/outcomeUtilities/dispatch';
 
 function Outcome(props) {
 const [outcome , setOutcome] = useState(props.outcomeData)
@@ -23,6 +24,13 @@ for (let investigationType in outcome.investigations)
     }
 
 const printFunction=()=>{window.print()}
+
+async function dispatchFunction()
+    {
+    let response= await dispatch(outcome)   
+    console.log(response)
+    }
+
 
 useEffect(() => {
     window.scrollTo(0, 0)
@@ -186,7 +194,7 @@ return (<Box margin={2} >
 </Grid>
 </Grid>
 </Grid>
-    <Button variant='contained' sx={{marginRight:4}}>Submit to e-referrals</Button>
+    <Button variant='contained' onClick = {dispatchFunction} sx={{marginRight:4}}>Submit to e-referrals</Button>
     <Button variant='contained' onClick={printFunction}>Print Outcome </Button>
     </Box>)
 }

@@ -1,14 +1,16 @@
 const labTests=
-[
+[    {symptom:"idAnaemia",
+    displayAs: "Suspected ID Anaemia (click to check)",
+    questionGroup: "labTestQuestions"
+    },
+
+
     {symptom:"anaemia",
     displayAs: "Anaemia without evidence of iron deficiency",
     questionGroup: "labTestQuestions"
     },
 
-    {symptom:"idAnaemia",
-    displayAs: "Iron Deficiency Anaemia",
-    questionGroup: "labTestQuestions"
-    },
+
 
     {symptom: "wcc",
     displayAs: "Elevated WCC",
