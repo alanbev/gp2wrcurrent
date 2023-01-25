@@ -16,7 +16,7 @@ const pancreasMessage= "NICE guidelines recommend an urgent direct access CT sca
 if (formData.weightLoss && 
     (formData.cobh ||
      formData.backPain || 
-     formData.abdopain || 
+     formData.abdoPain || 
      formData.upperAbdoPain ||
      formData.nausea ||
      formData.vomiting ||

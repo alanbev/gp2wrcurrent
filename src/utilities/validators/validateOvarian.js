@@ -24,7 +24,7 @@ const ca125RaisedMessage= "If the CA 125 is 35 or more NICE recommend that an ul
     if (formData.ca125)
         {
         formData.message.ovarian = ca125RaisedMessage
-        formData.investigations.push("Ultrasound Abdomen", "Ultrasound Pelvis")
+        formData.investigations.push("Abdominal Ultrasound", "Pelvic Ultrasound" )
         return formData
         }
     
