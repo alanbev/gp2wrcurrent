@@ -999,22 +999,123 @@ twr: true,
 ix: ""
 }, 
     
+{
+path:'ovarian',
+age:18,
+sex:"female",
+symptoms:["imagingOvarian"],
+twr: true,
+ix: ""
+}, 
+
+{
+path:'endometrial',
+age:55,
+sex:"female",
+symptoms:["pmBleeding"],
+twr: true,
+ix: ""
+},
+
+{
+path:'endometrial',
+age:0,
+sex:"female",
+symptoms:["pmBleeding"],
+twr: true,
+ix: ""
+},
+
+{
+path:'endometrial',
+age:55,
+sex:"female",
+symptoms:["vaginalDischarge","thrombocytosis"],
+twr: false,
+ix: "Pelvic Ultrasound"
+},
 
 
-
-
-
-
-
-
+{
+path:'endometrial',
+age:55,
+sex:"female",
+symptoms:["vaginalDischarge","haematuria"],
+twr: false,
+ix: "Pelvic Ultrasound"
+},
     
-
-
+{
+path:'endometrial',
+age:55,
+sex:"female",
+symptoms:["haematuria", "anaemia"],
+twr: false,
+ix: "Pelvic Ultrasound"
+},
     
+{
+path:'endometrial',
+age:55,
+sex:"female",
+symptoms:["haematuria", "thrombocytosis"],
+twr: false,
+ix:"Pelvic Ultrasound"
+},
 
+{
+path:'endometrial',
+age:55,
+sex:"female",
+symptoms:["haematuria", "elevatedGlucose"],
+twr: false,
+ix: "Pelvic Ultrasound"
+},
 
+{
+path:'cervical',
+age:0,
+sex:"female",
+symptoms:[ "abnCervix"],
+twr: true,
+ix: ""
+},
+    
+{
+path:'vulval',
+age:0,
+sex:"female",
+symptoms:[  "vulvalLump"],
+twr: true,
+ix: ""
+},
+   
+{
+path:'vaginal',
+age:0,
+sex:"female",
+symptoms:[ "vaginalMass"],
+twr: true,
+ix: ""
+},
 
+{
+path:'prostate',
+age:0,
+sex:"male",
+symptoms:["prProstate"],
+twr: true,
+ix: ""
+},
 
+{
+path:'prostate',
+age:0,
+sex:"male",
+symptoms:["urinaryFrequency"],
+twr: false,
+ix: "PSA"
+},
 
 
 

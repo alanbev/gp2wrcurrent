@@ -4,7 +4,7 @@ const validateEndometrial=(formData)=>//check NG12 criteria
 
     const pelvicUltrasound="NICE recommend consideration of a direct access pelvic ultrasound"
 
-    const dischargeUltarasound=" if this is the first presentation with vaginal discharge."
+    const dischargeUltrasound=" if this is the first presentation with vaginal discharge."
     
     if (formData.imagingEndometrial)
     {
@@ -30,13 +30,14 @@ const validateEndometrial=(formData)=>//check NG12 criteria
             }
         else
             {
-                formData.message.endometrial=pelvicUltrasound + dischargeUltarasound    
+                formData.message.endometrial=pelvicUltrasound + dischargeUltrasound    
             }
        }
 
-    if (formData.haematuria && (formData.anaemia || formData.idAnaemia || formData.thrombocystosis || formData.elevatedGlucose || formData.diabetes))
+    if (formData.haematuria && (formData.anaemia || formData.idAnaemia || formData.thrombocytosis || formData.elevatedGlucose || formData.diabetes))
         {
-        formData.message.endometrial=pelvicUltrasound  
+        formData.message.endometrial=pelvicUltrasound 
+        formData.investigations.push("Pelvic Ultrasound") 
         }
 }
 
