@@ -1076,7 +1076,7 @@ ix: "Pelvic Ultrasound"
 path:'cervical',
 age:0,
 sex:"female",
-symptoms:[ "abnCervix"],
+symptoms:["abnCervix"],
 twr: true,
 ix: ""
 },
@@ -1085,7 +1085,7 @@ ix: ""
 path:'vulval',
 age:0,
 sex:"female",
-symptoms:[  "vulvalLump"],
+symptoms:["vulvalLump"],
 twr: true,
 ix: ""
 },
@@ -1094,7 +1094,7 @@ ix: ""
 path:'vaginal',
 age:0,
 sex:"female",
-symptoms:[ "vaginalMass"],
+symptoms:["vaginalMass"],
 twr: true,
 ix: ""
 },
@@ -1117,24 +1117,926 @@ twr: false,
 ix: "PSA"
 },
 
+{
+path:'prostate',
+age:0,
+sex:"male",
+symptoms:["erectileDysfunction"],
+twr: false,
+ix: "PSA"
+},
+
+{
+path:'prostate',
+age:0,
+sex:"male",
+symptoms:["haematuria"],
+twr: false,
+ix: "PSA"
+},
 
 
+{
+path:'prostate',
+age:0,
+sex:"male",
+symptoms:["psa","urinaryFrequency"],
+twr: true,
+ix: ""
+},
+{
+path:'prostate',
+age:0,
+sex:"male",
+symptoms:["psa","erectileDysfunction"],
+twr: true,
+ix: ""
+},
+
+{
+path:'prostate',
+age:0,
+sex:"male",
+symptoms:["psa","haematuria"],
+twr: true,
+ix: ""
+},
+
+{
+path:'bladder',
+age:45,
+sex:"male",
+symptoms:["haematuria"],
+twr: true,
+ix: ""
+},
+
+{
+path:'bladder',
+age:45,
+sex:"female",
+symptoms:["haematuria"],
+twr: true,
+ix: ""
+},
+
+{
+path:'bladder',
+age:65,
+sex:"female",
+symptoms:["microHaematuria","freqAndUrgency"],
+twr: true,
+ix: ""
+},
+
+{
+path:'bladder',
+age:65,
+sex:"female",
+symptoms:["microHaematuria","wcc"],
+twr: true,
+ix: ""
+},
+
+{
+path:'renal',
+age:45,
+sex:"female",
+symptoms:["haematuria"],
+twr: true,
+ix: ""
+},
+
+{
+path:'renal',
+age:45,
+sex:"male",
+symptoms:["haematuria"],
+twr: true,
+ix: ""
+},
+    
+{
+path:'testicular',
+age:0,
+sex:"male",
+symptoms:["testisEnlargement"],
+twr: true,
+ix: ""
+},
+
+{
+path:'testicular',
+age:0,
+sex:"male",
+symptoms:["testisShape"],
+twr: true,
+ix: ""
+},
+
+{
+path:'testicular',
+age:0,
+sex:"male",
+symptoms:["testisOther"],
+twr: false,
+ix:  "Testicular ultrasound"
+},
+
+{
+path:'penile',
+age:0,
+sex:"male",
+symptoms:["penileMass"],
+twr: true,
+ix:  ""
+},
+
+{
+path:'penile',
+age:0,
+sex:"male",
+symptoms:["foreskin"],
+twr: true,
+ix:  ""
+},
+    
+{
+path:'melanoma',
+age:0,
+sex:"male",
+symptoms:["pigmentedLesion"],
+twr: true,
+ix:  ""
+},
+
+{
+path:'melanoma',
+age:0,
+sex:"female",
+symptoms:["pigmentedLesion"],
+twr: true,
+ix:  ""
+},
 
 
+{
+path:'melanoma',
+age:0,
+sex:"female",
+symptoms:["dermoscopyMelanoma"],
+twr: true,
+ix:  ""
+},
+
+{
+path:'melanoma',
+age:0,
+sex:"female",
+symptoms:["nodularMelanoma"],
+twr: true,
+ix:  ""
+},
+
+{
+path:'squamous',
+age:0,
+sex:"female",
+symptoms:["squamous"],
+twr: true,
+ix:  ""
+},
+
+{
+path:'squamous',
+age:0,
+sex:"male",
+symptoms:["squamous"],
+twr: true,
+ix:  ""
+},
+
+{
+path:'basal',
+age:0,
+sex:"male",
+symptoms:["basal"],
+twr: false,
+ix:  ""
+},
+
+{
+path:'basal',
+age:0,
+sex:"male",
+symptoms:["basalConcerning"],
+twr: true,
+ix:  ""
+},
+
+{
+path:'basal',
+age:0,
+sex:"female",
+symptoms:["basalConcerning"],
+twr: true,
+ix:  ""
+},
+
+{
+path:'laryngeal',
+age:45,
+sex:"female",
+symptoms:["hoarse"],
+twr: true,
+ix:  ""
+},
+
+{
+path:'laryngeal',
+age:45,
+sex:"male",
+symptoms:["hoarse"],
+twr: true,
+ix:  ""
+},
+
+{
+path:'laryngeal',
+age:45,
+sex:"male",
+symptoms:["neckLump"],
+twr: true,
+ix:  ""
+},
+
+{
+path:'oral',
+age:0,
+sex:"male",
+symptoms:["oralUlcer"],
+twr: true,
+ix:  ""
+},
+{
+path:'oral',
+age:0,
+sex:"female",
+symptoms:["oralUlcer"],
+twr: true,
+ix:  ""
+},
+
+{
+path:'oral',
+age:0,
+sex:"male",
+symptoms:["neckLump"],
+twr: true,
+ix:  ""
+},
+
+{
+path:'oral',
+age:0,
+sex:"male",
+symptoms:["oralLump"],
+twr: true,
+ix:  ""
+},
+
+{
+path:'oral',
+age:0,
+sex:"male",
+symptoms:["oralRedPatch"],
+twr: true,
+ix:  ""
+},
+
+{
+path:'thyroid',
+age:0,
+sex:"male",
+symptoms:["thyroid"],
+twr: true,
+ix:  ""
+},
+
+{
+path:'thyroid',
+age:0,
+sex:"female",
+symptoms:["thyroid"],
+twr: true,
+ix:  ""
+},
+
+{
+path:'cns',
+age:25,
+sex:"female",
+symptoms:["cns"],
+twr: true,
+ix: "MRI brain"
+},
+
+{
+path:'cns',
+age:24,
+sex:"female",
+symptoms:["cns"],
+twr: true,
+ix:  "MRI brain"
+},
+
+{
+path:'cns',
+age:0,
+sex:"male",
+symptoms:["cns"],
+twr: true,
+ix: "MRI brain"
+},
+
+{
+path:'leukaemia',
+age:24,
+sex:"male",
+symptoms:["petechiae"],
+twr: true,
+ix:  ""
+},
+
+{
+path:'leukaemia',
+age:24,
+sex:"female",
+symptoms:["hepatosplenomegaly"],
+twr: true,
+ix:  ""
+},
+
+{
+path:'leukaemia',
+age:25,
+sex:"male",
+symptoms:["petechiae"],
+twr: false,
+ix: "FBC"
+},
+
+{
+path:'leukaemia',
+age:25,
+sex:"female",
+symptoms:["hepatosplenomegaly"],
+twr:false,
+ix: "FBC"
+},
+
+{
+path:'leukaemia',
+age:25,
+sex:"male",
+symptoms:["pallor"],
+twr: false,
+ix: "FBC"
+},
+    
+{
+path:'leukaemia',
+age:25,
+sex:"female",
+symptoms:["fatigue"],
+twr:false,
+ix: "FBC"
+},
+
+{
+path:'leukaemia',
+age:25,
+sex:"male",
+symptoms:["fever"],
+twr: false,
+ix: "FBC"
+},
+        
+{
+path:'leukaemia',
+age:25,
+sex:"female",
+symptoms:["infection"],
+twr:false,
+ix: "FBC"
+},
+
+{
+path:'leukaemia',
+age:25,
+sex:"male",
+symptoms:["lymphadenopathy"],
+twr: false,
+ix: "FBC"
+},
+            
+{
+path:'leukaemia',
+age:25,
+sex:"female",
+symptoms:["bruising"],
+twr:false,
+ix: "FBC"
+},
+    
+{
+path:'leukaemia',
+age:25,
+sex:"male",
+symptoms:["bleeding"],
+twr: false,
+ix: "FBC"
+},
+                
+{
+path:'myeloma',
+age:60,
+sex:"male",
+symptoms:[ "bonePain"],
+twr: false,
+ix:"Bone Profile"
+}, 
+
+{
+path:'myeloma',
+age:60,
+sex:"male",
+symptoms:[ "bonePain"],
+twr: false,
+ix:  "FBC"
+}, 
+
+{
+path:'myeloma',
+age:60,
+sex:"female",
+symptoms:[ "bonePain"],
+twr: false,
+ix: "ESR"
+}, 
+
+{
+path:'myeloma',
+age:60,
+sex:"male",
+symptoms:["bonePain"],
+twr: false,
+ix:"Plasma viscosity"
+},
+
+{
+path:'myeloma',
+age:60,
+sex:"male",
+symptoms:["backPain"],
+twr: false,
+ix:  "Bone profile"
+}, 
+
+{
+path:'myeloma',
+age:60,
+sex:"female",
+symptoms:[ "backPain"],
+twr: false,
+ix:"Plasma viscosity"
+},
+
+{
+path:'myeloma',
+age:60,
+sex:"female",
+symptoms:["hypercalcaemia"],
+twr: false,
+ix:"Plasma Protein electrophoresis"
+},
+
+{
+path:'myeloma',
+age:60,
+sex:"male",
+symptoms:["leukopenia"],
+twr: false,
+ix:"Plasma Protein electrophoresis"
+},
+
+{
+path:'myeloma',
+age:60,
+sex:"female",
+symptoms:["hypercalcaemia"],
+twr: false,
+ix:"Urine Bence-Jones protein"
+},
+
+{
+path:'myeloma',
+age:60,
+sex:"male",
+symptoms:["leukopenia"],
+twr: false,
+ix: "Urine Bence-Jones protein"
+},
+
+{
+path:'myeloma',
+age:0,
+sex:"female",
+symptoms:["esr"],
+twr: false,
+ix:"Plasma Protein electrophoresis"
+},
+
+{
+path:'myeloma',
+age:0,
+sex:"male",
+symptoms:["esr"],
+twr: false,
+ix:"Plasma Protein electrophoresis"
+},
 
 
+{
+path:'myeloma',
+age:60,
+sex:"male",
+symptoms:["bence"],
+twr: true,
+ix:""
+},
 
+{
+path:'myeloma',
+age:60,
+sex:"male",
+symptoms:["electrophoresis"],
+twr: true,
+ix:""
+},
 
+{
+path:'nonHodgkins',
+age:0,
+sex:"male",
+symptoms:["lymphadenopathy"],
+twr: true,
+ix:""
+},
 
+ 
+{
+path:'nonHodgkins',
+age:0,
+sex:"female",
+symptoms:["hepatosplenomegaly"],
+twr: true,
+ix:""
+},
+ 
+{
+path:'nonHodgkins',
+age:0,
+sex:"male",
+symptoms:["splenomegaly"],
+twr: true,
+ix:""
+},
 
+{
+path:'hodgkins',
+age:0,
+sex:"male",
+symptoms:["lymphadenopathy"],
+twr: true,
+ix:""
+},
 
+{
+path:'boneSarcoma',
+age:0,
+sex:"male",
+symptoms:["xrBoneSarcoma"],
+twr: true,
+ix:""
+},
+
+{
+path:'boneSarcoma',
+age:0,
+sex:"female",
+symptoms:["xrBoneSarcoma"],
+twr: true,
+ix:""
+},
+
+{
+path:'boneSarcoma',
+age:0,
+sex:"female",
+symptoms:["bonePain"],
+twr: false,
+ix:"Bone XR (urgent)"
+},
+
+{
+path:'boneSarcoma',
+age:0,
+sex:"male",
+symptoms:["boneLump"],
+twr: false,
+ix:"Bone XR (urgent)"
+},
+
+{
+path:'softTissueSarcoma',
+age:25,
+sex:"male",
+symptoms:["stLump"],
+twr: false,
+ix: "Soft Tissue Ultrasound"
+},
+ 
+{
+path:'softTissueSarcoma',
+age:25,
+sex:"female",
+symptoms:["stLump"],
+twr: false,
+ix: "Soft Tissue Ultrasound"
+},
+
+{
+path:'softTissueSarcoma',
+age:25,
+sex:"female",
+symptoms:["usSarcoma"],
+twr: true,
+ix: ""
+},
+
+ 
+{
+path:'softTissueSarcoma',
+age:0,
+sex:"female",
+symptoms:["stLump"],
+twr: false,
+ix: "Soft Tissue Ultrasound (urgent)"
+},
+
+{
+path:'softTissueSarcoma',
+age:0,
+sex:"female",
+symptoms:["usSarcoma"],
+twr: true,
+ix: ""
+},
+
+{
+path:"neuroblastoma",
+age:0,
+sex:"female",
+symptoms:["abdoMass"],
+twr: true,
+ix: ""
+},
+
+{
+path:"neuroblastoma",
+age:0,
+sex:"male",
+symptoms:["upperAbdoMass"],
+twr: true,
+ix: ""
+},
+
+{
+path:"neuroblastoma",
+age:0,
+sex:"female",
+symptoms:["pelvicMass"],
+twr: true,
+ix: ""
+},
+
+{
+path:"neuroblastoma",
+age:0,
+sex:"male",
+symptoms:["hepatosplenomegaly"],
+twr: true,
+ix: ""
+},
+
+{
+path:"neuroblastoma",
+age:0,
+sex:"female",
+symptoms: ["splenomegaly"],
+twr: true,
+ix: ""
+},
+
+{
+path:"neuroblastoma",
+age:0,
+sex:"female",
+symptoms:["LiverGbMass"],
+twr: true,
+ix: ""
+},
+
+{
+path:"retinoblastoma",
+age:0,
+sex:"female",
+symptoms:["lossRedReflex"],
+twr: true,
+ix: ""
+},
+
+{
+path:"retinoblastoma",
+age:0,
+sex:"female",
+symptoms:["lossRedReflex", "squint"],
+twr: false,
+ix: ""
+},
+
+{
+path:"wilms",
+age:0,
+sex:"female",
+symptoms:["abdoMass"],
+twr: true,
+ix: ""
+},
+
+{
+path:"wilms",
+age:0,
+sex:"male",
+symptoms:["upperAbdoMass"],
+twr: true,
+ix: ""
+},
+
+{
+path:"wilms",
+age:0,
+sex:"female",
+symptoms:["pelvicMass"],
+twr: true,
+ix: ""
+},
+
+{
+path:"wilms",
+age:0,
+sex:"male",
+symptoms:["hepatosplenomegaly"],
+twr: true,
+ix: ""
+},
+
+{
+path:"wilms",
+age:0,
+sex:"female",
+symptoms: ["splenomegaly"],
+twr: true,
+ix: ""
+},
+
+{
+path:"wilms",
+age:0,
+sex:"female",
+symptoms:["LiverGbMass"],
+twr: true,
+ix: ""
+},
+
+{
+path:"wilms",
+age:0,
+sex:"female",
+symptoms:["haematuria"],
+twr: true,
+ix: ""
+},  
+
+{
+path:"childConcern",
+age:0,
+sex:"female",
+symptoms:["childConcern"],
+twr: true,
+ix: ""
+}, 
+
+{
+path:"childConcern",
+age:0,
+sex:"male",
+symptoms:["childConcern"],
+twr: true,
+ix: ""
+}, 
+
+{
+path:"nonSpecific",
+age:0,
+sex:"male",
+symptoms:["abdoPain"],
+twr: true,
+ix: ""
+},  
+
+{
+path:"nonSpecific",
+age:0,
+sex:"male",
+symptoms:["bonePain"],
+twr: true,
+ix: ""
+}, 
+
+{
+path:"nonSpecific",
+age:0,
+sex:"male",
+symptoms:["nonSpecPain"],
+twr: true,
+ix: ""
+}, 
+
+{
+path:"nonSpecific",
+age:0,
+sex:"male",
+symptoms:["weightLoss"],
+twr: true,
+ix: ""
+},  
+
+{
+path:"nonSpecific",
+age:0,
+sex:"male",
+symptoms:[ "fatigue"],
+twr: true,
+ix: ""
+}, 
+
+{
+path:"nonSpecific",
+age:0,
+sex:"male",
+symptoms:["malaise"],
+twr: true,
+ix: ""
+}, 
+{
+path:"nonSpecific",
+age:0,
+sex:"male",
+symptoms:["distension"],
+twr: true,
+ix: ""
+},  
+
+{
+path:"nonSpecific",
+age:0,
+sex:"male",
+symptoms:["dvt"],
+twr: false,
+ix: ""
+}, 
+
+{
+path:"nonSpecific",
+age:0,
+sex:"male",
+symptoms:["appetiteLoss"],
+twr: true,
+ix: ""
+}, 
 
 ]
-
-
-
-
-
-
 
 export default nicePaths

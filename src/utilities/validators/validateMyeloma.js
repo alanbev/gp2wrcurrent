@@ -6,11 +6,11 @@ const validateMyeloma=(formData)=>
         return formData
         }
 
-    if (formData.age>60 && (formData.hypercalcaemia || formData.leukopenia))
+    if (formData.age>=60 && (formData.hypercalcaemia || formData.leukopenia))
         {
         formData.message.myeloma ="Offer very urgent protein electrophoresis and a Bence–Jones protein urine test (within 48 hours) to assess for myeloma in people aged 60 and over with hypercalcaemia or leukopenia and a presentation that is consistent with possible myeloma"
 
-        formData.investigations.myeloma.push("Plasma Protein electrophoresis", "Urine Bence-Jones protein")
+        formData.investigations.push("Plasma Protein electrophoresis", "Urine Bence-Jones protein")
 
         return formData
         }
@@ -29,7 +29,7 @@ const validateMyeloma=(formData)=>
         {
         formData.message.myeloma="Offer a full blood count and blood tests for calcium and plasma viscosity or erythrocyte sedimentation rate to assess for myeloma in people aged 60 and over with persistent bone pain, particularly back pain, or unexplained fracture."
 
-        formData.investigations.push("FBC", "Calcium","Plasma viscosity", "ESR")
+        formData.investigations.push("FBC", "Bone profile","Plasma viscosity", "ESR")
         }
     return formData
 

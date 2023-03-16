@@ -6,7 +6,7 @@ const investigationTypes=
     "ESR",
     "U&E",
     "LFT",
-    "Bone Profile",
+    "Bone profile",
     "Fasting Glucose",
     "Random Glucose",
     "Amylase",
@@ -29,7 +29,8 @@ const investigationTypes=
     "ACR",
     "Ca125",
     "PSA",
-    "Ca19-9" 
+    "Ca19-9", 
+    "Plasma viscosity"
     ],
 
 urine:[ 
@@ -55,6 +56,7 @@ imaging:[
     "Abdominal Ultrasound",
     "Pelvic Ultrasound",
     "Soft Tissue Ultrasound",
+    "Soft Tissue Ultrasound (urgent)",
     "Testicular ultrasound"
     ],
 

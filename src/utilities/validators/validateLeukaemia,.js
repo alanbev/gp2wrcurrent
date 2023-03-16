@@ -1,6 +1,6 @@
 const validateLeukaemia=(formData)=>
 {
-if (formData.age <= 24 && (formData.petichiae || formData.hepatosplenomegaly))
+if (formData.age <= 24 && (formData.petechiae || formData.hepatosplenomegaly))
     {
     formData.message.leukaemia="NICE recommends referral of children and young people for immediate specialist assessment for leukaemia if they have unexplained petechiae or hepatosplenomegaly. "
 

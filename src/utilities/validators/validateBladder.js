@@ -11,9 +11,16 @@ if (formData.haematuria && !formData.uti)
     return formData
     }
 
-if (formData.age >= 60 && (formData.microHaematuria || formData.haematuria) && formData.recUti)
+if (formData.age >= 60 && formData.microHaematuria  && (formData.freqAndUrgency ||  "wcc"))
     {
-    formData.message.bladder = "NICE recommends consideration of non-urgent urological referral"
+    formData.twrValid.bladder=true
+    return formData
+    }
+
+
+if (formData.age >= 60 && formData.recUti)
+    {
+    formData.message.bladder = "NICE recommends consideration of non-urgent urological referral for consderaton of bladder cancer"
     }
 
 return formData
