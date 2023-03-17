@@ -36,7 +36,7 @@ setInitialValues(
     {
       Haemoglobin:"",
       Ferritin:"",
-      MCV:"",
+     // MCV:"", (uncomment if local guidance uses MCV)
       TIBC:"",
       ironSat: ""
 
@@ -103,7 +103,8 @@ const onSubmit=(values)=>
      return 
     }
 
-  else 
+  /* else 
+  ------MCV not used in current LSC ICS guidance (uncomment if local guidance uses MCV and set MCV threshold in idaThresholds.js)-------
     {
     if (!fieldsToUse.hasOwnProperty("MCV"))
       {
@@ -120,7 +121,7 @@ const onSubmit=(values)=>
     {props.setIdMessage(`The patient has iron deficiency (MCV < ${idaThresholds.MCV})`)
     display(true, values)
     return 
-  }
+  } */
 
   else 
     {
@@ -148,8 +149,7 @@ const onSubmit=(values)=>
     return 
     }
   }
-
-    
+  
 const display=(isIdAnaemia,values)=>
   {
   props.setIdaFormValues(values)
@@ -177,7 +177,7 @@ validationSchema={validationSchema}>
 <ErrorMessage name="Haemoglobin" >
   {errorMsg=><div className="error">{errorMsg}</div>}
   </ErrorMessage>
-  <ErrorMessage name="MCV" >
+ <ErrorMessage name="MCV" >
   {errorMsg=><div className="error">{errorMsg}</div>}
   </ErrorMessage>
   <ErrorMessage name="Ferritin" >
@@ -190,12 +190,9 @@ validationSchema={validationSchema}>
   {errorMsg=><div className="error">{errorMsg}</div>}
   </ErrorMessage>
 
-
-
 <Button variant="contained" type="submit" > Continue</Button>
 </Form>    
 </Formik>
-
 
 </Box>
 )

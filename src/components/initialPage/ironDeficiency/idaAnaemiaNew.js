@@ -59,21 +59,18 @@ return(
 
 </Popup>
 )
-
-
 }
 
 export default IdAnaemia
 
 
-/*1)	Not IDA if Hb >120 in women or 130 in men
+/* Not IDA if Hb >120 in women or 130 in men
 
 `               2) Not IDA if ferritin >150 
 
                 3) Not IDA if ferritin >45: -
 UNLESS either:
-a)	MCV <82fl
+
+a)	TIBC is >75 AND %Sat is <20%.
 OR
-b)	TIBC is >75 AND %Sat is <25%.
-OR
-c)	Documented Hb rise of >10g/l with trial of iron.*/
+b)	Documented Hb rise of >10g/l with trial of iron.*/
