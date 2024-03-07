@@ -6,41 +6,59 @@ const refer = "NICE recommends an RDC referral"
 
 const consider = "Nice recommends considering RDC referral if appropriate"
 
-const fitNegativeMessage =" however patients with negative FIT tests who do not have overt rectal bleeding, a palpable rectal or abdominal mass or Iron Deficiency anaemia have a very low risk of colorectal cancer and, in accordance with LSC Cancer Alliance policy,  are only likely to be offered a colorectal RDC appointment or investigation in exceptional circumstances"
+const fitRecommendedMessage="The patient does not meet the NICE criteria for Two week rule colorectal referral but on the basis of their symtoms, FIT testing is recommended.  If the patient has not already had recent negative FIT tests conider arranging these and making a colorectal 2wr referral if either of the FIT tests are  +ve. "
 
-const fitRecommendedMessage="The patient does not meet the NICE criteria for Two week rule colorectal referral but on the basis of their symtoms, FIT testing is recommended with consideration of a colorectal 2wr referral if FIT +ve."
+const idaMessage="Consider referal on an urgent IDA pathway."
+
+const fitNegativeBleedingMessage = "Consider referal on the FIT -ve rectal bleeding pathway."
+
+const safetyNetMessage = "If there is still a high level of concern regarding cancer consider referal on an alternative pathway. Otherwise consider safety netting in the community"
 
 let message =""
 
-if ((formData.age>=40 && formData.weightLoss && formData.abdoPain)
-||(formData.age>=50 && formData.rectalBleeding)
-||(formData.age>=60 && (formData.idAnaemia || formData.cobh))
-||(formData.fit))
+if (formData.fit)
     {
     formData.twrValid.colorectal=true
     message += refer
     }
 
-else if((formData.rectalMass)
-||(formData.abdoMass)
-||(formData.rectalBleeding && (formData.abdoPain || formData.cobh || formData.weightLoss || formData.abdoMass ||formData.idAnaemia)))
+else if(formData.rectalMass)
+
     {
     formData.twrValid.colorectal=true
     message += consider
     }
+//checks criteria for recommendng FIT test
+else if(
+    formData.abdoMass
+    ||formData.cobh 
+    || formData.idAnaemia
+    ||(formData.age>=40 && (formData.abdoPain && formData.weightLoss)) 
+    ||(formData.rectalBleeding && (formData.abdoPain || formData.weightLoss))
+    ||(formData.age>=50 && (formData.rectalBleeding || formData.abdoPain || formData.weightLoss))
+    ||(formData.age >= 60 && formData.anaemia)
+    )
+        {
+        message += fitRecommendedMessage
+        formData.investigations.push("FIT tests")
 
-else if( (formData.cobh || formData.idAnaemia)//check DG30 criteria for recommending FIT test
-||(formData.age>=50 && (formData.abdoPain || formData.weightLoss)) 
-||(formData.age>=60 && formData.anaemia) )
-    {
-    message += fitRecommendedMessage
-    formData.investigations.push("FIT tests")
-    }
+        if (formData.idAnaemia)
+            {
+            message += idaMessage
+            }
+        else if (formData.rectalBleeding)
+            {
+            message += fitNegativeBleedingMessage
+            }
+        else 
+            {
+            message += safetyNetMessage
+            }
+        }
 
-if (formData.twrValid.colorectal && !(formData.fit || formData.idAnaemia || formData.rectalBleeding || formData.rectalMass || formData.abdoMass ))
-    {
-    message += fitNegativeMessage
-    }
+
+// 45 mins working time to ammend validator
+//20 mins to ammend tests and run unit testing,
 
 formData.message.colorectal = message
 

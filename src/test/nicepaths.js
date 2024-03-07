@@ -653,6 +653,41 @@ symptoms:[ "LiverGbMass"],
 twr: false,
 ix:"Abdominal Ultrasound"
 },
+/*"weightLoss",
+    "abdoPain",
+    "abdoMass",
+    "rectalBleeding", 
+    "anaemia", 
+    "rectalMass",
+    "idAnaemia", 
+    "cobh", 
+    "fit"],*/
+{
+path:'colorectal',
+age:0,
+sex:"female",
+symptoms:[ "abdoMass"],
+twr: false,
+ix:"FIT tests"
+},
+
+{
+path:'colorectal',
+age:0,
+sex:"female",
+symptoms:[ "cobh"],
+twr: false,
+ix:"FIT tests"
+},
+
+{
+path:'colorectal',
+age:0,
+sex:"female",
+symptoms:[ "idAnaemia"],
+twr: false,
+ix:"FIT tests"
+},
 
 {
 path:'colorectal',
@@ -660,8 +695,26 @@ age:40,
 sex:"female",
 symptoms:["weightLoss",
 "abdoPain" ],
-twr: true,
-ix:""
+twr: false,
+ix:"FIT tests"
+},
+
+{
+path:'colorectal',
+age:0,
+sex:"female",
+symptoms:[ "rectalBleeding","abdoPain"],
+twr: false,
+ix:"FIT tests"
+},
+
+{
+path:'colorectal',
+age:0,
+sex:"female",
+symptoms:[ "rectalBleeding","weightLoss"],
+twr: false,
+ix:"FIT tests"
 },
 
 {
@@ -669,28 +722,27 @@ path:'colorectal',
 age:50,
 sex:"female",
 symptoms:[ "rectalBleeding"],
-twr: true,
-ix:""
+twr: false,
+ix:"FIT tests"
 },
 
 {
 path:'colorectal',
-age:60,
+age:50,
 sex:"female",
-symptoms:[ "idAnaemia"],
-twr: true,
-ix:""
+symptoms:["abdoPain"],
+twr: false,
+ix:"FIT tests"
 },
 
 {
 path:'colorectal',
-age:60,
+age:50,
 sex:"female",
-symptoms:[ "cobh"],
-twr: true,
-ix:""
+symptoms:["weightLoss"],
+twr: false,
+ix:"FIT tests"
 },
-
 {
 path:'colorectal',
 age:0,
@@ -713,84 +765,29 @@ ix:""
 path:'colorectal',
 age:0,
 sex:"female",
-symptoms:[ "abdoMass"],
-twr: true,
-ix:""
-},
-
-{
-path:'colorectal',
-age:0,
-sex:"female",
-symptoms:[ "rectalBleeding","abdoPain"],
-twr: true,
-ix:""
-},
-
-{
-path:'colorectal',
-age:0,
-sex:"female",
-symptoms:["rectalBleeding","weightLoss"],
-twr: true,
-ix:""
-},
-
-{
-path:'colorectal',
-age:0,
-sex:"female",
-symptoms:["rectalBleeding","idAnaemia"],
-twr: true,
-ix:""
-},
-
-{
-path:'colorectal',
-age:50,
-sex:"female",
-symptoms:["abdoPain"],
+symptoms:[ "rectalBleeding"],
 twr: false,
-ix:"FIT tests"
+ix:""
 },
 
 {
 path:'colorectal',
-age:50,
+age:49,
 sex:"female",
 symptoms:["weightLoss"],
 twr: false,
-ix:"FIT tests"
+ix:""
 },
 
 {
 path:'colorectal',
-age:0,
-sex:"female",
-symptoms:["cobh"],
-twr: false,
-ix:"FIT tests"
-},
-
-
-{
-path:'colorectal',
-age:0,
-sex:"female",
-symptoms:["idAnaemia"],
-twr: false,
-ix:"FIT tests"
-},
-
-{
-path:'colorectal',
-age:60,
+age:59,
 sex:"female",
 symptoms:["anaemia"],
 twr: false,
-ix:"FIT tests"
+ix:""
 },
-
+    
 {
 path:'breast',
 age:30,
