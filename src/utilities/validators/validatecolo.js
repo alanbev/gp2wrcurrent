@@ -6,13 +6,13 @@ const refer = "NICE recommends an RDC referral"
 
 const consider = "Nice recommends considering RDC referral if appropriate"
 
-const fitRecommendedMessage="The patient does not meet the NICE criteria for Two week rule colorectal referral but on the basis of their symtoms, FIT testing is recommended.  If the patient has not already had recent negative FIT tests conider arranging these and making a colorectal 2wr referral if either of the FIT tests are  +ve. "
+const fitRecommendedMessage="The patient does not meet the NICE criteria for Two week rule colorectal referral but on the basis of their symtoms, FIT testing is recommended.  If the patient has not already had recent negative FIT tests conider arranging these and making a colorectal 2wr referral if either of the FIT tests are positive. "
 
-const idaMessage="Consider referal on an urgent IDA pathway."
+const idaMessage="Consider referral on an urgent IDA pathway."
 
-const fitNegativeBleedingMessage = "Consider referal on the FIT -ve rectal bleeding pathway."
+const fitNegativeBleedingMessage = "Consider referral on the FIT -ve rectal bleeding pathway."
 
-const safetyNetMessage = "If there is still a high level of concern regarding cancer consider referal on an alternative pathway. Otherwise consider safety netting in the community"
+const safetyNetMessage = "If there is still a high level of concern regarding cancer, consider referral on an alternative pathway. Otherwise consider safety netting in the community"
 
 let message =""
 
@@ -56,9 +56,6 @@ else if(
             }
         }
 
-
-// 45 mins working time to ammend validator
-//20 mins to ammend tests and run unit testing,
 
 formData.message.colorectal = message
 
